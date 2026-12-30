@@ -1,0 +1,9 @@
+target
+node_modules
+**/node_modules
+**/dist
+**/test-results
+app/src-tauri/gen
+*.apk
+.env*
+app/src-tauri/voice-model

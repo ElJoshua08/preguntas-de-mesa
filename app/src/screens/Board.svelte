@@ -1,0 +1,397 @@
+<script lang="ts">
+  import { onMount, tick, untrack } from 'svelte'
+  import { CATEGORIES, COLORS, ICONS, JOKERS, explain, look } from '../lib/catalog'
+  import { buzz, hush, voiceStatus } from '../lib/device'
+  import { RoomGame, type Game } from '../lib/game.svelte'
+  import { centerOf, confetti, flyWedge, letters, tileOf } from '../lib/motion'
+  import { preferences } from '../lib/preferences.svelte'
+  import type { Category, GameEvent, GameView, PlayerId } from '../lib/types'
+  import Icon from '../ui/Icon.svelte'
+  import Invite from '../ui/Invite.svelte'
+  import PlayerRail from '../ui/PlayerRail.svelte'
+  import QuestionCard from '../ui/QuestionCard.svelte'
+  import SeatPicker from '../ui/SeatPicker.svelte'
+  import Sheet from '../ui/Sheet.svelte'
+  import TileGrid from '../ui/TileGrid.svelte'
+  import Victory from '../ui/Victory.svelte'
+
+  let {
+    game,
+    first,
+    onleave,
+    onchange,
+  }: { game: Game; first: GameView; onleave: () => void; onchange: () => void } = $props()
+
+  const NOTICE_MS = 4500
+  const NOTHING_NEW = 'Mantén pulsado el color si es casilla de quesito.'
+
+  /** What is on screen. It trails the game while a card is still on its way back. */
+  // svelte-ignore state_referenced_locally
+  let view = $state.raw(first)
+  let card = $state<QuestionCard>()
+  let grid: TileGrid
+  let title: HTMLElement
+  let notice = $state('')
+  let noticeTimer: ReturnType<typeof setTimeout> | undefined
+  let sheet = $state<'menu' | 'invite' | 'seats' | null>(null)
+  let confirming = $state(false)
+  let picking = $state(false)
+  let watching = $state(false)
+  let queue = Promise.resolve()
+
+  const room = $derived(game instanceof RoomGame ? game : null)
+  const current = $derived(view.players.find((p) => p.id === view.turn)!)
+  const nameOf = (id: PlayerId) => view.players.find((p) => p.id === id)?.name ?? ''
+  const ownTurn = $derived(view.host || view.controls.includes(view.turn))
+  const mayPick = $derived(
+    view.phase === 'choosing' &&
+      !picking &&
+      (view.finalQuestion ? view.host || view.controls.some((id) => id !== view.turn) : ownTurn),
+  )
+  const lead = $derived.by(() => {
+    if (view.finalQuestion) return 'Los demás eligen color para'
+    const hits = current.hitStreak
+    if (hits) return hits === 1 ? 'Repite, lleva un acierto' : `Repite, lleva ${hits} seguidos`
+    return 'Le toca a'
+  })
+  const tip = $derived.by(() => {
+    if (view.finalQuestion) return 'Pregunta final: si acierta, gana.'
+    if (!ownTurn) return `Elige ${current.name}, en su móvil.`
+    if (current.wedges.length === 6) return 'Ya tiene los seis. Le falta llegar al centro.'
+    return NOTHING_NEW
+  })
+  const chooseSeat = $derived(room !== null && !view.host && view.controls.length === 0 && !watching)
+
+  function say(text: string) {
+    clearTimeout(noticeTimer)
+    notice = text
+    noticeTimer = setTimeout(() => (notice = ''), NOTICE_MS)
+  }
+
+  function describe(events: GameEvent[]): string {
+    const parts: string[] = []
+    const wedge = events.some((e) => e.type === 'wedge_won')
+    for (const e of events) {
+      if (e.type === 'wedge_won') parts.push(`Quesito de ${look(e.category).name.toLowerCase()} para ${nameOf(e.player)}.`)
+      if (e.type === 'judged' && e.correct && !wedge) parts.push(`${nameOf(e.player)} acierta y sigue.`)
+      if (e.type === 'joker_won') parts.push(`${e.comeback ? 'Remontada' : 'Racha'}: ${nameOf(e.player)} gana ${JOKERS[e.joker].name}.`)
+      if (e.type === 'turn_skipped') parts.push(`${nameOf(e.player)} pierde el turno.`)
+      if (e.type === 'turn_changed') parts.push(`Turno para ${nameOf(e.player)}.`)
+      if (e.type === 'center_is_free') parts.push('Sin los seis quesitos, en el centro eliges tú el color.')
+      if (e.type === 'undone') parts.push('Jugada deshecha.')
+    }
+    return parts.join(' ')
+  }
+
+  function celebrate(events: GameEvent[], from: Category | null) {
+    if (events.some((e) => e.type === 'turn_changed')) grid.deal(60)
+    const hit = events.some((e) => e.type === 'judged' && e.correct)
+    const tile = from && tileOf(from)
+    if (!hit || !tile) return
+    const won = events.find((e) => e.type === 'wedge_won')
+    confetti(...centerOf(tile), won ? 34 : 14, won ? COLORS : [look(from).color])
+    // Only whoever keeps the turn sees their slots; the prize is always theirs.
+    if (won) void flyWedge(won.category, look(won.category).color).then(() => buzz('tap'))
+  }
+
+  async function present(next: GameView, events: GameEvent[]) {
+    const before = view.question
+    const after = next.question
+    if (before && !after) {
+      await card?.leave()
+      view = next
+      await tick()
+      if (next.phase !== 'finished') celebrate(events, before.category)
+    } else if (before && after && before.id !== after.id) {
+      await card?.swapOut()
+      view = next
+      await tick()
+      card?.swapIn()
+    } else {
+      view = next
+      await tick()
+      if (!after) celebrate(events, null)
+    }
+    if (next.phase === 'choosing') picking = false
+    const text = describe(events)
+    if (text) say(text)
+  }
+
+  function pick(category: Category, held: boolean) {
+    picking = true
+    notice = ''
+    void game.act({ type: 'pick_category', category, for_wedge: held })
+  }
+
+  /** The Android back button. Says whether there was something to close. */
+  export function back(): void {
+    if (sheet) sheet = null
+    else if (view.question && ownTurn && view.question.role === 'turn' && ['asking', 'revealed'].includes(view.phase))
+      void game.act({ type: 'cancel_question' })
+    else if (view.question && ownTurn && view.phase !== 'missed') void game.act({ type: 'undo' })
+    else if (!view.question && view.phase !== 'finished') openMenu()
+  }
+  function openMenu() {
+    confirming = false
+    sheet = 'menu'
+  }
+  function toggleVoice() {
+    preferences.muted = !preferences.muted
+    preferences.save()
+    hush()
+    say(preferences.muted ? 'Lectura en alto apagada.' : 'Lectura en alto encendida.')
+  }
+
+  $effect(() => {
+    const { name } = current
+    untrack(() => letters(title, name))
+  })
+  $effect(() => {
+    // A rejected pick must not leave the colours asleep.
+    if (!picking) return
+    const timer = setTimeout(() => (picking = false), 1500)
+    return () => clearTimeout(timer)
+  })
+
+  onMount(() => {
+    game.onupdate = (next, events) => {
+      queue = queue.then(() => present(next, events)).catch((error: unknown) => console.error(error))
+    }
+    game.onfailure = (code) => {
+      picking = false
+      card?.settle()
+      say(explain(code))
+    }
+    if (game.view && game.view !== view) game.onupdate(game.view, [])
+    grid.deal(120)
+    if (view.host)
+      void voiceStatus().then((status) => {
+        if (status === 'no_spanish') say('Este móvil no tiene voz en español. Instálala en los ajustes de texto a voz.')
+        if (status === 'unavailable') say('Este móvil no puede leer en alto.')
+      })
+    return () => {
+      clearTimeout(noticeTimer)
+      game.onupdate = () => {}
+      game.onfailure = () => {}
+    }
+  })
+</script>
+
+<section class="screen" inert={view.question !== null || view.phase === 'finished'}>
+  <header>
+    <p>{lead}</p>
+    <div class="buttons">
+      <button class="round" aria-label="Deshacer la última jugada" disabled={!view.canUndo || (!view.host && !view.controls.length)} onclick={() => game.act({ type: 'undo' })}>
+        <Icon path={ICONS.undo} />
+      </button>
+      {#if view.host}
+        <button class="round" aria-label="Lectura en alto" aria-pressed={!preferences.muted} onclick={toggleVoice}>
+          <Icon path={preferences.muted ? ICONS.muted : ICONS.sound} />
+        </button>
+      {/if}
+      <button class="round" aria-label="Menú de la partida" onclick={openMenu}><Icon path={ICONS.menu} /></button>
+    </div>
+    <h1 class={{ long: current.name.length > 9 }} bind:this={title}>{current.name}</h1>
+  </header>
+
+  <div class="status">
+    <div class="pips" role="img" aria-label="{current.wedges.length} de 6 quesitos">
+      {#each CATEGORIES as { id, color } (id)}
+        <i class={{ on: current.wedges.includes(id) }} data-pip={id} style:background={current.wedges.includes(id) ? color : null}></i>
+      {/each}
+    </div>
+    <div class="jokers">
+      {#each current.jokers as joker, i (i)}
+        <span role="img" aria-label={JOKERS[joker].name}><Icon path={JOKERS[joker].icon} /></span>
+      {/each}
+    </div>
+  </div>
+
+  <TileGrid bind:this={grid} enabled={mayPick} resting={!view.question && !sheet} onpick={pick} />
+
+  <div class="hint">
+    <p class={{ news: notice || (room && !room.online) }} role="status">
+      {room && !room.online ? 'Sin conexión. Reconectando…' : notice || tip}
+    </p>
+    <button class={['center', { on: view.finalQuestion }]} aria-pressed={view.finalQuestion} disabled={!ownTurn} onclick={() => game.act({ type: 'enter_center' })}>
+      Centro
+    </button>
+  </div>
+
+  <PlayerRail players={view.players} turn={view.turn} seats={game.seats} enabled={ownTurn && view.phase === 'choosing'} ongive={(player) => game.act({ type: 'give_turn_to', player })} />
+</section>
+
+{#if view.question}
+  <QuestionCard bind:this={card} {view} question={view.question} {game} onnotice={say} />
+  {#if notice || (room && !room.online)}
+    <p class="over" role="status">{room && !room.online ? 'Sin conexión. Reconectando…' : notice}</p>
+  {/if}
+{/if}
+
+{#if view.phase === 'finished' && view.winner !== null}
+  <Victory name={nameOf(view.winner)} host={view.host} onagain={() => game.rematch()} {onchange} onundo={() => game.act({ type: 'undo' })} />
+{/if}
+
+{#if chooseSeat && room}
+  <Sheet title="¿Quién eres?" onclose={() => (watching = true)}>
+    <p>Si compartís móvil, marcad a todos desde el menú. Cierra para mirar sin jugar.</p>
+    <SeatPicker players={view.players} controls={view.controls} seats={game.seats} onclaim={(p) => room.claim(p)} />
+  </Sheet>
+{:else if sheet}
+  <Sheet title={sheet === 'menu' ? 'Partida' : sheet === 'invite' ? 'Entrar en la sala' : '¿Quién usa este móvil?'} onclose={() => (sheet = null)}>
+    {#if sheet === 'menu'}
+      {#if view.jokersEnabled && current.jokers.length}
+        <p class="heading">Comodines de {current.name}</p>
+        {#each current.jokers as joker, i (i)}
+          <div class="joker"><Icon path={JOKERS[joker].icon} /><p><b>{JOKERS[joker].name}.</b> {JOKERS[joker].does}</p></div>
+        {/each}
+      {/if}
+      {#if room}
+        <button class="big" onclick={() => (sheet = 'invite')}>Entrar con otro móvil</button>
+        <button class="big" onclick={() => (sheet = 'seats')}>Quién usa este móvil</button>
+      {/if}
+      {#if confirming}
+        <p>{room && !view.host ? 'Podrás volver con el mismo código.' : 'Se perderá la partida en curso.'}</p>
+        <button class="big primary" onclick={onleave}>Sí, salir</button>
+      {:else}
+        <button class="big" onclick={() => (confirming = true)}>Salir de la partida</button>
+      {/if}
+    {:else if room && sheet === 'invite'}
+      <Invite link={room.link} code={room.code} />
+    {:else if room && sheet === 'seats'}
+      {#if view.host}
+        <p>Este móvil lleva a todos los que no tienen el suyo. Toca a alguien para recuperarlo.</p>
+        <div class="takeback">
+          {#each game.seats.filter((s) => s.own_phone) as seat (seat.player)}
+            <button class="big" onclick={() => room.claim([seat.player])}>{nameOf(seat.player)}{seat.connected ? '' : ' (sin conexión)'}</button>
+          {:else}
+            <p>Nadie está jugando con otro móvil.</p>
+          {/each}
+        </div>
+      {:else}
+        <SeatPicker players={view.players} controls={view.controls} seats={game.seats} onclaim={(p) => room.claim(p)} />
+      {/if}
+    {/if}
+  </Sheet>
+{/if}
+
+<style>
+  header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 12px;
+  }
+  header p {
+    color: var(--soft);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .buttons {
+    display: flex;
+    gap: 8px;
+  }
+  h1 {
+    grid-column: 1 / -1;
+    font-size: clamp(44px, 14vw, 60px);
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    white-space: nowrap;
+  }
+  .long {
+    font-size: clamp(34px, 10.6vw, 46px);
+  }
+  .status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 24px;
+  }
+  .pips {
+    display: flex;
+    gap: 6px;
+  }
+  .pips i {
+    width: 26px;
+    height: 10px;
+    border-radius: 5px;
+    background: var(--off);
+    transition: background 0.3s, transform 0.6s var(--spring);
+  }
+  .pips .on {
+    transform: scaleY(1.35);
+  }
+  .jokers {
+    display: flex;
+    gap: 10px;
+    color: var(--soft);
+  }
+  .jokers :global(svg) {
+    width: 24px;
+  }
+  .hint {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 54px;
+  }
+  .hint p {
+    font-size: 14px;
+    line-height: 1.28;
+    color: var(--soft);
+  }
+  .hint .news {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .center {
+    flex: none;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    background: var(--fill);
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .center:disabled {
+    opacity: 0.4;
+  }
+  .center.on {
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .over {
+    position: absolute;
+    z-index: 3;
+    top: calc(var(--pad-top) + 54px);
+    left: 16px;
+    right: 16px;
+    padding: 12px 18px;
+    border-radius: 22px;
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 15px;
+    font-weight: 600;
+    pointer-events: none;
+  }
+  .heading {
+    font-weight: 650;
+    padding-left: 4px;
+  }
+  .joker {
+    display: flex;
+    gap: 14px;
+    padding: 0 4px 6px;
+    font-size: 15px;
+  }
+  .joker :global(svg) {
+    flex: none;
+    width: 26px;
+  }
+  .takeback {
+    display: grid;
+    gap: 8px;
+  }
+</style>

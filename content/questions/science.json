@@ -1,0 +1,1624 @@
+[
+  {
+    "id": "sci-0001",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos corazones tiene un pulpo?",
+    "answer": "Tres",
+    "accepted": [
+      "3"
+    ],
+    "wrong_options": [
+      "Uno",
+      "Dos"
+    ],
+    "note": "Dos bombean sangre a las branquias y otro, al resto del cuerpo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0002",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuál es el planeta más grande del sistema solar?",
+    "answer": "Júpiter",
+    "accepted": [],
+    "wrong_options": [
+      "Saturno",
+      "Neptuno"
+    ],
+    "note": "Dentro cabrían más de mil Tierras.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0003",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué gas es el más abundante en el aire?",
+    "answer": "El nitrógeno",
+    "accepted": [],
+    "wrong_options": [
+      "El oxígeno",
+      "El dióxido de carbono"
+    ],
+    "note": "Es el 78 %. El oxígeno se queda en el 21 %.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0004",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos huesos tiene una persona adulta?",
+    "answer": "206",
+    "accepted": [],
+    "wrong_options": [
+      "186",
+      "256"
+    ],
+    "note": "Al nacer tenemos más: algunos se van soldando.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0005",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué planeta es famoso por sus anillos?",
+    "answer": "Saturno",
+    "accepted": [],
+    "wrong_options": [
+      "Marte",
+      "Venus"
+    ],
+    "note": "Son sobre todo de hielo. Júpiter, Urano y Neptuno también tienen, más tenues.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0006",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuántas patas tiene una araña?",
+    "answer": "Ocho",
+    "accepted": [
+      "8"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Diez"
+    ],
+    "note": "Los insectos tienen seis: las arañas no lo son.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0007",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuál es el animal terrestre más rápido?",
+    "answer": "El guepardo",
+    "accepted": [
+      "guepardo"
+    ],
+    "wrong_options": [
+      "El león",
+      "El galgo"
+    ],
+    "note": "Solo aguanta esa velocidad unos segundos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0008",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿De qué se alimentan los pandas gigantes?",
+    "answer": "De bambú",
+    "accepted": [
+      "bambú"
+    ],
+    "wrong_options": [
+      "De eucalipto",
+      "De pescado"
+    ],
+    "note": "Pueden comer más de diez kilos al día.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0009",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuál es el animal más grande del mundo?",
+    "answer": "La ballena azul",
+    "accepted": [
+      "ballena azul"
+    ],
+    "wrong_options": [
+      "El elefante africano",
+      "El tiburón ballena"
+    ],
+    "note": "Puede pasar de los 25 metros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0010",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué órgano bombea la sangre?",
+    "answer": "El corazón",
+    "accepted": [
+      "corazón"
+    ],
+    "wrong_options": [
+      "El hígado",
+      "El pulmón"
+    ],
+    "note": "Late unas cien mil veces al día.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0011",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿A cuántos grados hierve el agua al nivel del mar?",
+    "answer": "A cien grados Celsius",
+    "accepted": [
+      "cien grados Celsius"
+    ],
+    "wrong_options": [
+      "A noventa grados Celsius",
+      "A ciento veinte grados Celsius"
+    ],
+    "note": "En lo alto de una montaña hierve a menos temperatura.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0012",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué planeta es conocido como el planeta rojo?",
+    "answer": "Marte",
+    "accepted": [],
+    "wrong_options": [
+      "Júpiter",
+      "Mercurio"
+    ],
+    "note": "El color se debe al óxido de hierro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0013",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué insecto fabrica miel?",
+    "answer": "La abeja",
+    "accepted": [
+      "abeja"
+    ],
+    "wrong_options": [
+      "La avispa común",
+      "La mosca"
+    ],
+    "note": "Se comunican bailando dónde hay flores.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0014",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama la cría de la rana?",
+    "answer": "Renacuajo",
+    "accepted": [],
+    "wrong_options": [
+      "Alevín",
+      "Oruga"
+    ],
+    "note": "Respira por branquias hasta que se transforma.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0015",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el metal líquido a temperatura ambiente que se usaba en los termómetros?",
+    "answer": "El mercurio",
+    "accepted": [
+      "mercurio"
+    ],
+    "wrong_options": [
+      "El plomo",
+      "El estaño"
+    ],
+    "note": "Dejó de usarse porque es tóxico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0016",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del oro?",
+    "answer": "Au",
+    "accepted": [],
+    "wrong_options": [
+      "Ag",
+      "Or"
+    ],
+    "note": "Viene del latín «aurum». Ag es la plata.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0017",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Quién propuso la teoría de la relatividad?",
+    "answer": "Albert Einstein",
+    "accepted": [],
+    "wrong_options": [
+      "Isaac Newton",
+      "Niels Bohr"
+    ],
+    "note": "El Nobel, sin embargo, se lo dieron por el efecto fotoeléctrico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0018",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "answer": "El fémur",
+    "accepted": [
+      "fémur"
+    ],
+    "wrong_options": [
+      "La tibia",
+      "El húmero"
+    ],
+    "note": "Es el del muslo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0019",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué mamífero puede volar de verdad?",
+    "answer": "El murciélago",
+    "accepted": [
+      "murciélago"
+    ],
+    "wrong_options": [
+      "La ardilla voladora",
+      "El colugo"
+    ],
+    "note": "Los otros dos solo planean.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0020",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué estrella es la más cercana a la Tierra?",
+    "answer": "El Sol",
+    "accepted": [
+      "Sol"
+    ],
+    "wrong_options": [
+      "Próxima Centauri",
+      "Sirio"
+    ],
+    "note": "Su luz tarda unos ocho minutos en llegar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0021",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Quién descubrió la penicilina?",
+    "answer": "Alexander Fleming",
+    "accepted": [],
+    "wrong_options": [
+      "Louis Pasteur",
+      "Robert Koch"
+    ],
+    "note": "Fue en 1928, gracias a un moho que contaminó un cultivo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0022",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué vitamina fabrica la piel con el sol?",
+    "answer": "La vitamina D",
+    "accepted": [
+      "vitamina D"
+    ],
+    "wrong_options": [
+      "La vitamina C",
+      "La vitamina A"
+    ],
+    "note": "Ayuda a absorber el calcio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0023",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué parte de la planta hace casi toda la fotosíntesis?",
+    "answer": "Las hojas",
+    "accepted": [],
+    "wrong_options": [
+      "Las raíces",
+      "Las flores"
+    ],
+    "note": "La clorofila es lo que las hace verdes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0024",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos cromosomas tiene normalmente una célula humana?",
+    "answer": "46",
+    "accepted": [],
+    "wrong_options": [
+      "44",
+      "48"
+    ],
+    "note": "Van en 23 parejas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0025",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué científica descubrió el radio y el polonio con su marido?",
+    "answer": "Marie Curie",
+    "accepted": [],
+    "wrong_options": [
+      "Lise Meitner",
+      "Rosalind Franklin"
+    ],
+    "note": "El polonio se llama así por su Polonia natal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0026",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "answer": "La piel",
+    "accepted": [
+      "piel"
+    ],
+    "wrong_options": [
+      "El hígado",
+      "El intestino"
+    ],
+    "note": "El hígado es el mayor de los internos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0027",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué premio Nobel español demostró que las neuronas son células separadas?",
+    "answer": "Santiago Ramón y Cajal",
+    "accepted": [],
+    "wrong_options": [
+      "Severo Ochoa",
+      "Gregorio Marañón"
+    ],
+    "note": "Compartió el Nobel de 1906 con Golgi, que pensaba lo contrario.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0028",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué elemento tiene el número atómico 1?",
+    "answer": "El hidrógeno",
+    "accepted": [
+      "hidrógeno"
+    ],
+    "wrong_options": [
+      "El helio",
+      "El litio"
+    ],
+    "note": "Es el más abundante del universo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0029",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cómo se llama la capa de la Tierra entre la corteza y el núcleo?",
+    "answer": "El manto",
+    "accepted": [
+      "manto"
+    ],
+    "wrong_options": [
+      "La litosfera",
+      "La astenosfera"
+    ],
+    "note": "Ocupa más del 80 % del volumen del planeta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0030",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué gas da a los refrescos sus burbujas?",
+    "answer": "El dióxido de carbono",
+    "accepted": [
+      "dióxido de carbono"
+    ],
+    "wrong_options": [
+      "El nitrógeno",
+      "El oxígeno"
+    ],
+    "note": "Al disolverse en agua forma ácido carbónico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0031",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cuántos dientes tiene una dentadura humana adulta completa?",
+    "answer": "32",
+    "accepted": [],
+    "wrong_options": [
+      "28",
+      "36"
+    ],
+    "note": "Contando las cuatro muelas del juicio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0032",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué planeta gira casi tumbado?",
+    "answer": "Urano",
+    "accepted": [],
+    "wrong_options": [
+      "Neptuno",
+      "Saturno"
+    ],
+    "note": "Su eje está inclinado unos 98 grados.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0033",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Quién ordenó los elementos en la tabla periódica de 1869?",
+    "answer": "Dmitri Mendeléyev",
+    "accepted": [],
+    "wrong_options": [
+      "Antoine Lavoisier",
+      "John Dalton"
+    ],
+    "note": "Dejó huecos para elementos que aún no se conocían.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0034",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué unidad mide la resistencia eléctrica?",
+    "answer": "El ohmio",
+    "accepted": [
+      "ohmio"
+    ],
+    "wrong_options": [
+      "El voltio",
+      "El amperio"
+    ],
+    "note": "Se representa con la letra griega omega.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0035",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué mamífero pone huevos, además del equidna?",
+    "answer": "El ornitorrinco",
+    "accepted": [
+      "ornitorrinco"
+    ],
+    "wrong_options": [
+      "El canguro",
+      "El koala"
+    ],
+    "note": "El macho tiene, además, un espolón venenoso.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0036",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué célula de la sangre transporta el oxígeno?",
+    "answer": "El glóbulo rojo",
+    "accepted": [
+      "glóbulo rojo"
+    ],
+    "wrong_options": [
+      "El glóbulo blanco",
+      "La plaqueta"
+    ],
+    "note": "Lo hace gracias a la hemoglobina.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0037",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cuál es la luna más grande del sistema solar?",
+    "answer": "Ganímedes",
+    "accepted": [],
+    "wrong_options": [
+      "Titán",
+      "Calisto"
+    ],
+    "note": "Gira alrededor de Júpiter y es mayor que Mercurio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0038",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué monje descubrió las leyes de la herencia con guisantes?",
+    "answer": "Gregor Mendel",
+    "accepted": [],
+    "wrong_options": [
+      "Charles Darwin",
+      "Jean-Baptiste Lamarck"
+    ],
+    "note": "Casi nadie le hizo caso hasta 1900.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0039",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué mide la escala de Mohs?",
+    "answer": "La dureza de los minerales",
+    "accepted": [
+      "dureza de los minerales"
+    ],
+    "wrong_options": [
+      "La fuerza del viento",
+      "La acidez"
+    ],
+    "note": "Va del talco, el 1, al diamante, el 10.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0040",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿En qué parte de la célula está casi todo el ADN humano?",
+    "answer": "En el núcleo",
+    "accepted": [
+      "el núcleo"
+    ],
+    "wrong_options": [
+      "En la membrana",
+      "En los ribosomas"
+    ],
+    "note": "Una pequeña parte está en las mitocondrias.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0041",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuál es el satélite natural de la Tierra?",
+    "answer": "La Luna",
+    "accepted": [
+      "Luna"
+    ],
+    "wrong_options": [
+      "Fobos",
+      "Europa"
+    ],
+    "note": "Está a unos 384.000 kilómetros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0042",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuántos planetas tiene el sistema solar?",
+    "answer": "Ocho",
+    "accepted": [
+      "8"
+    ],
+    "wrong_options": [
+      "Nueve",
+      "Siete"
+    ],
+    "note": "Plutón pasó a ser planeta enano en 2006.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0043",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Con qué sentido usamos la nariz?",
+    "answer": "El olfato",
+    "accepted": [
+      "olfato"
+    ],
+    "wrong_options": [
+      "El gusto",
+      "El oído"
+    ],
+    "note": "Influye mucho en el sabor de la comida.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0044",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué animal es conocido por cambiar de color?",
+    "answer": "El camaleón",
+    "accepted": [
+      "camaleón"
+    ],
+    "wrong_options": [
+      "El cocodrilo",
+      "El erizo"
+    ],
+    "note": "Lo hace sobre todo por la temperatura y el estado de ánimo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0045",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el agua en estado sólido?",
+    "answer": "Hielo",
+    "accepted": [],
+    "wrong_options": [
+      "Vapor",
+      "Rocío"
+    ],
+    "note": "Flota porque es menos denso que el agua.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0046",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuál es el animal más alto del mundo?",
+    "answer": "La jirafa",
+    "accepted": [
+      "jirafa"
+    ],
+    "wrong_options": [
+      "El elefante",
+      "El avestruz"
+    ],
+    "note": "Tiene siete vértebras en el cuello, como nosotros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0047",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué ave no vuela y vive en la Antártida?",
+    "answer": "El pingüino",
+    "accepted": [
+      "pingüino"
+    ],
+    "wrong_options": [
+      "La gaviota",
+      "El albatros"
+    ],
+    "note": "Nada muy bien.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0048",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuántas patas tiene un insecto?",
+    "answer": "Seis",
+    "accepted": [
+      "6"
+    ],
+    "wrong_options": [
+      "Ocho",
+      "Cuatro"
+    ],
+    "note": "Su cuerpo se divide en cabeza, tórax y abdomen.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0049",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿En qué se transforma una oruga?",
+    "answer": "En mariposa",
+    "accepted": [
+      "mariposa"
+    ],
+    "wrong_options": [
+      "En abeja",
+      "En libélula"
+    ],
+    "note": "Algunas se convierten en polillas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0050",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué necesita una planta para hacer la fotosíntesis, además de agua y aire?",
+    "answer": "Luz",
+    "accepted": [],
+    "wrong_options": [
+      "Sal",
+      "Viento"
+    ],
+    "note": "Sirve la del sol o la artificial.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0051",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cuántos sentidos se enseñan tradicionalmente en el colegio?",
+    "answer": "Cinco",
+    "accepted": [
+      "5"
+    ],
+    "wrong_options": [
+      "Cuatro",
+      "Siete"
+    ],
+    "note": "También tenemos otros, como el equilibrio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0052",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué animal hace telarañas?",
+    "answer": "La araña",
+    "accepted": [
+      "araña"
+    ],
+    "wrong_options": [
+      "La hormiga",
+      "El escorpión"
+    ],
+    "note": "La seda es muy resistente para lo fina que es.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0053",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el científico que estudia las estrellas?",
+    "answer": "Astrónomo",
+    "accepted": [],
+    "wrong_options": [
+      "Geólogo",
+      "Botánico"
+    ],
+    "note": "El geólogo estudia la Tierra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0054",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué órgano usamos para pensar?",
+    "answer": "El cerebro",
+    "accepted": [
+      "cerebro"
+    ],
+    "wrong_options": [
+      "El corazón",
+      "El estómago"
+    ],
+    "note": "Gasta cerca de la quinta parte de la energía del cuerpo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0055",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué fuerza hace que las cosas caigan al suelo?",
+    "answer": "La gravedad",
+    "accepted": [
+      "gravedad"
+    ],
+    "wrong_options": [
+      "El magnetismo",
+      "La electricidad"
+    ],
+    "note": "En la Luna es unas seis veces menor.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0056",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué mamífero marino es famoso por su inteligencia y sus chasquidos?",
+    "answer": "El delfín",
+    "accepted": [
+      "delfín"
+    ],
+    "wrong_options": [
+      "El tiburón",
+      "El atún"
+    ],
+    "note": "El tiburón y el atún son peces.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0057",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué dinosaurio tenía tres cuernos?",
+    "answer": "El triceratops",
+    "accepted": [
+      "triceratops"
+    ],
+    "wrong_options": [
+      "El tiranosaurio",
+      "El velociraptor"
+    ],
+    "note": "Era herbívoro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0058",
+    "category": "science",
+    "difficulty": "easy",
+    "text": "¿Qué cae de las nubes cuando hace mucho frío?",
+    "answer": "Nieve",
+    "accepted": [],
+    "wrong_options": [
+      "Rocío",
+      "Niebla"
+    ],
+    "note": "Casi todos los cristales tienen seis lados.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0059",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el planeta más cercano al Sol?",
+    "answer": "Mercurio",
+    "accepted": [],
+    "wrong_options": [
+      "Venus",
+      "Marte"
+    ],
+    "note": "Un año allí dura 88 días terrestres.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0060",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el planeta más caliente del sistema solar?",
+    "answer": "Venus",
+    "accepted": [],
+    "wrong_options": [
+      "Mercurio",
+      "Marte"
+    ],
+    "note": "Su atmósfera atrapa el calor.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0061",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿En qué galaxia está la Tierra?",
+    "answer": "En la Vía Láctea",
+    "accepted": [
+      "la Vía Láctea"
+    ],
+    "wrong_options": [
+      "En Andrómeda",
+      "En Sagitario"
+    ],
+    "note": "Andrómeda es la gran galaxia vecina.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0062",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es la fórmula química del agua?",
+    "answer": "H2O",
+    "accepted": [],
+    "wrong_options": [
+      "CO2",
+      "O2"
+    ],
+    "note": "Dos átomos de hidrógeno y uno de oxígeno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0063",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del hierro?",
+    "answer": "Fe",
+    "accepted": [],
+    "wrong_options": [
+      "Hi",
+      "Ir"
+    ],
+    "note": "Viene del latín «ferrum».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0064",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del sodio?",
+    "answer": "Na",
+    "accepted": [],
+    "wrong_options": [
+      "So",
+      "S"
+    ],
+    "note": "Viene de «natrium». La S es el azufre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0065",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué mineral es el más duro?",
+    "answer": "El diamante",
+    "accepted": [
+      "diamante"
+    ],
+    "wrong_options": [
+      "El cuarzo",
+      "El topacio"
+    ],
+    "note": "Es carbono puro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0066",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿De qué elemento están hechos el grafito y el diamante?",
+    "answer": "De carbono",
+    "accepted": [
+      "carbono"
+    ],
+    "wrong_options": [
+      "De silicio",
+      "De plomo"
+    ],
+    "note": "Cambia cómo se colocan los átomos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0067",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El origen de las especies»?",
+    "answer": "Charles Darwin",
+    "accepted": [],
+    "wrong_options": [
+      "Alfred Russel Wallace",
+      "Thomas Huxley"
+    ],
+    "note": "Se publicó en 1859.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0068",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Quién formuló la ley de la gravitación universal?",
+    "answer": "Isaac Newton",
+    "accepted": [],
+    "wrong_options": [
+      "Galileo Galilei",
+      "Johannes Kepler"
+    ],
+    "note": "La publicó en 1687.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0069",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué órgano produce la insulina?",
+    "answer": "El páncreas",
+    "accepted": [
+      "páncreas"
+    ],
+    "wrong_options": [
+      "El hígado",
+      "El riñón"
+    ],
+    "note": "Regula el azúcar de la sangre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0070",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué órganos filtran la sangre y producen la orina?",
+    "answer": "Los riñones",
+    "accepted": [
+      "riñones"
+    ],
+    "wrong_options": [
+      "Los pulmones",
+      "Los ovarios"
+    ],
+    "note": "Se puede vivir con uno solo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0071",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué vitamina falta en quien tiene escorbuto?",
+    "answer": "La vitamina C",
+    "accepted": [
+      "vitamina C"
+    ],
+    "wrong_options": [
+      "La vitamina D",
+      "La vitamina K"
+    ],
+    "note": "Lo sufrían los marineros en los viajes largos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0072",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué grupo sanguíneo es donante universal de glóbulos rojos?",
+    "answer": "El cero negativo",
+    "accepted": [
+      "cero negativo"
+    ],
+    "wrong_options": [
+      "El AB positivo",
+      "El A positivo"
+    ],
+    "note": "El AB positivo es el receptor universal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0073",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántas cavidades tiene el corazón humano?",
+    "answer": "Cuatro",
+    "accepted": [
+      "4"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Tres"
+    ],
+    "note": "Dos aurículas y dos ventrículos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0074",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el hueso de la rodilla?",
+    "answer": "La rótula",
+    "accepted": [
+      "rótula"
+    ],
+    "wrong_options": [
+      "El radio",
+      "La clavícula"
+    ],
+    "note": "Los bebés la tienen casi toda de cartílago.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0075",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué instrumento mide los terremotos?",
+    "answer": "El sismógrafo",
+    "accepted": [
+      "sismógrafo"
+    ],
+    "wrong_options": [
+      "El barómetro",
+      "El anemómetro"
+    ],
+    "note": "El anemómetro mide el viento.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0076",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué mide un barómetro?",
+    "answer": "La presión atmosférica",
+    "accepted": [
+      "presión atmosférica"
+    ],
+    "wrong_options": [
+      "La temperatura",
+      "La humedad"
+    ],
+    "note": "Si baja de golpe, suele venir mal tiempo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0077",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué es más rápido, la luz o el sonido?",
+    "answer": "La luz",
+    "accepted": [
+      "luz"
+    ],
+    "wrong_options": [
+      "El sonido",
+      "Van igual"
+    ],
+    "note": "Por eso vemos el rayo antes de oír el trueno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0078",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué animal duerme colgado boca abajo en cuevas?",
+    "answer": "El murciélago",
+    "accepted": [
+      "murciélago"
+    ],
+    "wrong_options": [
+      "El búho",
+      "El perezoso"
+    ],
+    "note": "Muchos se orientan con ultrasonidos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0079",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿A qué grupo de animales pertenece la ballena?",
+    "answer": "A los mamíferos",
+    "accepted": [],
+    "wrong_options": [
+      "A los peces",
+      "A los anfibios"
+    ],
+    "note": "Respira aire y da leche a sus crías.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0080",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué árbol da bellotas?",
+    "answer": "La encina",
+    "accepted": [
+      "encina"
+    ],
+    "wrong_options": [
+      "El pino",
+      "El olivo"
+    ],
+    "note": "También las dan el roble y el alcornoque.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0081",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿De qué árbol se saca el corcho?",
+    "answer": "Del alcornoque",
+    "accepted": [],
+    "wrong_options": [
+      "Del castaño",
+      "Del abedul"
+    ],
+    "note": "Se descorteza cada nueve años, más o menos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0082",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Quién creó la vacuna contra la viruela?",
+    "answer": "Edward Jenner",
+    "accepted": [],
+    "wrong_options": [
+      "Louis Pasteur",
+      "Jonas Salk"
+    ],
+    "note": "Salk creó la primera vacuna eficaz contra la polio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0083",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué partícula del átomo tiene carga negativa?",
+    "answer": "El electrón",
+    "accepted": [
+      "electrón"
+    ],
+    "wrong_options": [
+      "El protón",
+      "El neutrón"
+    ],
+    "note": "El neutrón no tiene carga.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0084",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué gas noble se usa en los globos que flotan?",
+    "answer": "El helio",
+    "accepted": [
+      "helio"
+    ],
+    "wrong_options": [
+      "El neón",
+      "El argón"
+    ],
+    "note": "Se descubrió antes en el Sol que en la Tierra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0085",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué elemento químico tiene por símbolo la W?",
+    "answer": "El wolframio",
+    "accepted": [
+      "wolframio"
+    ],
+    "wrong_options": [
+      "El vanadio",
+      "El osmio"
+    ],
+    "note": "Lo aislaron en 1783 los hermanos Elhuyar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0086",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cuál es el hueso más pequeño del cuerpo?",
+    "answer": "El estribo",
+    "accepted": [
+      "estribo"
+    ],
+    "wrong_options": [
+      "El martillo",
+      "El yunque"
+    ],
+    "note": "Los tres están en el oído medio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0087",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cuál es el pH del agua pura a 25 grados?",
+    "answer": "Siete",
+    "accepted": [
+      "7"
+    ],
+    "wrong_options": [
+      "Cinco",
+      "Nueve"
+    ],
+    "note": "Por debajo es ácido y por encima, básico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0088",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué científica obtuvo la «fotografía 51» del ADN en su laboratorio?",
+    "answer": "Rosalind Franklin",
+    "accepted": [],
+    "wrong_options": [
+      "Dorothy Hodgkin",
+      "Barbara McClintock"
+    ],
+    "note": "Fue clave para descubrir la doble hélice.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0089",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿A qué temperatura está el cero absoluto, en grados Celsius y sin decimales?",
+    "answer": "A 273 bajo cero",
+    "accepted": [],
+    "wrong_options": [
+      "A 100 bajo cero",
+      "A 300 bajo cero"
+    ],
+    "note": "Exactamente, a 273,15 bajo cero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0090",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué matemática escribió el primer programa publicado para la máquina de Babbage?",
+    "answer": "Ada Lovelace",
+    "accepted": [],
+    "wrong_options": [
+      "Sophie Germain",
+      "Emmy Noether"
+    ],
+    "note": "Era hija de lord Byron.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0091",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué premio reciben los matemáticos menores de cuarenta años?",
+    "answer": "La medalla Fields",
+    "accepted": [
+      "medalla Fields"
+    ],
+    "wrong_options": [
+      "El premio Abel",
+      "El premio Turing"
+    ],
+    "note": "Se entrega cada cuatro años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0092",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué capa de la atmósfera contiene la mayor parte del ozono?",
+    "answer": "La estratosfera",
+    "accepted": [
+      "estratosfera"
+    ],
+    "wrong_options": [
+      "La troposfera",
+      "La mesosfera"
+    ],
+    "note": "Nos protege de los rayos ultravioleta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0093",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué científico propuso que los continentes se mueven?",
+    "answer": "Alfred Wegener",
+    "accepted": [],
+    "wrong_options": [
+      "Charles Lyell",
+      "James Hutton"
+    ],
+    "note": "Lo propuso en 1912 y casi nadie lo creyó.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0094",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Cómo se llama el proceso por el que un sólido pasa directamente a gas?",
+    "answer": "Sublimación",
+    "accepted": [],
+    "wrong_options": [
+      "Evaporación",
+      "Fusión"
+    ],
+    "note": "Le pasa al hielo seco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0095",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué orgánulo produce la mayor parte de la energía de la célula?",
+    "answer": "La mitocondria",
+    "accepted": [
+      "mitocondria"
+    ],
+    "wrong_options": [
+      "El ribosoma",
+      "El lisosoma"
+    ],
+    "note": "Tiene su propio ADN.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0096",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué español ganó el Nobel de Medicina en 1959?",
+    "answer": "Severo Ochoa",
+    "accepted": [],
+    "wrong_options": [
+      "Santiago Ramón y Cajal",
+      "Joan Oró"
+    ],
+    "note": "Lo compartió con Arthur Kornberg.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0097",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué unidad mide la frecuencia?",
+    "answer": "El hercio",
+    "accepted": [
+      "hercio"
+    ],
+    "wrong_options": [
+      "El vatio",
+      "El julio"
+    ],
+    "note": "Un hercio es una vez por segundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0098",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué sonda envió en 1990 la foto «Un punto azul pálido»?",
+    "answer": "La Voyager 1",
+    "accepted": [
+      "Voyager 1"
+    ],
+    "wrong_options": [
+      "La Pioneer 10",
+      "La Cassini"
+    ],
+    "note": "La Tierra ocupa menos de un píxel.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0099",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué planeta descubrió William Herschel en 1781?",
+    "answer": "Urano",
+    "accepted": [],
+    "wrong_options": [
+      "Neptuno",
+      "Saturno"
+    ],
+    "note": "Fue el primero descubierto con telescopio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0100",
+    "category": "science",
+    "difficulty": "hard",
+    "text": "¿Qué animal vivo es el reptil más grande?",
+    "answer": "El cocodrilo marino",
+    "accepted": [
+      "cocodrilo marino"
+    ],
+    "wrong_options": [
+      "El dragón de Komodo",
+      "La tortuga laúd"
+    ],
+    "note": "Puede pasar de los seis metros.",
+    "source_url": null,
+    "status": "draft"
+  }
+]

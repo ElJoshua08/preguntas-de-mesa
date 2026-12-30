@@ -1,0 +1,13 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "What the interface may ask of the phone",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "haptics:allow-vibrate",
+    "haptics:allow-impact-feedback",
+    "haptics:allow-selection-feedback",
+    "table:default"
+  ]
+}

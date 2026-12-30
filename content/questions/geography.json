@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "geo-0001",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por Zaragoza?",
+    "answer": "El Ebro",
+    "accepted": [
+      "Ebro"
+    ],
+    "wrong_options": [
+      "El Tajo",
+      "El Duero"
+    ],
+    "note": "Desemboca en el Mediterráneo, en el delta que lleva su nombre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0002",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Australia?",
+    "answer": "Canberra",
+    "accepted": [],
+    "wrong_options": [
+      "Sídney",
+      "Melbourne"
+    ],
+    "note": "Se construyó aposta porque Sídney y Melbourne no se ponían de acuerdo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0003",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué país está Machu Picchu?",
+    "answer": "Perú",
+    "accepted": [],
+    "wrong_options": [
+      "Bolivia",
+      "Ecuador"
+    ],
+    "note": "A unos 2.400 metros de altura, en la región de Cuzco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0004",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué país europeo tiene forma de bota?",
+    "answer": "Italia",
+    "accepted": [],
+    "wrong_options": [
+      "Grecia",
+      "Croacia"
+    ],
+    "note": "Y parece que le da una patada a Sicilia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0005",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Francia?",
+    "answer": "París",
+    "accepted": [],
+    "wrong_options": [
+      "Lyon",
+      "Marsella"
+    ],
+    "note": "La torre Eiffel se levantó allí para la Exposición Universal de 1889.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0006",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué océano separa Europa de América?",
+    "answer": "El Atlántico",
+    "accepted": [
+      "Atlántico"
+    ],
+    "wrong_options": [
+      "El Pacífico",
+      "El Índico"
+    ],
+    "note": "Es el segundo más grande, por detrás del Pacífico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0007",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué continente está Egipto?",
+    "answer": "En África",
+    "accepted": [
+      "África"
+    ],
+    "wrong_options": [
+      "En Asia",
+      "En Europa"
+    ],
+    "note": "Aunque la península del Sinaí ya se considera Asia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0008",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Portugal?",
+    "answer": "Lisboa",
+    "accepted": [],
+    "wrong_options": [
+      "Oporto",
+      "Coímbra"
+    ],
+    "note": "Está junto a la desembocadura del Tajo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0009",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la montaña más alta del mundo?",
+    "answer": "El Everest",
+    "accepted": [
+      "Everest"
+    ],
+    "wrong_options": [
+      "El K2",
+      "El Mont Blanc"
+    ],
+    "note": "Mide unos 8.849 metros sobre el nivel del mar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0010",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué comunidad autónoma está Sevilla?",
+    "answer": "En Andalucía",
+    "accepted": [
+      "Andalucía"
+    ],
+    "wrong_options": [
+      "En Extremadura",
+      "En Murcia"
+    ],
+    "note": "Es también la capital de la comunidad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0011",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué país tiene una hoja de arce en la bandera?",
+    "answer": "Canadá",
+    "accepted": [],
+    "wrong_options": [
+      "Suiza",
+      "Australia"
+    ],
+    "note": "La bandera actual es de 1965.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0012",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué ciudad está el Coliseo?",
+    "answer": "En Roma",
+    "accepted": [
+      "Roma"
+    ],
+    "wrong_options": [
+      "En Atenas",
+      "En Nápoles"
+    ],
+    "note": "Lo inauguró el emperador Tito en el año 80.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0013",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué archipiélago español está frente a la costa africana?",
+    "answer": "Las Canarias",
+    "accepted": [],
+    "wrong_options": [
+      "Las Baleares",
+      "Las Cíes"
+    ],
+    "note": "Fuerteventura está a unos cien kilómetros de África.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0014",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Japón?",
+    "answer": "Tokio",
+    "accepted": [],
+    "wrong_options": [
+      "Kioto",
+      "Osaka"
+    ],
+    "note": "Antes se llamaba Edo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0015",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Turquía?",
+    "answer": "Ankara",
+    "accepted": [],
+    "wrong_options": [
+      "Estambul",
+      "Esmirna"
+    ],
+    "note": "Lo es desde 1923; Estambul es más grande, pero no es la capital.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0016",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué cordillera separa España de Francia?",
+    "answer": "Los Pirineos",
+    "accepted": [],
+    "wrong_options": [
+      "Los Alpes",
+      "Los Picos de Europa"
+    ],
+    "note": "Su cima más alta es el Aneto.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0017",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué estrecho separa España de Marruecos?",
+    "answer": "El de Gibraltar",
+    "accepted": [
+      "de Gibraltar"
+    ],
+    "wrong_options": [
+      "El de Mesina",
+      "El del Bósforo"
+    ],
+    "note": "En su parte más angosta mide unos 14 kilómetros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0018",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Canadá?",
+    "answer": "Ottawa",
+    "accepted": [],
+    "wrong_options": [
+      "Toronto",
+      "Montreal"
+    ],
+    "note": "Está en el límite entre Ontario y Quebec.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0019",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es el río más largo de la península ibérica?",
+    "answer": "El Tajo",
+    "accepted": [
+      "Tajo"
+    ],
+    "wrong_options": [
+      "El Ebro",
+      "El Duero"
+    ],
+    "note": "Pasa de los mil kilómetros. El Ebro es el más largo de los que solo recorren España.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0020",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué país tiene por capital Nairobi?",
+    "answer": "Kenia",
+    "accepted": [],
+    "wrong_options": [
+      "Tanzania",
+      "Etiopía"
+    ],
+    "note": "Tiene un parque nacional con leones junto a la ciudad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0021",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es el país más pequeño del mundo?",
+    "answer": "Ciudad del Vaticano",
+    "accepted": [],
+    "wrong_options": [
+      "Mónaco",
+      "San Marino"
+    ],
+    "note": "Ocupa menos de medio kilómetro cuadrado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0022",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué isla está el Teide?",
+    "answer": "En Tenerife",
+    "accepted": [
+      "Tenerife"
+    ],
+    "wrong_options": [
+      "En La Palma",
+      "En Gran Canaria"
+    ],
+    "note": "Con 3.715 metros, es el pico más alto de España.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0023",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué mar baña las costas de Croacia?",
+    "answer": "El Adriático",
+    "accepted": [
+      "Adriático"
+    ],
+    "wrong_options": [
+      "El Egeo",
+      "El Negro"
+    ],
+    "note": "La separa de Italia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0024",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Nueva Zelanda?",
+    "answer": "Wellington",
+    "accepted": [],
+    "wrong_options": [
+      "Auckland",
+      "Christchurch"
+    ],
+    "note": "Está en el extremo sur de la Isla Norte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0025",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué desierto ocupa gran parte del norte de Chile?",
+    "answer": "El de Atacama",
+    "accepted": [
+      "de Atacama"
+    ],
+    "wrong_options": [
+      "El de Gobi",
+      "El de Sonora"
+    ],
+    "note": "Es uno de los lugares más secos del planeta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0026",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia española está Mérida?",
+    "answer": "En Badajoz",
+    "accepted": [
+      "Badajoz"
+    ],
+    "wrong_options": [
+      "En Cáceres",
+      "En Toledo"
+    ],
+    "note": "Es la capital de Extremadura, pero no de provincia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0027",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Kazajistán?",
+    "answer": "Astaná",
+    "accepted": [],
+    "wrong_options": [
+      "Almatý",
+      "Biskek"
+    ],
+    "note": "Entre 2019 y 2022 se llamó Nursultán.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0028",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país rodea por completo a Lesoto?",
+    "answer": "Sudáfrica",
+    "accepted": [],
+    "wrong_options": [
+      "Botsuana",
+      "Mozambique"
+    ],
+    "note": "Todo Lesoto está por encima de los mil metros de altitud.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0029",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es el lago más profundo del mundo?",
+    "answer": "El Baikal",
+    "accepted": [
+      "Baikal"
+    ],
+    "wrong_options": [
+      "El Tanganica",
+      "El Superior"
+    ],
+    "note": "Está en Siberia y supera los 1.600 metros de profundidad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0030",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿En qué país está la ciudad de Tombuctú?",
+    "answer": "En Mali",
+    "accepted": [
+      "Mali"
+    ],
+    "wrong_options": [
+      "En Níger",
+      "En Chad"
+    ],
+    "note": "Fue un gran centro comercial y de estudio del islam.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0031",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país tiene una bandera que no es rectangular?",
+    "answer": "Nepal",
+    "accepted": [],
+    "wrong_options": [
+      "Bután",
+      "Sri Lanka"
+    ],
+    "note": "Son dos triángulos superpuestos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0032",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Birmania?",
+    "answer": "Naipyidó",
+    "accepted": [],
+    "wrong_options": [
+      "Rangún",
+      "Mandalay"
+    ],
+    "note": "Sustituyó a Rangún en 2005.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0033",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué río pasa por Budapest, Viena y Belgrado?",
+    "answer": "El Danubio",
+    "accepted": [
+      "Danubio"
+    ],
+    "wrong_options": [
+      "El Rin",
+      "El Elba"
+    ],
+    "note": "Atraviesa o bordea diez países.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0034",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿A qué país pertenecen las islas Feroe?",
+    "answer": "A Dinamarca",
+    "accepted": [
+      "Dinamarca"
+    ],
+    "wrong_options": [
+      "A Noruega",
+      "A Islandia"
+    ],
+    "note": "Tienen gobierno propio y no forman parte de la Unión Europea.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0035",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué dos países comparten la isla de La Española?",
+    "answer": "Haití y República Dominicana",
+    "accepted": [],
+    "wrong_options": [
+      "Cuba y Jamaica",
+      "Trinidad y Tobago"
+    ],
+    "note": "Colón la llamó así en 1492.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0036",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Eslovenia?",
+    "answer": "Liubliana",
+    "accepted": [],
+    "wrong_options": [
+      "Zagreb",
+      "Bratislava"
+    ],
+    "note": "El dragón es el símbolo de la ciudad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0037",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿En qué país está el salar de Uyuni?",
+    "answer": "En Bolivia",
+    "accepted": [
+      "Bolivia"
+    ],
+    "wrong_options": [
+      "En Argentina",
+      "En Perú"
+    ],
+    "note": "Es el mayor desierto de sal del mundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0038",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es el punto más bajo de la superficie terrestre?",
+    "answer": "La orilla del mar Muerto",
+    "accepted": [
+      "orilla del mar Muerto"
+    ],
+    "wrong_options": [
+      "El valle de la Muerte",
+      "La depresión de Turfán"
+    ],
+    "note": "Está a más de 400 metros bajo el nivel del mar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0039",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país africano fue colonia española hasta 1968?",
+    "answer": "Guinea Ecuatorial",
+    "accepted": [],
+    "wrong_options": [
+      "Angola",
+      "Gabón"
+    ],
+    "note": "El español sigue siendo una de sus lenguas oficiales.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0040",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Mongolia?",
+    "answer": "Ulán Bator",
+    "accepted": [],
+    "wrong_options": [
+      "Taskent",
+      "Pionyang"
+    ],
+    "note": "Es una de las capitales más frías del mundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0041",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Italia?",
+    "answer": "Roma",
+    "accepted": [],
+    "wrong_options": [
+      "Milán",
+      "Venecia"
+    ],
+    "note": "Dentro de ella está el Vaticano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0042",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Alemania?",
+    "answer": "Berlín",
+    "accepted": [],
+    "wrong_options": [
+      "Múnich",
+      "Bonn"
+    ],
+    "note": "Bonn lo fue de la Alemania Occidental.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0043",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital del Reino Unido?",
+    "answer": "Londres",
+    "accepted": [],
+    "wrong_options": [
+      "Edimburgo",
+      "Mánchester"
+    ],
+    "note": "La cruza el Támesis.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0044",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué continente está Brasil?",
+    "answer": "En América",
+    "accepted": [
+      "América"
+    ],
+    "wrong_options": [
+      "En África",
+      "En Asia"
+    ],
+    "note": "Es el país más grande de América del Sur.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0045",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es el continente más frío?",
+    "answer": "La Antártida",
+    "accepted": [
+      "Antártida"
+    ],
+    "wrong_options": [
+      "Europa",
+      "Asia"
+    ],
+    "note": "No tiene población permanente, solo bases científicas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0046",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué idioma se habla en Brasil?",
+    "answer": "Portugués",
+    "accepted": [],
+    "wrong_options": [
+      "Español",
+      "Francés"
+    ],
+    "note": "Es el país con más hablantes de portugués.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0047",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es el océano más grande?",
+    "answer": "El Pacífico",
+    "accepted": [
+      "Pacífico"
+    ],
+    "wrong_options": [
+      "El Atlántico",
+      "El Índico"
+    ],
+    "note": "Ocupa cerca de un tercio del planeta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0048",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué país están los canales de Venecia?",
+    "answer": "En Italia",
+    "accepted": [
+      "Italia"
+    ],
+    "wrong_options": [
+      "En Francia",
+      "En Grecia"
+    ],
+    "note": "La ciudad se reparte entre más de cien islas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0049",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué mar baña Valencia?",
+    "answer": "El Mediterráneo",
+    "accepted": [
+      "Mediterráneo"
+    ],
+    "wrong_options": [
+      "El Cantábrico",
+      "El Rojo"
+    ],
+    "note": "El Cantábrico está en el norte de España.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0050",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Grecia?",
+    "answer": "Atenas",
+    "accepted": [],
+    "wrong_options": [
+      "Esparta",
+      "Salónica"
+    ],
+    "note": "La Acrópolis domina la ciudad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0051",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué ciudad española está la Alhambra?",
+    "answer": "En Granada",
+    "accepted": [
+      "Granada"
+    ],
+    "wrong_options": [
+      "En Córdoba",
+      "En Sevilla"
+    ],
+    "note": "Fue palacio y fortaleza de los reyes nazaríes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0052",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué país es famoso por sus canguros?",
+    "answer": "Australia",
+    "accepted": [],
+    "wrong_options": [
+      "Sudáfrica",
+      "India"
+    ],
+    "note": "También aparece uno en su escudo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0053",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué país está la Gran Muralla?",
+    "answer": "En China",
+    "accepted": [
+      "China"
+    ],
+    "wrong_options": [
+      "En Japón",
+      "En Mongolia"
+    ],
+    "note": "Suma miles de kilómetros en varios tramos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0054",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la capital de Cuba?",
+    "answer": "La Habana",
+    "accepted": [
+      "Habana"
+    ],
+    "wrong_options": [
+      "Santiago",
+      "San Juan"
+    ],
+    "note": "San Juan es la capital de Puerto Rico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0055",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Cuál es la isla más grande de las Baleares?",
+    "answer": "Mallorca",
+    "accepted": [],
+    "wrong_options": [
+      "Menorca",
+      "Ibiza"
+    ],
+    "note": "Su capital es Palma.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0056",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿En qué ciudad está la Estatua de la Libertad?",
+    "answer": "En Nueva York",
+    "accepted": [
+      "Nueva York"
+    ],
+    "wrong_options": [
+      "En Washington",
+      "En Boston"
+    ],
+    "note": "Fue un regalo de Francia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0057",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué río pasa por Sevilla?",
+    "answer": "El Guadalquivir",
+    "accepted": [
+      "Guadalquivir"
+    ],
+    "wrong_options": [
+      "El Guadiana",
+      "El Júcar"
+    ],
+    "note": "Hasta allí llegan barcos desde el mar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0058",
+    "category": "geography",
+    "difficulty": "easy",
+    "text": "¿Qué punto cardinal está enfrente del norte?",
+    "answer": "El sur",
+    "accepted": [
+      "sur"
+    ],
+    "wrong_options": [
+      "El este",
+      "El oeste"
+    ],
+    "note": "El sol sale más o menos por el este.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0059",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Suiza?",
+    "answer": "Berna",
+    "accepted": [],
+    "wrong_options": [
+      "Zúrich",
+      "Ginebra"
+    ],
+    "note": "Zúrich es la ciudad más poblada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0060",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Marruecos?",
+    "answer": "Rabat",
+    "accepted": [],
+    "wrong_options": [
+      "Casablanca",
+      "Marrakech"
+    ],
+    "note": "Casablanca es la ciudad más poblada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0061",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Perú?",
+    "answer": "Lima",
+    "accepted": [],
+    "wrong_options": [
+      "Cuzco",
+      "Arequipa"
+    ],
+    "note": "Está junto al Pacífico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0062",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Polonia?",
+    "answer": "Varsovia",
+    "accepted": [],
+    "wrong_options": [
+      "Cracovia",
+      "Gdansk"
+    ],
+    "note": "Cracovia fue la capital antes que ella.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0063",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Noruega?",
+    "answer": "Oslo",
+    "accepted": [],
+    "wrong_options": [
+      "Bergen",
+      "Estocolmo"
+    ],
+    "note": "Durante tres siglos se llamó Cristianía.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0064",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Hungría?",
+    "answer": "Budapest",
+    "accepted": [],
+    "wrong_options": [
+      "Bucarest",
+      "Praga"
+    ],
+    "note": "Nació de la unión de Buda, Óbuda y Pest.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0065",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de la India?",
+    "answer": "Nueva Delhi",
+    "accepted": [],
+    "wrong_options": [
+      "Bombay",
+      "Calcuta"
+    ],
+    "note": "Calcuta lo fue hasta 1911.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0066",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por Londres?",
+    "answer": "El Támesis",
+    "accepted": [
+      "Támesis"
+    ],
+    "wrong_options": [
+      "El Sena",
+      "El Severn"
+    ],
+    "note": "El Sena es el río de París.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0067",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por Valladolid antes de unirse al Duero?",
+    "answer": "El Pisuerga",
+    "accepted": [
+      "Pisuerga"
+    ],
+    "wrong_options": [
+      "El Tormes",
+      "El Esla"
+    ],
+    "note": "De ahí la frase de aprovechar que pasa por Valladolid.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0068",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia está la ciudad de Gijón?",
+    "answer": "En Asturias",
+    "accepted": [
+      "Asturias"
+    ],
+    "wrong_options": [
+      "En Cantabria",
+      "En Lugo"
+    ],
+    "note": "Es la ciudad más poblada de Asturias, aunque la capital es Oviedo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0069",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de La Rioja?",
+    "answer": "Logroño",
+    "accepted": [],
+    "wrong_options": [
+      "Haro",
+      "Calahorra"
+    ],
+    "note": "Por ella pasa el Camino de Santiago.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0070",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad se reparte entre Europa y Asia?",
+    "answer": "Estambul",
+    "accepted": [],
+    "wrong_options": [
+      "Atenas",
+      "El Cairo"
+    ],
+    "note": "El Bósforo separa las dos orillas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0071",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué canal une el Mediterráneo con el mar Rojo?",
+    "answer": "El de Suez",
+    "accepted": [
+      "de Suez"
+    ],
+    "wrong_options": [
+      "El de Panamá",
+      "El de Corinto"
+    ],
+    "note": "Se abrió en 1869.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0072",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué país está la ciudad de Petra?",
+    "answer": "En Jordania",
+    "accepted": [
+      "Jordania"
+    ],
+    "wrong_options": [
+      "En Siria",
+      "En Israel"
+    ],
+    "note": "Está excavada en roca rosada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0073",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué país está Angkor Wat?",
+    "answer": "En Camboya",
+    "accepted": [
+      "Camboya"
+    ],
+    "wrong_options": [
+      "En Tailandia",
+      "En Vietnam"
+    ],
+    "note": "Aparece en la bandera del país.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0074",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la isla más grande del mundo?",
+    "answer": "Groenlandia",
+    "accepted": [],
+    "wrong_options": [
+      "Madagascar",
+      "Borneo"
+    ],
+    "note": "Pertenece a Dinamarca. Australia se considera continente.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0075",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es el desierto cálido más grande del mundo?",
+    "answer": "El Sáhara",
+    "accepted": [
+      "Sáhara"
+    ],
+    "wrong_options": [
+      "El Kalahari",
+      "El de Arabia"
+    ],
+    "note": "Ocupa buena parte del norte de África.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0076",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué país tiene un cedro en la bandera?",
+    "answer": "Líbano",
+    "accepted": [],
+    "wrong_options": [
+      "Chipre",
+      "Siria"
+    ],
+    "note": "Chipre lleva el mapa de la propia isla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0077",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Con qué dos países limita España por tierra en la península, además de Andorra?",
+    "answer": "Francia y Portugal",
+    "accepted": [],
+    "wrong_options": [
+      "Francia e Italia",
+      "Portugal y Marruecos"
+    ],
+    "note": "También tiene frontera con Gibraltar, que es territorio británico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0078",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia están las Casas Colgadas?",
+    "answer": "En Cuenca",
+    "accepted": [
+      "Cuenca"
+    ],
+    "wrong_options": [
+      "En Teruel",
+      "En Segovia"
+    ],
+    "note": "Asoman a la hoz del río Huécar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0079",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué volcán domina la ciudad de Catania?",
+    "answer": "El Etna",
+    "accepted": [
+      "Etna"
+    ],
+    "wrong_options": [
+      "El Vesubio",
+      "El Estrómboli"
+    ],
+    "note": "Es uno de los más activos de Europa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0080",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Irlanda?",
+    "answer": "Dublín",
+    "accepted": [],
+    "wrong_options": [
+      "Belfast",
+      "Cork"
+    ],
+    "note": "Belfast es la capital de Irlanda del Norte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0081",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué cordillera recorre América del Sur de norte a sur?",
+    "answer": "Los Andes",
+    "accepted": [
+      "Andes"
+    ],
+    "wrong_options": [
+      "Las Rocosas",
+      "Los Apalaches"
+    ],
+    "note": "Su cima más alta es el Aconcagua.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0082",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué comunidad autónoma está Teruel?",
+    "answer": "En Aragón",
+    "accepted": [
+      "Aragón"
+    ],
+    "wrong_options": [
+      "En Castilla-La Mancha",
+      "En la Comunidad Valenciana"
+    ],
+    "note": "Es famosa por su arte mudéjar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0083",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Bután?",
+    "answer": "Timbu",
+    "accepted": [],
+    "wrong_options": [
+      "Katmandú",
+      "Daca"
+    ],
+    "note": "El país mide su Felicidad Nacional Bruta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0084",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Etiopía?",
+    "answer": "Adís Abeba",
+    "accepted": [],
+    "wrong_options": [
+      "Asmara",
+      "Jartum"
+    ],
+    "note": "Allí tiene su sede la Unión Africana.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0085",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Letonia?",
+    "answer": "Riga",
+    "accepted": [],
+    "wrong_options": [
+      "Vilna",
+      "Tallin"
+    ],
+    "note": "Vilna es la de Lituania y Tallin, la de Estonia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0086",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Uzbekistán?",
+    "answer": "Taskent",
+    "accepted": [],
+    "wrong_options": [
+      "Samarcanda",
+      "Dusambé"
+    ],
+    "note": "Samarcanda fue capital del imperio de Tamerlán.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0087",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Senegal?",
+    "answer": "Dakar",
+    "accepted": [],
+    "wrong_options": [
+      "Bamako",
+      "Abiyán"
+    ],
+    "note": "Es la ciudad más occidental del África continental.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0088",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es el pico más alto de África?",
+    "answer": "El Kilimanjaro",
+    "accepted": [
+      "Kilimanjaro"
+    ],
+    "wrong_options": [
+      "El monte Kenia",
+      "El Toubkal"
+    ],
+    "note": "Está en Tanzania y mide 5.895 metros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0089",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es el pico más alto de la península ibérica?",
+    "answer": "El Mulhacén",
+    "accepted": [
+      "Mulhacén"
+    ],
+    "wrong_options": [
+      "El Aneto",
+      "El Veleta"
+    ],
+    "note": "Está en Sierra Nevada y mide unos 3.479 metros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0090",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿En qué país desemboca el río Danubio, junto a Ucrania?",
+    "answer": "En Rumanía",
+    "accepted": [
+      "Rumanía"
+    ],
+    "wrong_options": [
+      "En Bulgaria",
+      "En Croacia"
+    ],
+    "note": "Su delta es Patrimonio de la Humanidad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0091",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué estrecho separa Asia de América del Norte?",
+    "answer": "El de Bering",
+    "accepted": [
+      "de Bering"
+    ],
+    "wrong_options": [
+      "El de Magallanes",
+      "El de Davis"
+    ],
+    "note": "En su parte más angosta mide unos 85 kilómetros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0092",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país tiene más islas del mundo, unas 267.000?",
+    "answer": "Suecia",
+    "accepted": [],
+    "wrong_options": [
+      "Indonesia",
+      "Filipinas"
+    ],
+    "note": "La mayoría están deshabitadas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0093",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la única capital europea junto a la frontera de dos países a la vez?",
+    "answer": "Bratislava",
+    "accepted": [],
+    "wrong_options": [
+      "Viena",
+      "Luxemburgo"
+    ],
+    "note": "Limita con Austria y con Hungría.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0094",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país tiene las ciudades de Guayaquil y Cuenca?",
+    "answer": "Ecuador",
+    "accepted": [],
+    "wrong_options": [
+      "Colombia",
+      "Perú"
+    ],
+    "note": "La capital es Quito.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0095",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿En qué país está el lago Titicaca, además de en Perú?",
+    "answer": "En Bolivia",
+    "accepted": [
+      "Bolivia"
+    ],
+    "wrong_options": [
+      "En Chile",
+      "En Ecuador"
+    ],
+    "note": "Está a unos 3.800 metros de altitud.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0096",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué mar interior se ha secado casi del todo entre Kazajistán y Uzbekistán?",
+    "answer": "El mar de Aral",
+    "accepted": [
+      "mar de Aral"
+    ],
+    "wrong_options": [
+      "El mar Caspio",
+      "El mar de Azov"
+    ],
+    "note": "Los ríos que lo alimentaban se desviaron para regar algodón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0097",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Islandia?",
+    "answer": "Reikiavik",
+    "accepted": [],
+    "wrong_options": [
+      "Akureyri",
+      "Nuuk"
+    ],
+    "note": "Es la capital de Estado más al norte del mundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0098",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué pueblo español está completamente rodeado por Francia?",
+    "answer": "Llívia",
+    "accepted": [],
+    "wrong_options": [
+      "Canfranc",
+      "Roncesvalles"
+    ],
+    "note": "Pertenece a Girona y quedó así tras la Paz de los Pirineos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0099",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Cuál es la capital de Sri Lanka a efectos legislativos?",
+    "answer": "Sri Jayawardenapura Kotte",
+    "accepted": [],
+    "wrong_options": [
+      "Colombo",
+      "Kandy"
+    ],
+    "note": "Colombo es la capital comercial.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0100",
+    "category": "geography",
+    "difficulty": "hard",
+    "text": "¿Qué país tiene por moneda el zloty?",
+    "answer": "Polonia",
+    "accepted": [],
+    "wrong_options": [
+      "Hungría",
+      "Chequia"
+    ],
+    "note": "La palabra significa «dorado».",
+    "source_url": null,
+    "status": "draft"
+  }
+]

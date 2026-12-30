@@ -1,0 +1,47 @@
+import { test } from '@playwright/test'
+import { createRoom, drag, guest, judge, pick, reveal, start } from './table'
+
+// Not assertions: pictures to look at. Run with SHOTS=1.
+test.skip(!process.env.SHOTS, 'only on demand')
+
+for (const scheme of ['light', 'dark'] as const) {
+  test(`pictures, ${scheme}`, async ({ page, browser }) => {
+    await page.emulateMedia({ colorScheme: scheme })
+    const shot = (name: string, of = page) => of.screenshot({ path: `test-results/shots/${scheme}-${name}.png` })
+    await page.goto('/')
+    await shot('1-setup')
+    const code = await createRoom(page, ['Ana', 'Leo', 'Marta', 'Nico'])
+    await shot('2-lobby')
+    const leo = await guest(browser, code)
+    await leo.waitForTimeout(500)
+    await shot('3-guest', leo)
+    await leo.getByRole('button', { name: 'Leo' }).click()
+    await start(page)
+    await shot('4-board')
+    await pick(page, 'history', true)
+    await page.waitForTimeout(2500)
+    await shot('5-asking')
+    await leo.waitForTimeout(300)
+    await shot('6-rival', leo)
+    await reveal(page)
+    await page.waitForTimeout(700)
+    await shot('7-revealed')
+    await drag(page, page.locator('.answer'), 95, 0)
+    await shot('8-swipe')
+    await page.mouse.up()
+    await page.waitForTimeout(700)
+    await judge(page, true)
+    await page.waitForTimeout(500)
+    await shot('9-wedge')
+    await page.waitForTimeout(1500)
+    await pick(page, 'arts')
+    await page.getByRole('button', { name: 'Tres opciones' }).click()
+    await page.waitForTimeout(1000)
+    await shot('10-options')
+    await page.getByRole('button', { name: 'Volver a los colores' }).click()
+    await page.waitForTimeout(900)
+    await page.getByRole('button', { name: 'Menú de la partida' }).click()
+    await page.waitForTimeout(500)
+    await shot('11-menu')
+  })
+}

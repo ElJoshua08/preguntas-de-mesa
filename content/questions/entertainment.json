@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "ent-0001",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué grupo cantaba «Bohemian Rhapsody»?",
+    "answer": "Queen",
+    "accepted": [],
+    "wrong_options": [
+      "The Beatles",
+      "ABBA"
+    ],
+    "note": "Salió en 1975 y dura casi seis minutos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0002",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿En qué serie los atracadores llevan caretas de Dalí?",
+    "answer": "La casa de papel",
+    "accepted": [],
+    "wrong_options": [
+      "Élite",
+      "Vis a vis"
+    ],
+    "note": "El primer golpe es en la Fábrica Nacional de Moneda y Timbre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0003",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Volver»?",
+    "answer": "Pedro Almodóvar",
+    "accepted": [],
+    "wrong_options": [
+      "Alejandro Amenábar",
+      "Isabel Coixet"
+    ],
+    "note": "Es de 2006, con Penélope Cruz de protagonista.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0004",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cuántas cuerdas tiene una guitarra española?",
+    "answer": "Seis",
+    "accepted": [
+      "6"
+    ],
+    "wrong_options": [
+      "Cinco",
+      "Siete"
+    ],
+    "note": "De la más aguda a la más grave: mi, si, sol, re, la, mi.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0005",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿De qué color es la piel de los Simpson?",
+    "answer": "Amarilla",
+    "accepted": [],
+    "wrong_options": [
+      "Azul",
+      "Verde"
+    ],
+    "note": "La serie empezó a emitirse en 1989.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0006",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el muñeco de nieve de «Frozen»?",
+    "answer": "Olaf",
+    "accepted": [],
+    "wrong_options": [
+      "Sven",
+      "Kristoff"
+    ],
+    "note": "Sven es el reno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0007",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿En qué ciudad vive Batman?",
+    "answer": "En Gotham",
+    "accepted": [
+      "Gotham"
+    ],
+    "wrong_options": [
+      "En Metrópolis",
+      "En Star City"
+    ],
+    "note": "Metrópolis es la ciudad de Superman.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0008",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué grupo cantaba «Yellow Submarine»?",
+    "answer": "The Beatles",
+    "accepted": [],
+    "wrong_options": [
+      "The Rolling Stones",
+      "The Beach Boys"
+    ],
+    "note": "La voz principal es la de Ringo Starr.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0009",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cuántos enanitos acompañan a Blancanieves?",
+    "answer": "Siete",
+    "accepted": [
+      "7"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Ocho"
+    ],
+    "note": "En la película de Disney, solo Mudito no habla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0010",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el mejor amigo de Shrek?",
+    "answer": "Asno",
+    "accepted": [],
+    "wrong_options": [
+      "Gato",
+      "Lord Farquaad"
+    ],
+    "note": "El Gato con Botas no aparece hasta la segunda película.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0011",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué personaje dice «Yo soy tu padre» en «Star Wars»?",
+    "answer": "Darth Vader",
+    "accepted": [],
+    "wrong_options": [
+      "Obi-Wan Kenobi",
+      "Yoda"
+    ],
+    "note": "La frase exacta es «No, yo soy tu padre».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0012",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué animal es Dumbo?",
+    "answer": "Un elefante",
+    "accepted": [],
+    "wrong_options": [
+      "Un ratón",
+      "Un ciervo"
+    ],
+    "note": "El ratón es su amigo Timothy.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0013",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué arma usa Thor?",
+    "answer": "Un martillo",
+    "accepted": [],
+    "wrong_options": [
+      "Un escudo",
+      "Un arco"
+    ],
+    "note": "Se llama Mjolnir.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0014",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cuántas teclas tiene un piano normal?",
+    "answer": "88",
+    "accepted": [],
+    "wrong_options": [
+      "76",
+      "92"
+    ],
+    "note": "52 blancas y 36 negras.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0015",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Parque Jurásico»?",
+    "answer": "Steven Spielberg",
+    "accepted": [],
+    "wrong_options": [
+      "James Cameron",
+      "George Lucas"
+    ],
+    "note": "Se estrenó en 1993, el mismo año que «La lista de Schindler».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0016",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién cantaba «Thriller»?",
+    "answer": "Michael Jackson",
+    "accepted": [],
+    "wrong_options": [
+      "Prince",
+      "Stevie Wonder"
+    ],
+    "note": "El disco del mismo nombre salió en 1982.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0017",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Jack en «Titanic»?",
+    "answer": "Leonardo DiCaprio",
+    "accepted": [],
+    "wrong_options": [
+      "Brad Pitt",
+      "Matt Damon"
+    ],
+    "note": "Compartía protagonismo con Kate Winslet.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0018",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué película de Amenábar ganó el Óscar a la mejor película extranjera?",
+    "answer": "Mar adentro",
+    "accepted": [],
+    "wrong_options": [
+      "Los otros",
+      "Tesis"
+    ],
+    "note": "Cuenta la historia de Ramón Sampedro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0019",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso la música de «Star Wars»?",
+    "answer": "John Williams",
+    "accepted": [],
+    "wrong_options": [
+      "Hans Zimmer",
+      "Ennio Morricone"
+    ],
+    "note": "También es suya la de «Tiburón» y la de «Indiana Jones».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0020",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué país nació el grupo ABBA?",
+    "answer": "En Suecia",
+    "accepted": [
+      "Suecia"
+    ],
+    "wrong_options": [
+      "En Noruega",
+      "En Dinamarca"
+    ],
+    "note": "Ganaron Eurovisión en 1974 con «Waterloo».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0021",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el protagonista de «Breaking Bad»?",
+    "answer": "Walter White",
+    "accepted": [],
+    "wrong_options": [
+      "Jesse Pinkman",
+      "Saul Goodman"
+    ],
+    "note": "Era profesor de química.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0022",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Mediterráneo»?",
+    "answer": "Joan Manuel Serrat",
+    "accepted": [],
+    "wrong_options": [
+      "Joaquín Sabina",
+      "Víctor Manuel"
+    ],
+    "note": "Es de 1971.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0023",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué película animada tiene un cocinero ayudado por una rata?",
+    "answer": "Ratatouille",
+    "accepted": [],
+    "wrong_options": [
+      "Los Aristogatos",
+      "Coco"
+    ],
+    "note": "La rata se llama Remy.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0024",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién interpretó a la primera Mary Poppins del cine?",
+    "answer": "Julie Andrews",
+    "accepted": [],
+    "wrong_options": [
+      "Audrey Hepburn",
+      "Judy Garland"
+    ],
+    "note": "Ganó el Óscar por ese papel.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0025",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué serie aparece la cafetería Central Perk?",
+    "answer": "Friends",
+    "accepted": [],
+    "wrong_options": [
+      "Seinfeld",
+      "Cheers"
+    ],
+    "note": "El nombre juega con Central Park.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0026",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué instrumento tocaba Paco de Lucía?",
+    "answer": "La guitarra",
+    "accepted": [
+      "guitarra"
+    ],
+    "wrong_options": [
+      "El piano",
+      "El violín"
+    ],
+    "note": "Popularizó el cajón peruano en el flamenco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0027",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «Viridiana»?",
+    "answer": "Luis Buñuel",
+    "accepted": [],
+    "wrong_options": [
+      "Luis García Berlanga",
+      "Carlos Saura"
+    ],
+    "note": "Ganó la Palma de Oro en Cannes en 1961.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0028",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué película ganó el primer Óscar a la mejor película?",
+    "answer": "Alas",
+    "accepted": [],
+    "wrong_options": [
+      "Metrópolis",
+      "El cantor de jazz"
+    ],
+    "note": "Era muda y trataba de aviadores de la Primera Guerra Mundial.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0029",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién compuso la ópera «Carmen»?",
+    "answer": "Georges Bizet",
+    "accepted": [],
+    "wrong_options": [
+      "Giuseppe Verdi",
+      "Manuel de Falla"
+    ],
+    "note": "Era francés, y murió sin saber el éxito que tendría.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0030",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «Los siete samuráis»?",
+    "answer": "Akira Kurosawa",
+    "accepted": [],
+    "wrong_options": [
+      "Yasujiro Ozu",
+      "Hayao Miyazaki"
+    ],
+    "note": "«Los siete magníficos» es su versión en el Oeste.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0031",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué grupo publicó el disco «The Dark Side of the Moon»?",
+    "answer": "Pink Floyd",
+    "accepted": [],
+    "wrong_options": [
+      "Led Zeppelin",
+      "Genesis"
+    ],
+    "note": "Salió en 1973; en la portada hay un prisma.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0032",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Con qué canción ganó Massiel Eurovisión?",
+    "answer": "La, la, la",
+    "accepted": [],
+    "wrong_options": [
+      "Vivo cantando",
+      "Eres tú"
+    ],
+    "note": "Fue en 1968. «Vivo cantando» ganó un año después, con Salomé.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0033",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién escribió la música de «El amor brujo»?",
+    "answer": "Manuel de Falla",
+    "accepted": [],
+    "wrong_options": [
+      "Isaac Albéniz",
+      "Enrique Granados"
+    ],
+    "note": "Incluye la «Danza ritual del fuego».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0034",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué director hizo «El resplandor»?",
+    "answer": "Stanley Kubrick",
+    "accepted": [],
+    "wrong_options": [
+      "Brian De Palma",
+      "Alfred Hitchcock"
+    ],
+    "note": "A Stephen King, autor de la novela, no le gustó.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0035",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién escribió la canción «Suzanne»?",
+    "answer": "Leonard Cohen",
+    "accepted": [],
+    "wrong_options": [
+      "Bob Dylan",
+      "Neil Young"
+    ],
+    "note": "Antes de ser canción fue un poema.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0036",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Cómo se llama el ordenador de «2001: Una odisea del espacio»?",
+    "answer": "HAL 9000",
+    "accepted": [],
+    "wrong_options": [
+      "Skynet",
+      "Deep Thought"
+    ],
+    "note": "Se despide cantando «Daisy Bell».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0037",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué actriz protagonizó «Mujeres al borde de un ataque de nervios»?",
+    "answer": "Carmen Maura",
+    "accepted": [],
+    "wrong_options": [
+      "Victoria Abril",
+      "Marisa Paredes"
+    ],
+    "note": "Hacía de Pepa, actriz de doblaje.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0038",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Cuántas sinfonías numeradas completó Beethoven?",
+    "answer": "Nueve",
+    "accepted": [
+      "9"
+    ],
+    "wrong_options": [
+      "Siete",
+      "Doce"
+    ],
+    "note": "Cuando estrenó la última ya estaba sordo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0039",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «Bienvenido, Míster Marshall»?",
+    "answer": "Luis García Berlanga",
+    "accepted": [],
+    "wrong_options": [
+      "Juan Antonio Bardem",
+      "José Luis Cuerda"
+    ],
+    "note": "Es de 1953 y se rodó en Guadalix de la Sierra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0040",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué músico de jazz tocaba la trompeta en «Kind of Blue»?",
+    "answer": "Miles Davis",
+    "accepted": [],
+    "wrong_options": [
+      "Louis Armstrong",
+      "Chet Baker"
+    ],
+    "note": "John Coltrane tocaba el saxo tenor en ese disco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0041",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué personaje vive en una piña debajo del mar?",
+    "answer": "Bob Esponja",
+    "accepted": [],
+    "wrong_options": [
+      "Patricio",
+      "Nemo"
+    ],
+    "note": "Su vecino Calamardo vive en una cabeza de piedra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0042",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿De qué color es Pikachu?",
+    "answer": "Amarillo",
+    "accepted": [],
+    "wrong_options": [
+      "Azul",
+      "Rojo"
+    ],
+    "note": "Es un Pokémon de tipo eléctrico.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0043",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el león protagonista de «El rey león»?",
+    "answer": "Simba",
+    "accepted": [],
+    "wrong_options": [
+      "Mufasa",
+      "Scar"
+    ],
+    "note": "Mufasa es su padre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0044",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué pez busca Marlin?",
+    "answer": "Nemo",
+    "accepted": [],
+    "wrong_options": [
+      "Dory",
+      "Gill"
+    ],
+    "note": "Nemo es su hijo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0045",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿En qué escuela estudia Harry Potter?",
+    "answer": "En Hogwarts",
+    "accepted": [
+      "Hogwarts"
+    ],
+    "wrong_options": [
+      "En Beauxbatons",
+      "En Durmstrang"
+    ],
+    "note": "Harry pertenece a la casa Gryffindor.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0046",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el vaquero de «Toy Story»?",
+    "answer": "Woody",
+    "accepted": [],
+    "wrong_options": [
+      "Buzz",
+      "Rex"
+    ],
+    "note": "Buzz Lightyear es el guardián espacial.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0047",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué fontanero con bigote rescata a la princesa Peach?",
+    "answer": "Mario",
+    "accepted": [],
+    "wrong_options": [
+      "Luigi",
+      "Wario"
+    ],
+    "note": "Luigi es su hermano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0048",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué profesión tiene Indiana Jones?",
+    "answer": "Arqueólogo",
+    "accepted": [],
+    "wrong_options": [
+      "Piloto",
+      "Médico"
+    ],
+    "note": "Le dan miedo las serpientes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0049",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué cantante colombiana hizo «Waka Waka»?",
+    "answer": "Shakira",
+    "accepted": [],
+    "wrong_options": [
+      "Karol G",
+      "Fanny Lu"
+    ],
+    "note": "Fue la canción del Mundial de Sudáfrica.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0050",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿De qué color es la ropa de Papá Pitufo?",
+    "answer": "Roja",
+    "accepted": [],
+    "wrong_options": [
+      "Blanca",
+      "Azul"
+    ],
+    "note": "Los demás pitufos suelen vestir de blanco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0051",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué superhéroe es picado por una araña?",
+    "answer": "Spider-Man",
+    "accepted": [],
+    "wrong_options": [
+      "Iron Man",
+      "Hulk"
+    ],
+    "note": "Su nombre real es Peter Parker.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0052",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué instrumento tocaba Jimi Hendrix?",
+    "answer": "La guitarra",
+    "accepted": [
+      "guitarra"
+    ],
+    "wrong_options": [
+      "La batería",
+      "El piano"
+    ],
+    "note": "Era zurdo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0053",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el perro de Tintín?",
+    "answer": "Milú",
+    "accepted": [],
+    "wrong_options": [
+      "Ideafix",
+      "Snoopy"
+    ],
+    "note": "Ideafix es el perro de Obélix.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0054",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Quién es el mejor amigo de Astérix?",
+    "answer": "Obélix",
+    "accepted": [],
+    "wrong_options": [
+      "Panorámix",
+      "Asurancetúrix"
+    ],
+    "note": "Se cayó de pequeño en la marmita de la poción.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0055",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué hermanas protagonizan «Frozen»?",
+    "answer": "Elsa y Anna",
+    "accepted": [],
+    "wrong_options": [
+      "Ariel y Úrsula",
+      "Mérida y Elinor"
+    ],
+    "note": "Elsa es la que congela las cosas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0056",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué extraterrestre quería llamar a su casa en una película de 1982?",
+    "answer": "E. T.",
+    "accepted": [],
+    "wrong_options": [
+      "Alf",
+      "Stitch"
+    ],
+    "note": "La dirigió Steven Spielberg.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0057",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué actor inglés de bombín y bigote hizo «Tiempos modernos»?",
+    "answer": "Charles Chaplin",
+    "accepted": [],
+    "wrong_options": [
+      "Buster Keaton",
+      "Groucho Marx"
+    ],
+    "note": "Su personaje más famoso era Charlot.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0058",
+    "category": "entertainment",
+    "difficulty": "easy",
+    "text": "¿Qué grupo cantaba «Dancing Queen»?",
+    "answer": "ABBA",
+    "accepted": [],
+    "wrong_options": [
+      "Boney M.",
+      "Bee Gees"
+    ],
+    "note": "La canción es de 1976.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0059",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Psicosis»?",
+    "answer": "Alfred Hitchcock",
+    "accepted": [],
+    "wrong_options": [
+      "Orson Welles",
+      "Billy Wilder"
+    ],
+    "note": "La escena de la ducha se rodó en una semana.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0060",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «El padrino»?",
+    "answer": "Francis Ford Coppola",
+    "accepted": [],
+    "wrong_options": [
+      "Martin Scorsese",
+      "Sergio Leone"
+    ],
+    "note": "Está basada en la novela de Mario Puzo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0061",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Pulp Fiction»?",
+    "answer": "Quentin Tarantino",
+    "accepted": [],
+    "wrong_options": [
+      "Robert Rodriguez",
+      "David Lynch"
+    ],
+    "note": "Ganó la Palma de Oro en 1994.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0062",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Forrest Gump?",
+    "answer": "Tom Hanks",
+    "accepted": [],
+    "wrong_options": [
+      "Robin Williams",
+      "Tom Cruise"
+    ],
+    "note": "Le dio su segundo Óscar seguido.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0063",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Like a Virgin»?",
+    "answer": "Madonna",
+    "accepted": [],
+    "wrong_options": [
+      "Cyndi Lauper",
+      "Whitney Houston"
+    ],
+    "note": "Es de 1984.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0064",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién era el cantante de Nirvana?",
+    "answer": "Kurt Cobain",
+    "accepted": [],
+    "wrong_options": [
+      "Eddie Vedder",
+      "Dave Grohl"
+    ],
+    "note": "Dave Grohl era el batería y luego fundó Foo Fighters.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0065",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿De qué país era Bob Marley?",
+    "answer": "De Jamaica",
+    "accepted": [
+      "Jamaica"
+    ],
+    "wrong_options": [
+      "De Cuba",
+      "De Trinidad y Tobago"
+    ],
+    "note": "Hizo famoso el reggae en todo el mundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0066",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor español ganó un Óscar por «No es país para viejos»?",
+    "answer": "Javier Bardem",
+    "accepted": [],
+    "wrong_options": [
+      "Antonio Banderas",
+      "Luis Tosar"
+    ],
+    "note": "Fue el primer actor español en ganar uno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0067",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Con qué película ganó un Óscar Penélope Cruz?",
+    "answer": "Vicky Cristina Barcelona",
+    "accepted": [],
+    "wrong_options": [
+      "Volver",
+      "Todo sobre mi madre"
+    ],
+    "note": "La dirigió Woody Allen.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0068",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Todo sobre mi madre»?",
+    "answer": "Pedro Almodóvar",
+    "accepted": [],
+    "wrong_options": [
+      "Fernando Trueba",
+      "Isabel Coixet"
+    ],
+    "note": "Ganó el Óscar a la mejor película extranjera.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0069",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el hotel de «El resplandor»?",
+    "answer": "Overlook",
+    "accepted": [],
+    "wrong_options": [
+      "Bates",
+      "Gran Budapest"
+    ],
+    "note": "El motel Bates es el de «Psicosis».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0070",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién cantaba «Un ramito de violetas»?",
+    "answer": "Cecilia",
+    "accepted": [],
+    "wrong_options": [
+      "Jeanette",
+      "Mari Trini"
+    ],
+    "note": "Murió con 27 años en un accidente de coche.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0071",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «Hijo de la luna»?",
+    "answer": "Mecano",
+    "accepted": [],
+    "wrong_options": [
+      "Presuntos Implicados",
+      "La Oreja de Van Gogh"
+    ],
+    "note": "La compuso José María Cano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0072",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué cantaor grabó «La leyenda del tiempo»?",
+    "answer": "Camarón de la Isla",
+    "accepted": [],
+    "wrong_options": [
+      "Enrique Morente",
+      "José Mercé"
+    ],
+    "note": "Era de San Fernando, en Cádiz.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0073",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso «Las cuatro estaciones»?",
+    "answer": "Antonio Vivaldi",
+    "accepted": [],
+    "wrong_options": [
+      "Johann Sebastian Bach",
+      "Joseph Haydn"
+    ],
+    "note": "Son cuatro conciertos para violín.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0074",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso «La flauta mágica»?",
+    "answer": "Mozart",
+    "accepted": [],
+    "wrong_options": [
+      "Beethoven",
+      "Schubert"
+    ],
+    "note": "La estrenó en Viena pocas semanas antes de morir.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0075",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué serie luchan los Stark y los Lannister?",
+    "answer": "Juego de tronos",
+    "accepted": [],
+    "wrong_options": [
+      "Vikingos",
+      "The Witcher"
+    ],
+    "note": "Se basa en los libros de George R. R. Martin.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0076",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué película de James Cameron ocurre en la luna Pandora?",
+    "answer": "Avatar",
+    "accepted": [],
+    "wrong_options": [
+      "Aliens",
+      "Abyss"
+    ],
+    "note": "Sus habitantes son los na'vi.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0077",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué estudio japonés hizo «El viaje de Chihiro»?",
+    "answer": "Studio Ghibli",
+    "accepted": [],
+    "wrong_options": [
+      "Toei Animation",
+      "Madhouse"
+    ],
+    "note": "La dirigió Hayao Miyazaki.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0078",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién hizo de Terminator?",
+    "answer": "Arnold Schwarzenegger",
+    "accepted": [],
+    "wrong_options": [
+      "Sylvester Stallone",
+      "Dolph Lundgren"
+    ],
+    "note": "Después fue gobernador de California.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0079",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Cuántas líneas tiene un pentagrama?",
+    "answer": "Cinco",
+    "accepted": [
+      "5"
+    ],
+    "wrong_options": [
+      "Cuatro",
+      "Seis"
+    ],
+    "note": "Y cuatro espacios entre ellas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0080",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué cantante era conocido como «el Rey del rock»?",
+    "answer": "Elvis Presley",
+    "accepted": [],
+    "wrong_options": [
+      "Chuck Berry",
+      "Buddy Holly"
+    ],
+    "note": "Vivía en Graceland, en Memphis.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0081",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad pasa casi toda la película «Casablanca»?",
+    "answer": "En Casablanca",
+    "accepted": [
+      "Casablanca"
+    ],
+    "wrong_options": [
+      "En París",
+      "En Lisboa"
+    ],
+    "note": "Se rodó casi entera en un estudio de California.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0082",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Rolling in the Deep»?",
+    "answer": "Adele",
+    "accepted": [],
+    "wrong_options": [
+      "Amy Winehouse",
+      "Duffy"
+    ],
+    "note": "Abre su disco «21».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0083",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «Ciudadano Kane»?",
+    "answer": "Orson Welles",
+    "accepted": [],
+    "wrong_options": [
+      "John Ford",
+      "Howard Hawks"
+    ],
+    "note": "Tenía 25 años y también era el protagonista.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0084",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «El séptimo sello»?",
+    "answer": "Ingmar Bergman",
+    "accepted": [],
+    "wrong_options": [
+      "Carl Theodor Dreyer",
+      "Andréi Tarkovski"
+    ],
+    "note": "Un caballero juega al ajedrez con la Muerte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0085",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «La dolce vita»?",
+    "answer": "Federico Fellini",
+    "accepted": [],
+    "wrong_options": [
+      "Vittorio De Sica",
+      "Luchino Visconti"
+    ],
+    "note": "De un personaje suyo viene la palabra «paparazzi».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0086",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «El espíritu de la colmena»?",
+    "answer": "Víctor Erice",
+    "accepted": [],
+    "wrong_options": [
+      "José Luis Borau",
+      "Pilar Miró"
+    ],
+    "note": "La niña protagonista era Ana Torrent.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0087",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién compuso el «Concierto de Aranjuez»?",
+    "answer": "Joaquín Rodrigo",
+    "accepted": [],
+    "wrong_options": [
+      "Joaquín Turina",
+      "Federico Mompou"
+    ],
+    "note": "Se quedó ciego a los tres años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0088",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién compuso «La consagración de la primavera»?",
+    "answer": "Ígor Stravinski",
+    "accepted": [],
+    "wrong_options": [
+      "Serguéi Prokófiev",
+      "Dmitri Shostakóvich"
+    ],
+    "note": "El estreno, en París, acabó en alboroto.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0089",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién compuso la ópera «El barbero de Sevilla» de 1816?",
+    "answer": "Gioachino Rossini",
+    "accepted": [],
+    "wrong_options": [
+      "Gaetano Donizetti",
+      "Vincenzo Bellini"
+    ],
+    "note": "«Las bodas de Fígaro», de Mozart, cuenta lo que pasa después.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0090",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué compositor escribió «El anillo del nibelungo»?",
+    "answer": "Richard Wagner",
+    "accepted": [],
+    "wrong_options": [
+      "Richard Strauss",
+      "Gustav Mahler"
+    ],
+    "note": "Son cuatro óperas y unas quince horas de música.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0091",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué cantante era conocida como «Lady Day»?",
+    "answer": "Billie Holiday",
+    "accepted": [],
+    "wrong_options": [
+      "Ella Fitzgerald",
+      "Nina Simone"
+    ],
+    "note": "El apodo se lo puso el saxofonista Lester Young.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0092",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué grupo grabó «London Calling»?",
+    "answer": "The Clash",
+    "accepted": [],
+    "wrong_options": [
+      "Sex Pistols",
+      "The Jam"
+    ],
+    "note": "La portada muestra un bajo a punto de romperse contra el suelo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0093",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién hizo de Drácula en la película de 1931?",
+    "answer": "Bela Lugosi",
+    "accepted": [],
+    "wrong_options": [
+      "Boris Karloff",
+      "Christopher Lee"
+    ],
+    "note": "Karloff fue el monstruo de Frankenstein.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0094",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué película de Fritz Lang de 1927 muestra una ciudad del futuro?",
+    "answer": "Metrópolis",
+    "accepted": [],
+    "wrong_options": [
+      "M",
+      "Nosferatu"
+    ],
+    "note": "«Nosferatu» es de Murnau.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0095",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué actriz protagonizó «Desayuno con diamantes»?",
+    "answer": "Audrey Hepburn",
+    "accepted": [],
+    "wrong_options": [
+      "Grace Kelly",
+      "Katharine Hepburn"
+    ],
+    "note": "En ella canta «Moon River».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0096",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién dirigió «Los santos inocentes»?",
+    "answer": "Mario Camus",
+    "accepted": [],
+    "wrong_options": [
+      "Carlos Saura",
+      "Vicente Aranda"
+    ],
+    "note": "Paco Rabal y Alfredo Landa fueron premiados en Cannes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0097",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Cómo se llama el trineo de «Ciudadano Kane»?",
+    "answer": "Rosebud",
+    "accepted": [],
+    "wrong_options": [
+      "Xanadú",
+      "Bluebird"
+    ],
+    "note": "Xanadú es la mansión.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0098",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Quién creó la serie «Twin Peaks» con Mark Frost?",
+    "answer": "David Lynch",
+    "accepted": [],
+    "wrong_options": [
+      "Chris Carter",
+      "Tim Burton"
+    ],
+    "note": "Todo empieza con la muerte de Laura Palmer.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0099",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué bailarín protagonizó la película «Carmen», de Carlos Saura?",
+    "answer": "Antonio Gades",
+    "accepted": [],
+    "wrong_options": [
+      "Vicente Escudero",
+      "Farruco"
+    ],
+    "note": "También bailó en «Bodas de sangre» y en «El amor brujo».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0100",
+    "category": "entertainment",
+    "difficulty": "hard",
+    "text": "¿Qué instrumento tocaba Pau Casals?",
+    "answer": "El violonchelo",
+    "accepted": [
+      "violonchelo"
+    ],
+    "wrong_options": [
+      "El violín",
+      "El piano"
+    ],
+    "note": "Recuperó las suites de Bach para ese instrumento.",
+    "source_url": null,
+    "status": "draft"
+  }
+]

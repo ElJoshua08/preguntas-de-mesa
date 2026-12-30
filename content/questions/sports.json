@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "spo-0001",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas casillas tiene un tablero de ajedrez?",
+    "answer": "64",
+    "accepted": [
+      "Sesenta y cuatro"
+    ],
+    "wrong_options": [
+      "48",
+      "81"
+    ],
+    "note": "Ocho por ocho, la mitad de cada color.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0002",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Sobre qué superficie se juega Roland Garros?",
+    "answer": "Tierra batida",
+    "accepted": [],
+    "wrong_options": [
+      "Hierba",
+      "Pista dura"
+    ],
+    "note": "La hierba es la de Wimbledon.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0003",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos jugadores por equipo hay en pista en baloncesto?",
+    "answer": "Cinco",
+    "accepted": [
+      "5"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Siete"
+    ],
+    "note": "Con siete, contando al portero, se juega al balonmano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0004",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cada cuántos años hay Juegos Olímpicos de verano?",
+    "answer": "Cada cuatro",
+    "accepted": [
+      "4"
+    ],
+    "wrong_options": [
+      "Cada dos",
+      "Cada cinco"
+    ],
+    "note": "Los de Tokio 2020 se jugaron en 2021, pero conservaron el nombre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0005",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos jugadores empiezan por equipo en un partido de fútbol?",
+    "answer": "Once",
+    "accepted": [
+      "11"
+    ],
+    "wrong_options": [
+      "Diez",
+      "Doce"
+    ],
+    "note": "Contando al portero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0006",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué deporte destacó Rafa Nadal?",
+    "answer": "En el tenis",
+    "accepted": [
+      "el tenis"
+    ],
+    "wrong_options": [
+      "En el golf",
+      "En el pádel"
+    ],
+    "note": "Ganó catorce veces Roland Garros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0007",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos aros tiene el símbolo olímpico?",
+    "answer": "Cinco",
+    "accepted": [
+      "5"
+    ],
+    "wrong_options": [
+      "Cuatro",
+      "Seis"
+    ],
+    "note": "Representan la unión de los cinco continentes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0008",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué pieza del ajedrez se mueve en forma de ele?",
+    "answer": "El caballo",
+    "accepted": [
+      "caballo"
+    ],
+    "wrong_options": [
+      "El alfil",
+      "La torre"
+    ],
+    "note": "Es la única que puede saltar sobre otras.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0009",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿De qué color es el maillot del líder del Tour de Francia?",
+    "answer": "Amarillo",
+    "accepted": [],
+    "wrong_options": [
+      "Rosa",
+      "Rojo"
+    ],
+    "note": "El rosa es el del Giro y el rojo, el de la Vuelta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0010",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos puntos suman las caras opuestas de un dado?",
+    "answer": "Siete",
+    "accepted": [
+      "7"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Ocho"
+    ],
+    "note": "Uno y seis, dos y cinco, tres y cuatro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0011",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué arte marcial olímpico consiste en derribar al rival sin golpearlo?",
+    "answer": "El judo",
+    "accepted": [
+      "judo"
+    ],
+    "wrong_options": [
+      "El taekwondo",
+      "El kárate"
+    ],
+    "note": "Lo creó Jigoro Kano en 1882.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0012",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos minutos dura un partido de fútbol sin contar el añadido?",
+    "answer": "Noventa",
+    "accepted": [
+      "90"
+    ],
+    "wrong_options": [
+      "Ochenta",
+      "Cien"
+    ],
+    "note": "Dos partes de cuarenta y cinco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0013",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué pieza hay que proteger por encima de todas en el ajedrez?",
+    "answer": "El rey",
+    "accepted": [
+      "rey"
+    ],
+    "wrong_options": [
+      "La dama",
+      "La torre"
+    ],
+    "note": "«Jaque mate» quiere decir que ya no tiene escapatoria.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0014",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué juego se compran calles y se construyen hoteles?",
+    "answer": "En el Monopoly",
+    "accepted": [
+      "el Monopoly"
+    ],
+    "wrong_options": [
+      "En el Cluedo",
+      "En el Risk"
+    ],
+    "note": "La versión española usaba calles de Madrid.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0015",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial de fútbol masculino de 2010?",
+    "answer": "España",
+    "accepted": [],
+    "wrong_options": [
+      "Países Bajos",
+      "Alemania"
+    ],
+    "note": "Iniesta marcó en la prórroga de la final.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0016",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad española se celebraron los Juegos Olímpicos de 1992?",
+    "answer": "En Barcelona",
+    "accepted": [
+      "Barcelona"
+    ],
+    "wrong_options": [
+      "En Madrid",
+      "En Sevilla"
+    ],
+    "note": "Ese año Sevilla tuvo la Exposición Universal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0017",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos kilómetros tiene un maratón, sin contar los metros?",
+    "answer": "42",
+    "accepted": [],
+    "wrong_options": [
+      "40",
+      "45"
+    ],
+    "note": "Son 42 kilómetros y 195 metros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0018",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué deporte practicaba Michael Phelps?",
+    "answer": "Natación",
+    "accepted": [],
+    "wrong_options": [
+      "Atletismo",
+      "Remo"
+    ],
+    "note": "Ganó 28 medallas olímpicas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0019",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos puntos vale un triple en baloncesto?",
+    "answer": "Tres",
+    "accepted": [
+      "3"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Cuatro"
+    ],
+    "note": "La línea está más lejos en la NBA que en Europa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0020",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas cartas tiene una baraja francesa sin comodines?",
+    "answer": "52",
+    "accepted": [],
+    "wrong_options": [
+      "48",
+      "54"
+    ],
+    "note": "Cuatro palos de trece cartas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0021",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el torneo de tenis que se juega en Londres sobre hierba?",
+    "answer": "Wimbledon",
+    "accepted": [],
+    "wrong_options": [
+      "Abierto de Australia",
+      "Roland Garros"
+    ],
+    "note": "Los jugadores tienen que vestir de blanco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0022",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Quién ganó cinco Tours de Francia seguidos entre 1991 y 1995?",
+    "answer": "Miguel Induráin",
+    "accepted": [],
+    "wrong_options": [
+      "Pedro Delgado",
+      "Eddy Merckx"
+    ],
+    "note": "Fue el primero en ganar cinco consecutivos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0023",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué deporte se hace un «hoyo en uno»?",
+    "answer": "En el golf",
+    "accepted": [
+      "el golf"
+    ],
+    "wrong_options": [
+      "En el billar",
+      "En el críquet"
+    ],
+    "note": "También se le llama «ace».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0024",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas fichas tiene un dominó clásico?",
+    "answer": "28",
+    "accepted": [],
+    "wrong_options": [
+      "24",
+      "32"
+    ],
+    "note": "Van de la doble blanca al doble seis.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0025",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué deporte se usan el florete, la espada y el sable?",
+    "answer": "En la esgrima",
+    "accepted": [
+      "la esgrima"
+    ],
+    "wrong_options": [
+      "En el kendo",
+      "En el pentatlón antiguo"
+    ],
+    "note": "Son tres modalidades distintas, cada una con sus reglas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0026",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué país es originario el sumo?",
+    "answer": "De Japón",
+    "accepted": [
+      "Japón"
+    ],
+    "wrong_options": [
+      "De China",
+      "De Corea"
+    ],
+    "note": "Pierde quien sale del círculo o toca el suelo con algo que no sean los pies.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0027",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos?",
+    "answer": "En Atenas",
+    "accepted": [
+      "Atenas"
+    ],
+    "wrong_options": [
+      "En París",
+      "En Londres"
+    ],
+    "note": "Fue en 1896; los siguientes, en París.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0028",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué país ganó el primer Mundial de fútbol, en 1930?",
+    "answer": "Uruguay",
+    "accepted": [],
+    "wrong_options": [
+      "Brasil",
+      "Argentina"
+    ],
+    "note": "También fue el anfitrión.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0029",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué gimnasta logró el primer diez olímpico, en 1976?",
+    "answer": "Nadia Comaneci",
+    "accepted": [],
+    "wrong_options": [
+      "Olga Korbut",
+      "Larisa Latýnina"
+    ],
+    "note": "El marcador no estaba preparado y mostró un 1,00.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0030",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Quién ganó cuatro oros en los Juegos de Berlín de 1936?",
+    "answer": "Jesse Owens",
+    "accepted": [],
+    "wrong_options": [
+      "Carl Lewis",
+      "Paavo Nurmi"
+    ],
+    "note": "Carl Lewis igualó la hazaña en 1984.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0031",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuántos delanteros tiene un equipo de rugby a quince?",
+    "answer": "Ocho",
+    "accepted": [
+      "8"
+    ],
+    "wrong_options": [
+      "Siete",
+      "Nueve"
+    ],
+    "note": "Son los que forman la melé; los otros siete son los tres cuartos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0032",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué ajedrecista perdió contra el ordenador Deep Blue en 1997?",
+    "answer": "Garri Kaspárov",
+    "accepted": [],
+    "wrong_options": [
+      "Anatoli Kárpov",
+      "Bobby Fischer"
+    ],
+    "note": "Un año antes le había ganado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0033",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuántos hoyos tiene un campo de golf completo?",
+    "answer": "Dieciocho",
+    "accepted": [
+      "18"
+    ],
+    "wrong_options": [
+      "Dieciséis",
+      "Veinte"
+    ],
+    "note": "El número se fijó en Saint Andrews, Escocia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0034",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuántas casillas numeradas tiene una ruleta europea, contando el cero?",
+    "answer": "37",
+    "accepted": [],
+    "wrong_options": [
+      "36",
+      "38"
+    ],
+    "note": "La americana tiene 38, porque añade un doble cero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0035",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué boxeador se llamaba antes Cassius Clay?",
+    "answer": "Muhammad Ali",
+    "accepted": [],
+    "wrong_options": [
+      "Joe Frazier",
+      "George Foreman"
+    ],
+    "note": "Cambió de nombre en 1964, al convertirse al islam.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0036",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿En qué deporte se compite por la Jarra de las Cien Guineas?",
+    "answer": "En la vela",
+    "accepted": [
+      "la vela"
+    ],
+    "wrong_options": [
+      "En el remo",
+      "En la motonáutica"
+    ],
+    "note": "Es el trofeo de la Copa América, que se disputa desde 1851.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0037",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué española ganó el oro olímpico en bádminton en Río 2016?",
+    "answer": "Carolina Marín",
+    "accepted": [],
+    "wrong_options": [
+      "Lydia Valentín",
+      "Mireia Belmonte"
+    ],
+    "note": "Es de Huelva.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0038",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿En qué juego de mesa se colocan piedras blancas y negras en 19 por 19 líneas?",
+    "answer": "En el go",
+    "accepted": [
+      "el go"
+    ],
+    "wrong_options": [
+      "En las damas",
+      "En el backgammon"
+    ],
+    "note": "Nació en China hace más de dos mil años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0039",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuánto pesa la bola de lanzamiento de peso masculina, en kilos?",
+    "answer": "7,26",
+    "accepted": [],
+    "wrong_options": [
+      "6",
+      "8"
+    ],
+    "note": "En la categoría femenina son cuatro kilos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0040",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué saltador cambió el salto de altura al pasar el listón de espaldas?",
+    "answer": "Dick Fosbury",
+    "accepted": [],
+    "wrong_options": [
+      "Bob Beamon",
+      "Javier Sotomayor"
+    ],
+    "note": "Ganó con ese estilo en México 1968.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0041",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Con qué parte del cuerpo no puede tocar el balón un jugador de campo en fútbol?",
+    "answer": "Con las manos",
+    "accepted": [
+      "las manos"
+    ],
+    "wrong_options": [
+      "Con la cabeza",
+      "Con el pecho"
+    ],
+    "note": "Sí puede en los saques de banda.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0042",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué tarjeta expulsa a un futbolista?",
+    "answer": "La roja",
+    "accepted": [
+      "roja"
+    ],
+    "wrong_options": [
+      "La amarilla",
+      "La verde"
+    ],
+    "note": "Dos amarillas también suponen la expulsión.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0043",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué se usa para golpear la pelota en tenis?",
+    "answer": "Una raqueta",
+    "accepted": [],
+    "wrong_options": [
+      "Un bate",
+      "Un palo"
+    ],
+    "note": "El bate es de béisbol.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0044",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos lados tiene un dado normal?",
+    "answer": "Seis",
+    "accepted": [
+      "6"
+    ],
+    "wrong_options": [
+      "Ocho",
+      "Cuatro"
+    ],
+    "note": "Los juegos de rol usan también otros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0045",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué juego gritas una palabra al completar el cartón?",
+    "answer": "En el bingo",
+    "accepted": [
+      "el bingo"
+    ],
+    "wrong_options": [
+      "En el parchís",
+      "En el dominó"
+    ],
+    "note": "Antes se puede cantar línea.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0046",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántos colores de fichas tiene el parchís clásico?",
+    "answer": "Cuatro",
+    "accepted": [
+      "4"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Seis"
+    ],
+    "note": "Amarillo, azul, rojo y verde.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0047",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué dices cuando te queda una sola carta en un famoso juego de cartas de colores?",
+    "answer": "Uno",
+    "accepted": [
+      "1"
+    ],
+    "wrong_options": [
+      "Mus",
+      "Chinchón"
+    ],
+    "note": "Si se te olvida, robas cartas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0048",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué deporte se tiran bolos?",
+    "answer": "En los bolos",
+    "accepted": [
+      "los bolos"
+    ],
+    "wrong_options": [
+      "En la petanca",
+      "En el golf"
+    ],
+    "note": "Tirarlos todos de una vez es un pleno o «strike».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0049",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué material tiene la medalla del segundo puesto?",
+    "answer": "Plata",
+    "accepted": [],
+    "wrong_options": [
+      "Bronce",
+      "Oro"
+    ],
+    "note": "El tercer puesto se lleva el bronce.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0050",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Sobre qué se deslizan los patinadores artísticos en invierno?",
+    "answer": "Sobre hielo",
+    "accepted": [],
+    "wrong_options": [
+      "Sobre nieve",
+      "Sobre arena"
+    ],
+    "note": "Es deporte olímpico de invierno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0051",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué deporte se practica con tabla sobre las olas?",
+    "answer": "El surf",
+    "accepted": [
+      "surf"
+    ],
+    "wrong_options": [
+      "El remo",
+      "El buceo"
+    ],
+    "note": "Se hizo olímpico en Tokio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0052",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué deporte se usa una red alta y se golpea el balón con las manos?",
+    "answer": "En el voleibol",
+    "accepted": [
+      "el voleibol"
+    ],
+    "wrong_options": [
+      "En el balonmano",
+      "En el fútbol"
+    ],
+    "note": "Cada equipo tiene tres toques para devolverlo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0053",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué juego consiste en alinear tres equis o tres círculos?",
+    "answer": "El tres en raya",
+    "accepted": [
+      "tres en raya"
+    ],
+    "wrong_options": [
+      "El ahorcado",
+      "Las damas"
+    ],
+    "note": "Si los dos juegan bien, siempre acaba en empate.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0054",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué juego llegas por escaleras y te mandan atrás la muerte o el pozo?",
+    "answer": "En la oca",
+    "accepted": [
+      "la oca"
+    ],
+    "wrong_options": [
+      "En el parchís",
+      "En el ajedrez"
+    ],
+    "note": "El tablero tiene 63 casillas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0055",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿A qué deporte jugaba Pau Gasol?",
+    "answer": "Baloncesto",
+    "accepted": [],
+    "wrong_options": [
+      "Balonmano",
+      "Fútbol"
+    ],
+    "note": "Ganó dos anillos de la NBA con los Lakers.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0056",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿En qué competición ganó dos mundiales Fernando Alonso con Renault?",
+    "answer": "En la Fórmula 1",
+    "accepted": [
+      "la Fórmula 1"
+    ],
+    "wrong_options": [
+      "En MotoGP",
+      "En los ralis"
+    ],
+    "note": "Fue campeón en 2005 y 2006.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0057",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Cuántas ruedas tiene una bicicleta?",
+    "answer": "Dos",
+    "accepted": [
+      "2"
+    ],
+    "wrong_options": [
+      "Tres",
+      "Cuatro"
+    ],
+    "note": "La que tiene una sola es un monociclo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0058",
+    "category": "sports",
+    "difficulty": "easy",
+    "text": "¿Qué color de piezas empieza en el ajedrez?",
+    "answer": "Las blancas",
+    "accepted": [
+      "blancas"
+    ],
+    "wrong_options": [
+      "Las negras",
+      "Se sortea en cada jugada"
+    ],
+    "note": "El sorteo solo decide quién lleva cada color.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0059",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué selección ganó cinco mundiales de fútbol entre 1958 y 2002?",
+    "answer": "Brasil",
+    "accepted": [],
+    "wrong_options": [
+      "Alemania",
+      "Italia"
+    ],
+    "note": "El quinto lo ganó en 2002.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0060",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Quién marcó el gol de «la mano de Dios»?",
+    "answer": "Diego Maradona",
+    "accepted": [],
+    "wrong_options": [
+      "Mario Kempes",
+      "Gabriel Batistuta"
+    ],
+    "note": "Fue contra Inglaterra en 1986.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0061",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Quién marcó el gol de España en la final de 2010?",
+    "answer": "Andrés Iniesta",
+    "accepted": [],
+    "wrong_options": [
+      "David Villa",
+      "Cesc Fàbregas"
+    ],
+    "note": "Fue en el minuto 116.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0062",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial femenino de fútbol de 2023?",
+    "answer": "España",
+    "accepted": [],
+    "wrong_options": [
+      "Inglaterra",
+      "Suecia"
+    ],
+    "note": "Olga Carmona marcó el gol de la final.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0063",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué estadio juega como local el Athletic Club?",
+    "answer": "En San Mamés",
+    "accepted": [
+      "San Mamés"
+    ],
+    "wrong_options": [
+      "En Anoeta",
+      "En Mestalla"
+    ],
+    "note": "Lo llaman «la Catedral».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0064",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué ciudad es el equipo de los Lakers?",
+    "answer": "De Los Ángeles",
+    "accepted": [
+      "Los Ángeles"
+    ],
+    "wrong_options": [
+      "De Chicago",
+      "De Boston"
+    ],
+    "note": "Antes estuvo en Mineápolis, tierra de lagos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0065",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Con qué equipo ganó Michael Jordan seis anillos?",
+    "answer": "Con los Chicago Bulls",
+    "accepted": [
+      "los Chicago Bulls"
+    ],
+    "wrong_options": [
+      "Con los Washington Wizards",
+      "Con los New York Knicks"
+    ],
+    "note": "También jugó en los Wizards, al final de su carrera.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0066",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuánto dura un partido de baloncesto de la FIBA, en minutos?",
+    "answer": "40",
+    "accepted": [],
+    "wrong_options": [
+      "48",
+      "60"
+    ],
+    "note": "En la NBA son 48.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0067",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos jugadores tiene un equipo de voleibol en la pista?",
+    "answer": "Seis",
+    "accepted": [
+      "6"
+    ],
+    "wrong_options": [
+      "Cinco",
+      "Siete"
+    ],
+    "note": "En vóley playa son dos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0068",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos jugadores tiene un equipo de balonmano en la pista, con portero?",
+    "answer": "Siete",
+    "accepted": [
+      "7"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Ocho"
+    ],
+    "note": "Cada parte dura treinta minutos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0069",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos jugadores tiene un equipo de rugby en la modalidad clásica?",
+    "answer": "Quince",
+    "accepted": [
+      "15"
+    ],
+    "wrong_options": [
+      "Trece",
+      "Once"
+    ],
+    "note": "También hay una modalidad de siete, que es olímpica.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0070",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos hoyos bajo par es un «birdie»?",
+    "answer": "Uno",
+    "accepted": [
+      "1"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Tres"
+    ],
+    "note": "Dos bajo par es un «eagle».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0071",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Quién corrió los cien metros en 9,58 segundos en 2009?",
+    "answer": "Usain Bolt",
+    "accepted": [],
+    "wrong_options": [
+      "Yohan Blake",
+      "Tyson Gay"
+    ],
+    "note": "Fue en el Mundial de Berlín.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0072",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el maillot de lunares del Tour?",
+    "answer": "El de la montaña",
+    "accepted": [
+      "de la montaña"
+    ],
+    "wrong_options": [
+      "El de los jóvenes",
+      "El de la regularidad"
+    ],
+    "note": "El de la regularidad es verde y el de los jóvenes, blanco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0073",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad se corren los Sanfermines?",
+    "answer": "En Pamplona",
+    "accepted": [
+      "Pamplona"
+    ],
+    "wrong_options": [
+      "En Logroño",
+      "En Vitoria"
+    ],
+    "note": "Los encierros son del 7 al 14 de julio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0074",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos puntos vale la dama en el ajedrez, según el valor habitual?",
+    "answer": "Nueve",
+    "accepted": [
+      "9"
+    ],
+    "wrong_options": [
+      "Cinco",
+      "Diez"
+    ],
+    "note": "La torre vale cinco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0075",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué carta vale más en el tute, después del as?",
+    "answer": "El tres",
+    "accepted": [
+      "tres"
+    ],
+    "wrong_options": [
+      "El rey",
+      "El caballo"
+    ],
+    "note": "El as vale once puntos y el tres, diez.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0076",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas cartas tiene la baraja española sin ochos ni nueves?",
+    "answer": "40",
+    "accepted": [],
+    "wrong_options": [
+      "48",
+      "52"
+    ],
+    "note": "La completa tiene 48 más los comodines.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0077",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué cuatro palos tiene la baraja española?",
+    "answer": "Oros, copas, espadas y bastos",
+    "accepted": [],
+    "wrong_options": [
+      "Picas, tréboles, corazones y diamantes",
+      "Soles, copas, dagas y varas"
+    ],
+    "note": "Los otros son los de la baraja francesa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0078",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué habitación no está en el Cluedo clásico: cocina, biblioteca, salón o garaje?",
+    "answer": "El garaje",
+    "accepted": [
+      "garaje"
+    ],
+    "wrong_options": [
+      "La cocina",
+      "La biblioteca"
+    ],
+    "note": "Hay nueve habitaciones.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0079",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué arte marcial se rompen tablas y es originario de Corea?",
+    "answer": "El taekwondo",
+    "accepted": [
+      "taekwondo"
+    ],
+    "wrong_options": [
+      "El judo",
+      "El aikido"
+    ],
+    "note": "Es olímpico desde el año 2000.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0080",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué estilo de natación se nada boca arriba?",
+    "answer": "Espalda",
+    "accepted": [],
+    "wrong_options": [
+      "Braza",
+      "Mariposa"
+    ],
+    "note": "Es el único que empieza desde dentro del agua.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0081",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas pruebas tiene un decatlón?",
+    "answer": "Diez",
+    "accepted": [
+      "10"
+    ],
+    "wrong_options": [
+      "Siete",
+      "Cinco"
+    ],
+    "note": "El heptatlón tiene siete.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0082",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué deportes forman el triatlón, por orden?",
+    "answer": "Natación, ciclismo y carrera",
+    "accepted": [],
+    "wrong_options": [
+      "Ciclismo, natación y carrera",
+      "Carrera, natación y ciclismo"
+    ],
+    "note": "Los cambios entre deportes también cuentan en el tiempo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0083",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué atleta checo ganó 5.000, 10.000 y maratón en Helsinki 1952?",
+    "answer": "Emil Zátopek",
+    "accepted": [],
+    "wrong_options": [
+      "Paavo Nurmi",
+      "Lasse Virén"
+    ],
+    "note": "Era el primer maratón que corría.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0084",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué atleta ganó el maratón olímpico de Roma corriendo descalzo?",
+    "answer": "Abebe Bikila",
+    "accepted": [],
+    "wrong_options": [
+      "Haile Gebrselassie",
+      "Mamo Wolde"
+    ],
+    "note": "Era etíope y repitió victoria en Tokio, con zapatillas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0085",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué saltador batió el récord de longitud con 8,90 en México 1968?",
+    "answer": "Bob Beamon",
+    "accepted": [],
+    "wrong_options": [
+      "Carl Lewis",
+      "Mike Powell"
+    ],
+    "note": "Powell lo superó en 1991, con 8,95.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0086",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué selección ganó el Mundial de 1950 en Maracaná?",
+    "answer": "Uruguay",
+    "accepted": [],
+    "wrong_options": [
+      "Brasil",
+      "Italia"
+    ],
+    "note": "Se recuerda como el «Maracanazo».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0087",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Quién marcó trece goles en el Mundial de 1958?",
+    "answer": "Just Fontaine",
+    "accepted": [],
+    "wrong_options": [
+      "Pelé",
+      "Garrincha"
+    ],
+    "note": "Es el récord en un solo Mundial.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0088",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué ciclista belga ganó cinco Tours y cinco Giros?",
+    "answer": "Eddy Merckx",
+    "accepted": [],
+    "wrong_options": [
+      "Bernard Hinault",
+      "Rik van Looy"
+    ],
+    "note": "Lo llamaban «el Caníbal».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0089",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Quién fue el primer español en ganar el Tour de Francia?",
+    "answer": "Federico Martín Bahamontes",
+    "accepted": [],
+    "wrong_options": [
+      "Luis Ocaña",
+      "Pedro Delgado"
+    ],
+    "note": "Fue en 1959, y lo llamaban «el Águila de Toledo».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0090",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué tenista ganó los cuatro grandes y el oro olímpico en 1988?",
+    "answer": "Steffi Graf",
+    "accepted": [],
+    "wrong_options": [
+      "Martina Navratilova",
+      "Monica Seles"
+    ],
+    "note": "Se conoce como el «Golden Slam».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0091",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué española ganó Roland Garros en 1989 con 17 años?",
+    "answer": "Arantxa Sánchez Vicario",
+    "accepted": [],
+    "wrong_options": [
+      "Conchita Martínez",
+      "Garbiñe Muguruza"
+    ],
+    "note": "Conchita Martínez ganó Wimbledon en 1994.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0092",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos de invierno?",
+    "answer": "En Chamonix",
+    "accepted": [
+      "Chamonix"
+    ],
+    "wrong_options": [
+      "En Sankt Moritz",
+      "En Innsbruck"
+    ],
+    "note": "Fue en 1924.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0093",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué español ganó el oro en eslalon en Sapporo 1972?",
+    "answer": "Francisco Fernández Ochoa",
+    "accepted": [],
+    "wrong_options": [
+      "Luis Fernández Ochoa",
+      "Gustavo Thöni"
+    ],
+    "note": "Fue el primer oro español en unos Juegos de invierno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0094",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Quién fue campeón mundial de ajedrez entre 1921 y 1927 y era cubano?",
+    "answer": "José Raúl Capablanca",
+    "accepted": [],
+    "wrong_options": [
+      "Alexander Alekhine",
+      "Emanuel Lasker"
+    ],
+    "note": "Alekhine le quitó el título.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0095",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué piloto ganó trece títulos mundiales de motociclismo, o «doce más uno»?",
+    "answer": "Ángel Nieto",
+    "accepted": [],
+    "wrong_options": [
+      "Giacomo Agostini",
+      "Sito Pons"
+    ],
+    "note": "Evitaba decir trece por superstición.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0096",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué piloto argentino ganó cinco mundiales de Fórmula 1 en los años cincuenta?",
+    "answer": "Juan Manuel Fangio",
+    "accepted": [],
+    "wrong_options": [
+      "Carlos Reutemann",
+      "José Froilán González"
+    ],
+    "note": "Su récord duró hasta 2003.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0097",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuánto mide de largo una piscina olímpica, en metros?",
+    "answer": "50",
+    "accepted": [],
+    "wrong_options": [
+      "25",
+      "100"
+    ],
+    "note": "La de veinticinco se llama piscina corta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0098",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuántas estaciones de tren hay en el Monopoly clásico?",
+    "answer": "Cuatro",
+    "accepted": [
+      "4"
+    ],
+    "wrong_options": [
+      "Tres",
+      "Seis"
+    ],
+    "note": "Hay una en cada lado del tablero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0099",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Cuántos tantos vale en el mus tener treinta y una al juego?",
+    "answer": "Tres",
+    "accepted": [
+      "3"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Uno"
+    ],
+    "note": "Las demás jugadas de juego valen dos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0100",
+    "category": "sports",
+    "difficulty": "hard",
+    "text": "¿Qué deporte inventó James Naismith en 1891?",
+    "answer": "El baloncesto",
+    "accepted": [
+      "baloncesto"
+    ],
+    "wrong_options": [
+      "El voleibol",
+      "El béisbol"
+    ],
+    "note": "Usó dos cestas de melocotones.",
+    "source_url": null,
+    "status": "draft"
+  }
+]

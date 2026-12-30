@@ -1,0 +1,1 @@
+-keep class app.preguntasdemesa.table.** { *; }

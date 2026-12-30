@@ -1,0 +1,6 @@
+{
+  "image": { "node": 24, "pm": "pnpm@10.34.5", "extras": ["rust", "playwright"], "playwright": "1.66.1" },
+  "ports": [8787],
+  "resources": { "cpus": 16, "memory": "14g" },
+  "sync": { "ignore": ["dist", "*.apk", "*.aab", "*.db", "*.db-*"] }
+}

@@ -1,0 +1,15 @@
+[package]
+name = "session"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+game-core.workspace = true
+questions.workspace = true
+rand.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

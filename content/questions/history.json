@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "his-0001",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿En qué año llegó Colón a América?",
+    "answer": "1492",
+    "accepted": [],
+    "wrong_options": [
+      "1482",
+      "1512"
+    ],
+    "note": "El 12 de octubre, a una isla de las Bahamas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0002",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad famosa sepultó el Vesubio en el año 79?",
+    "answer": "Pompeya",
+    "accepted": [],
+    "wrong_options": [
+      "Cartago",
+      "Troya"
+    ],
+    "note": "Herculano también quedó enterrada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0003",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Quién fue la primera persona en pisar la Luna?",
+    "answer": "Neil Armstrong",
+    "accepted": [],
+    "wrong_options": [
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "note": "Aldrin bajó unos veinte minutos después.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0004",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué muro cayó en noviembre de 1989?",
+    "answer": "El de Berlín",
+    "accepted": [],
+    "wrong_options": [
+      "El de Adriano",
+      "La Gran Muralla"
+    ],
+    "note": "Había dividido la ciudad durante 28 años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0005",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué pueblo construyó las pirámides de Guiza?",
+    "answer": "Los egipcios",
+    "accepted": [],
+    "wrong_options": [
+      "Los romanos",
+      "Los griegos"
+    ],
+    "note": "La mayor es la tumba del faraón Keops.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0006",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué reina apoyó el primer viaje de Colón?",
+    "answer": "Isabel la Católica",
+    "accepted": [],
+    "wrong_options": [
+      "Juana la Loca",
+      "Isabel II"
+    ],
+    "note": "Las condiciones se firmaron en Santa Fe, Granada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0007",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué luchadores combatían en el Coliseo de Roma?",
+    "answer": "Los gladiadores",
+    "accepted": [],
+    "wrong_options": [
+      "Los samuráis",
+      "Los vikingos"
+    ],
+    "note": "El nombre viene de «gladius», la espada romana.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0008",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Cómo se llamaban las tres naves de Colón?",
+    "answer": "La Pinta, la Niña y la Santa María",
+    "accepted": [
+      "Pinta, la Niña y la Santa María"
+    ],
+    "wrong_options": [
+      "La Victoria, la Trinidad y la Concepción",
+      "La Pinta, la Niña y la Victoria"
+    ],
+    "note": "La Santa María encalló y no volvió.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0009",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué emperador francés perdió en Waterloo?",
+    "answer": "Napoleón",
+    "accepted": [],
+    "wrong_options": [
+      "Carlomagno",
+      "Luis XIV"
+    ],
+    "note": "Fue en 1815, en la actual Bélgica.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0010",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿De qué región de Europa eran los vikingos?",
+    "answer": "De Escandinavia",
+    "accepted": [
+      "Escandinavia"
+    ],
+    "wrong_options": [
+      "De Grecia",
+      "De Irlanda"
+    ],
+    "note": "Llegaron a América unos cinco siglos antes que Colón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0011",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama la época anterior a la escritura?",
+    "answer": "Prehistoria",
+    "accepted": [],
+    "wrong_options": [
+      "Edad Media",
+      "Antigüedad"
+    ],
+    "note": "La escritura apareció hace más de cinco mil años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0012",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Quién era el esposo de Isabel la Católica?",
+    "answer": "Fernando de Aragón",
+    "accepted": [],
+    "wrong_options": [
+      "Felipe el Hermoso",
+      "Alfonso X el Sabio"
+    ],
+    "note": "Se casaron en Valladolid en 1469.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0013",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿En qué país gobernaban los zares?",
+    "answer": "En Rusia",
+    "accepted": [
+      "Rusia"
+    ],
+    "wrong_options": [
+      "En China",
+      "En Turquía"
+    ],
+    "note": "La palabra viene de «césar».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0014",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué país bombardeó Pearl Harbor?",
+    "answer": "Japón",
+    "accepted": [],
+    "wrong_options": [
+      "Alemania",
+      "Italia"
+    ],
+    "note": "Fue el 7 de diciembre de 1941.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0015",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año empezó la guerra civil española?",
+    "answer": "1936",
+    "accepted": [],
+    "wrong_options": [
+      "1931",
+      "1939"
+    ],
+    "note": "Terminó el 1 de abril de 1939.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0016",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año empezó la Revolución francesa?",
+    "answer": "1789",
+    "accepted": [],
+    "wrong_options": [
+      "1812",
+      "1756"
+    ],
+    "note": "El 14 de julio se tomó la Bastilla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0017",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue el primer emperador de Roma?",
+    "answer": "Augusto",
+    "accepted": [],
+    "wrong_options": [
+      "Julio César",
+      "Nerón"
+    ],
+    "note": "Julio César fue dictador, pero nunca emperador.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0018",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué barco se hundió en abril de 1912?",
+    "answer": "El Titanic",
+    "accepted": [
+      "Titanic"
+    ],
+    "wrong_options": [
+      "El Lusitania",
+      "El Bismarck"
+    ],
+    "note": "Era su primer viaje.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0019",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue la última reina del Egipto antiguo?",
+    "answer": "Cleopatra",
+    "accepted": [],
+    "wrong_options": [
+      "Nefertiti",
+      "Hatshepsut"
+    ],
+    "note": "Era de familia de origen griego.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0020",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad fue asesinado John F. Kennedy?",
+    "answer": "En Dallas",
+    "accepted": [
+      "Dallas"
+    ],
+    "wrong_options": [
+      "En Washington",
+      "En Nueva York"
+    ],
+    "note": "Fue el 22 de noviembre de 1963.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0021",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año se aprobó en referéndum la Constitución española actual?",
+    "answer": "1978",
+    "accepted": [],
+    "wrong_options": [
+      "1975",
+      "1982"
+    ],
+    "note": "El 6 de diciembre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0022",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué enfermedad mató a buena parte de Europa en el siglo XIV?",
+    "answer": "La peste negra",
+    "accepted": [
+      "peste negra"
+    ],
+    "wrong_options": [
+      "La viruela",
+      "El cólera"
+    ],
+    "note": "La transmitían sobre todo las pulgas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0023",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién lideró la independencia de la India sin violencia?",
+    "answer": "Gandhi",
+    "accepted": [],
+    "wrong_options": [
+      "Nehru",
+      "Tagore"
+    ],
+    "note": "La India se independizó en 1947.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0024",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad cayó la primera bomba atómica?",
+    "answer": "En Hiroshima",
+    "accepted": [
+      "Hiroshima"
+    ],
+    "wrong_options": [
+      "En Nagasaki",
+      "En Tokio"
+    ],
+    "note": "La de Nagasaki fue tres días después.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0025",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué rey español se marchó al exilio en 1931?",
+    "answer": "Alfonso XIII",
+    "accepted": [],
+    "wrong_options": [
+      "Alfonso XII",
+      "Amadeo I"
+    ],
+    "note": "Alfonso XIII renunció a sus derechos en 1941, poco antes de morir.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0026",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué civilización construyó Chichén Itzá?",
+    "answer": "La maya",
+    "accepted": [
+      "maya"
+    ],
+    "wrong_options": [
+      "La inca",
+      "La azteca"
+    ],
+    "note": "Está en la península de Yucatán, en México.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0027",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Quién completó la primera vuelta al mundo tras morir Magallanes?",
+    "answer": "Juan Sebastián Elcano",
+    "accepted": [],
+    "wrong_options": [
+      "Andrés de Urdaneta",
+      "Vasco de Gama"
+    ],
+    "note": "Volvió en 1522 con dieciocho hombres.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0028",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué año cayó Constantinopla ante los otomanos?",
+    "answer": "1453",
+    "accepted": [],
+    "wrong_options": [
+      "1492",
+      "1389"
+    ],
+    "note": "Para muchos marca el final de la Edad Media.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0029",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué tratado repartió el mundo entre Castilla y Portugal?",
+    "answer": "El de Tordesillas",
+    "accepted": [
+      "de Tordesillas"
+    ],
+    "wrong_options": [
+      "El de Utrecht",
+      "El de Westfalia"
+    ],
+    "note": "Se firmó en 1494.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0030",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Quién fue la primera mujer en ganar un Nobel?",
+    "answer": "Marie Curie",
+    "accepted": [],
+    "wrong_options": [
+      "Rosalind Franklin",
+      "Irène Joliot-Curie"
+    ],
+    "note": "Fue el de Física, en 1903; en 1911 ganó el de Química.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0031",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué batalla de 1212 debilitó a los almohades?",
+    "answer": "Las Navas de Tolosa",
+    "accepted": [],
+    "wrong_options": [
+      "Covadonga",
+      "Guadalete"
+    ],
+    "note": "Se libró en la actual provincia de Jaén.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0032",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué emperador romano legalizó el cristianismo en 313?",
+    "answer": "Constantino",
+    "accepted": [],
+    "wrong_options": [
+      "Teodosio",
+      "Diocleciano"
+    ],
+    "note": "Teodosio lo hizo religión oficial en 380.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0033",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Quién fue la primera mujer en viajar al espacio?",
+    "answer": "Valentina Tereshkova",
+    "accepted": [],
+    "wrong_options": [
+      "Sally Ride",
+      "Svetlana Savítskaya"
+    ],
+    "note": "Voló en 1963 y pasó casi tres días en órbita.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0034",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué diputada defendió, frente a Clara Campoamor, aplazar el voto femenino?",
+    "answer": "Victoria Kent",
+    "accepted": [],
+    "wrong_options": [
+      "Margarita Nelken",
+      "Dolores Ibárruri"
+    ],
+    "note": "El debate en las Cortes fue en octubre de 1931.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0035",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué guerra acabó con la Paz de Westfalia?",
+    "answer": "La de los Treinta Años",
+    "accepted": [
+      "de los Treinta Años"
+    ],
+    "wrong_options": [
+      "La de los Cien Años",
+      "La de Sucesión española"
+    ],
+    "note": "Fue en 1648.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0036",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué general cartaginés cruzó los Alpes con elefantes?",
+    "answer": "Aníbal",
+    "accepted": [],
+    "wrong_options": [
+      "Asdrúbal",
+      "Amílcar"
+    ],
+    "note": "Salió de Cartago Nova, la actual Cartagena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0037",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Con qué dinastía empezó a reinar en España Felipe V?",
+    "answer": "La de los Borbones",
+    "accepted": [
+      "de los Borbones"
+    ],
+    "wrong_options": [
+      "La de los Austrias",
+      "La de los Trastámara"
+    ],
+    "note": "Era nieto de Luis XIV de Francia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0038",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué ciudad fue la capital del Imperio inca?",
+    "answer": "Cuzco",
+    "accepted": [],
+    "wrong_options": [
+      "Lima",
+      "Quito"
+    ],
+    "note": "Lima la fundaron los españoles en 1535.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0039",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué año se disolvió la Unión Soviética?",
+    "answer": "1991",
+    "accepted": [],
+    "wrong_options": [
+      "1989",
+      "1993"
+    ],
+    "note": "Gorbachov dimitió el 25 de diciembre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0040",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué piedra permitió descifrar los jeroglíficos?",
+    "answer": "La de Rosetta",
+    "accepted": [
+      "de Rosetta"
+    ],
+    "wrong_options": [
+      "La de Palermo",
+      "La del Sol"
+    ],
+    "note": "Tenía el mismo texto en tres escrituras.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0041",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Quién fue el dictador de España hasta 1975?",
+    "answer": "Francisco Franco",
+    "accepted": [],
+    "wrong_options": [
+      "Miguel Primo de Rivera",
+      "Emilio Mola"
+    ],
+    "note": "Murió el 20 de noviembre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0042",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Quién dirigía la Alemania nazi?",
+    "answer": "Adolf Hitler",
+    "accepted": [],
+    "wrong_options": [
+      "Benito Mussolini",
+      "Hermann Göring"
+    ],
+    "note": "Mussolini gobernaba Italia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0043",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Cómo se llamaban los reyes del Antiguo Egipto?",
+    "answer": "Faraones",
+    "accepted": [],
+    "wrong_options": [
+      "Césares",
+      "Sultanes"
+    ],
+    "note": "Muchos fueron enterrados en el Valle de los Reyes.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0044",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué idioma hablaban los antiguos romanos?",
+    "answer": "Latín",
+    "accepted": [],
+    "wrong_options": [
+      "Italiano",
+      "Etrusco"
+    ],
+    "note": "De él vienen el español, el francés y el italiano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0045",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué país fue el primero en llevar personas a la Luna?",
+    "answer": "Estados Unidos",
+    "accepted": [],
+    "wrong_options": [
+      "La Unión Soviética",
+      "China"
+    ],
+    "note": "Fue en 1969, con el Apolo 11.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0046",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿En qué siglo estamos si es el año 2020?",
+    "answer": "En el veintiuno",
+    "accepted": [
+      "el veintiuno"
+    ],
+    "wrong_options": [
+      "En el veinte",
+      "En el veintidós"
+    ],
+    "note": "Empezó el 1 de enero de 2001.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0047",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué guerra terminó en 1945?",
+    "answer": "La Segunda Guerra Mundial",
+    "accepted": [
+      "Segunda Guerra Mundial"
+    ],
+    "wrong_options": [
+      "La Primera Guerra Mundial",
+      "La guerra de Vietnam"
+    ],
+    "note": "Había empezado en 1939.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0048",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué presidente de Estados Unidos abolió la esclavitud?",
+    "answer": "Abraham Lincoln",
+    "accepted": [],
+    "wrong_options": [
+      "George Washington",
+      "Thomas Jefferson"
+    ],
+    "note": "Lo asesinaron en un teatro en 1865.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0049",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Quién fue el primer presidente de Estados Unidos?",
+    "answer": "George Washington",
+    "accepted": [],
+    "wrong_options": [
+      "Abraham Lincoln",
+      "John Adams"
+    ],
+    "note": "Sale en el billete de un dólar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0050",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿En qué edificio vivían los señores feudales?",
+    "answer": "En un castillo",
+    "accepted": [
+      "un castillo"
+    ],
+    "wrong_options": [
+      "En un circo",
+      "En un foro"
+    ],
+    "note": "El foro era la plaza de las ciudades romanas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0051",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué joven francesa oyó voces y dirigió a un ejército?",
+    "answer": "Juana de Arco",
+    "accepted": [],
+    "wrong_options": [
+      "María Antonieta",
+      "Leonor de Aquitania"
+    ],
+    "note": "La quemaron en Ruan en 1431.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0052",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué usaban los romanos para llevar agua a las ciudades?",
+    "answer": "Acueductos",
+    "accepted": [],
+    "wrong_options": [
+      "Pirámides",
+      "Molinos"
+    ],
+    "note": "El de Segovia sigue en pie.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0053",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué político sudafricano pasó 27 años en la cárcel y luego fue presidente?",
+    "answer": "Nelson Mandela",
+    "accepted": [],
+    "wrong_options": [
+      "Desmond Tutu",
+      "Steve Biko"
+    ],
+    "note": "Ganó las elecciones de 1994.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0054",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué animal de madera usaron los griegos para entrar en Troya?",
+    "answer": "Un caballo",
+    "accepted": [],
+    "wrong_options": [
+      "Un toro",
+      "Un elefante"
+    ],
+    "note": "Lo cuenta Virgilio en la «Eneida»; Homero lo menciona en la «Odisea».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0055",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué moneda usaba España antes del euro?",
+    "answer": "La peseta",
+    "accepted": [
+      "peseta"
+    ],
+    "wrong_options": [
+      "El escudo",
+      "El franco"
+    ],
+    "note": "Un euro eran 166,386 pesetas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0056",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Cómo se llamaban los guerreros japoneses que seguían a un señor?",
+    "answer": "Samuráis",
+    "accepted": [],
+    "wrong_options": [
+      "Gladiadores",
+      "Mongoles"
+    ],
+    "note": "Llevaban una espada llamada katana.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0057",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué se descubrió primero, el fuego o la rueda?",
+    "answer": "El fuego",
+    "accepted": [
+      "fuego"
+    ],
+    "wrong_options": [
+      "La rueda",
+      "A la vez"
+    ],
+    "note": "La rueda apareció cientos de miles de años después.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0058",
+    "category": "history",
+    "difficulty": "easy",
+    "text": "¿Qué rey fue el jefe del Estado en España entre 1975 y 2014?",
+    "answer": "Juan Carlos I",
+    "accepted": [],
+    "wrong_options": [
+      "Felipe VI",
+      "Alfonso XIII"
+    ],
+    "note": "Abdicó en su hijo, Felipe VI.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0059",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue el primer presidente del Gobierno de la democracia española?",
+    "answer": "Adolfo Suárez",
+    "accepted": [],
+    "wrong_options": [
+      "Felipe González",
+      "Leopoldo Calvo-Sotelo"
+    ],
+    "note": "Ganó las elecciones de junio de 1977.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0060",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año fue el intento de golpe de Estado de Tejero?",
+    "answer": "1981",
+    "accepted": [],
+    "wrong_options": [
+      "1978",
+      "1983"
+    ],
+    "note": "Fue el 23 de febrero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0061",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año entró España en la Comunidad Económica Europea?",
+    "answer": "1986",
+    "accepted": [],
+    "wrong_options": [
+      "1982",
+      "1992"
+    ],
+    "note": "Entró a la vez que Portugal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0062",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año empezó la Primera Guerra Mundial?",
+    "answer": "1914",
+    "accepted": [],
+    "wrong_options": [
+      "1905",
+      "1918"
+    ],
+    "note": "Terminó el 11 de noviembre de 1918.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0063",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué asesinato precipitó la Primera Guerra Mundial?",
+    "answer": "El del archiduque Francisco Fernando",
+    "accepted": [
+      "del archiduque Francisco Fernando"
+    ],
+    "wrong_options": [
+      "El del zar Nicolás II",
+      "El de Jean Jaurès"
+    ],
+    "note": "Ocurrió en Sarajevo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0064",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién mandó construir el monasterio de El Escorial?",
+    "answer": "Felipe II",
+    "accepted": [],
+    "wrong_options": [
+      "Carlos I",
+      "Felipe IV"
+    ],
+    "note": "Se terminó en 1584.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0065",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién conquistó el Imperio azteca?",
+    "answer": "Hernán Cortés",
+    "accepted": [],
+    "wrong_options": [
+      "Francisco Pizarro",
+      "Diego de Almagro"
+    ],
+    "note": "Pizarro conquistó el inca.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0066",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué rey francés era conocido como el Rey Sol?",
+    "answer": "Luis XIV",
+    "accepted": [],
+    "wrong_options": [
+      "Luis XVI",
+      "Enrique IV"
+    ],
+    "note": "Reinó 72 años y levantó Versalles.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0067",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué rey de Inglaterra tuvo seis esposas?",
+    "answer": "Enrique VIII",
+    "accepted": [],
+    "wrong_options": [
+      "Ricardo III",
+      "Jacobo I"
+    ],
+    "note": "La primera fue Catalina de Aragón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0068",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién inventó la imprenta de tipos móviles en Europa?",
+    "answer": "Johannes Gutenberg",
+    "accepted": [],
+    "wrong_options": [
+      "Aldo Manuzio",
+      "William Caxton"
+    ],
+    "note": "Fue en Maguncia, hacia 1450.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0069",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué dios romano equivalía al griego Zeus?",
+    "answer": "Júpiter",
+    "accepted": [],
+    "wrong_options": [
+      "Marte",
+      "Neptuno"
+    ],
+    "note": "Neptuno equivalía a Poseidón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0070",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién mató a Julio César, junto a Casio?",
+    "answer": "Bruto",
+    "accepted": [],
+    "wrong_options": [
+      "Marco Antonio",
+      "Pompeyo"
+    ],
+    "note": "Fue en los idus de marzo del 44 antes de Cristo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0071",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué navegante portugués llegó a la India rodeando África?",
+    "answer": "Vasco de Gama",
+    "accepted": [],
+    "wrong_options": [
+      "Bartolomé Díaz",
+      "Enrique el Navegante"
+    ],
+    "note": "Llegó en 1498.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0072",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué líder dirigió la Revolución rusa de octubre?",
+    "answer": "Lenin",
+    "accepted": [],
+    "wrong_options": [
+      "Stalin",
+      "Kérenski"
+    ],
+    "note": "En nuestro calendario ya era noviembre de 1917.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0073",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad se juzgó a los jefes nazis tras la guerra?",
+    "answer": "En Núremberg",
+    "accepted": [
+      "Núremberg"
+    ],
+    "wrong_options": [
+      "En Berlín",
+      "En La Haya"
+    ],
+    "note": "El juicio principal terminó en 1946.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0074",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Con qué nombre se conoce el desembarco del 6 de junio de 1944?",
+    "answer": "El de Normandía",
+    "accepted": [
+      "de Normandía"
+    ],
+    "wrong_options": [
+      "El de Sicilia",
+      "El de Galípoli"
+    ],
+    "note": "También se le llama el Día D.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0075",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue el último rey musulmán de Granada?",
+    "answer": "Boabdil",
+    "accepted": [],
+    "wrong_options": [
+      "Almanzor",
+      "Abderramán III"
+    ],
+    "note": "Entregó la ciudad el 2 de enero de 1492.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0076",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué pueblo dirigía Atila?",
+    "answer": "Los hunos",
+    "accepted": [
+      "hunos"
+    ],
+    "wrong_options": [
+      "Los vándalos",
+      "Los godos"
+    ],
+    "note": "Murió en el año 453, en su noche de bodas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0077",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué primera ministra británica era llamada la Dama de Hierro?",
+    "answer": "Margaret Thatcher",
+    "accepted": [],
+    "wrong_options": [
+      "Theresa May",
+      "Indira Gandhi"
+    ],
+    "note": "Gobernó de 1979 a 1990.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0078",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año terminó la guerra de Vietnam?",
+    "answer": "1975",
+    "accepted": [],
+    "wrong_options": [
+      "1968",
+      "1980"
+    ],
+    "note": "Acabó con la caída de Saigón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0079",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué isla murió Napoleón?",
+    "answer": "En Santa Elena",
+    "accepted": [
+      "Santa Elena"
+    ],
+    "wrong_options": [
+      "En Elba",
+      "En Córcega"
+    ],
+    "note": "De Elba se había escapado en 1815.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0080",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue el padre de Alejandro Magno?",
+    "answer": "Filipo II de Macedonia",
+    "accepted": [],
+    "wrong_options": [
+      "Pericles",
+      "Darío III"
+    ],
+    "note": "Su maestro fue Aristóteles.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0081",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué central nuclear explotó en abril de 1986?",
+    "answer": "Chernóbil",
+    "accepted": [],
+    "wrong_options": [
+      "Fukushima",
+      "Three Mile Island"
+    ],
+    "note": "Está en Ucrania, entonces parte de la Unión Soviética.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0082",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad mandó incendiar Nerón según la leyenda?",
+    "answer": "Roma",
+    "accepted": [],
+    "wrong_options": [
+      "Cartago",
+      "Alejandría"
+    ],
+    "note": "Los historiadores dudan de que fuera él.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0083",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué batalla derrotó Aníbal a los romanos en el 216 antes de Cristo?",
+    "answer": "En Cannas",
+    "accepted": [
+      "Cannas"
+    ],
+    "wrong_options": [
+      "En Zama",
+      "En Trasimeno"
+    ],
+    "note": "En Zama, años después, fue él quien perdió.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0084",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué emperador romano mandó levantar un muro en el norte de Britania?",
+    "answer": "Adriano",
+    "accepted": [],
+    "wrong_options": [
+      "Trajano",
+      "Marco Aurelio"
+    ],
+    "note": "Su familia venía de Itálica, junto a Sevilla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0085",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué batalla de 711 fue derrotado el rey visigodo Rodrigo?",
+    "answer": "La de Guadalete",
+    "accepted": [
+      "de Guadalete"
+    ],
+    "wrong_options": [
+      "La de Covadonga",
+      "La de Poitiers"
+    ],
+    "note": "Abrió la conquista musulmana de la península.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0086",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué rey fue conocido como «el Sabio»?",
+    "answer": "Alfonso X",
+    "accepted": [],
+    "wrong_options": [
+      "Alfonso VI",
+      "Sancho IV"
+    ],
+    "note": "Impulsó las «Cantigas» y las «Partidas».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0087",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué guerra terminó con el Tratado de Utrecht?",
+    "answer": "La de Sucesión española",
+    "accepted": [
+      "de Sucesión española"
+    ],
+    "wrong_options": [
+      "La de los Siete Años",
+      "La de la Independencia"
+    ],
+    "note": "En él, España cedió Gibraltar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0088",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Cómo se llamó la primera constitución española, de 1812, popularmente?",
+    "answer": "La Pepa",
+    "accepted": [
+      "Pepa"
+    ],
+    "wrong_options": [
+      "La Gloriosa",
+      "La Nicolasa"
+    ],
+    "note": "Se aprobó en Cádiz el día de San José.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0089",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué año perdió España Cuba y Filipinas?",
+    "answer": "1898",
+    "accepted": [],
+    "wrong_options": [
+      "1868",
+      "1909"
+    ],
+    "note": "También perdió Puerto Rico y Guam.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0090",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Quién presidió el gobierno de la Segunda República al terminar la guerra civil?",
+    "answer": "Juan Negrín",
+    "accepted": [],
+    "wrong_options": [
+      "Francisco Largo Caballero",
+      "Manuel Azaña"
+    ],
+    "note": "Azaña era presidente de la República, no del Gobierno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0091",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué pueblo de Mesopotamia inventó la escritura cuneiforme?",
+    "answer": "Los sumerios",
+    "accepted": [
+      "sumerios"
+    ],
+    "wrong_options": [
+      "Los asirios",
+      "Los persas"
+    ],
+    "note": "Escribían con una cuña sobre barro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0092",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué rey babilonio dictó un famoso código de leyes?",
+    "answer": "Hammurabi",
+    "accepted": [],
+    "wrong_options": [
+      "Nabucodonosor",
+      "Ciro"
+    ],
+    "note": "La estela está en el Louvre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0093",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿En qué ciudad se firmó en 1957 el tratado que creó la Comunidad Económica Europea?",
+    "answer": "En Roma",
+    "accepted": [
+      "Roma"
+    ],
+    "wrong_options": [
+      "En París",
+      "En Maastricht"
+    ],
+    "note": "El de Maastricht creó la Unión Europea en 1992.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0094",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué líder militar liberó Venezuela, Colombia y Ecuador?",
+    "answer": "Simón Bolívar",
+    "accepted": [],
+    "wrong_options": [
+      "José de San Martín",
+      "Bernardo O'Higgins"
+    ],
+    "note": "San Martín liberó Argentina, Chile y Perú.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0095",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué dinastía gobernaba China cuando cayó el imperio en 1912?",
+    "answer": "La Qing",
+    "accepted": [
+      "Qing"
+    ],
+    "wrong_options": [
+      "La Ming",
+      "La Han"
+    ],
+    "note": "El último emperador fue Puyi, un niño.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0096",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué mujer gobernó Rusia de 1762 a 1796?",
+    "answer": "Catalina la Grande",
+    "accepted": [],
+    "wrong_options": [
+      "Isabel I de Rusia",
+      "Ana de Rusia"
+    ],
+    "note": "Había nacido en Prusia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0097",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Quién propuso las 95 tesis de Wittenberg?",
+    "answer": "Martín Lutero",
+    "accepted": [],
+    "wrong_options": [
+      "Juan Calvino",
+      "Jan Hus"
+    ],
+    "note": "Fue en 1517 y abrió la Reforma protestante.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0098",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué presidente de Chile murió en el golpe de 1973?",
+    "answer": "Salvador Allende",
+    "accepted": [],
+    "wrong_options": [
+      "Eduardo Frei",
+      "Patricio Aylwin"
+    ],
+    "note": "El golpe lo encabezó Pinochet.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0099",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Cómo se llamaba la liga de ciudades comerciales del norte de Europa?",
+    "answer": "La Hansa",
+    "accepted": [
+      "Hansa"
+    ],
+    "wrong_options": [
+      "La Liga de Delos",
+      "La Liga Santa"
+    ],
+    "note": "Lübeck era su ciudad principal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0100",
+    "category": "history",
+    "difficulty": "hard",
+    "text": "¿Qué reina de Castilla estuvo encerrada en Tordesillas 46 años?",
+    "answer": "Juana I",
+    "accepted": [],
+    "wrong_options": [
+      "Isabel I",
+      "Urraca I"
+    ],
+    "note": "Era la madre de Carlos I.",
+    "source_url": null,
+    "status": "draft"
+  }
+]

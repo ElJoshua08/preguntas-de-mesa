@@ -1,0 +1,10 @@
+[default]
+description = "Reading aloud with word progress, and keeping the screen on"
+permissions = [
+    "allow-voice-status",
+    "allow-speak",
+    "allow-hush",
+    "allow-keep-screen-on",
+    "allow-register-listener",
+    "allow-remove-listener",
+]

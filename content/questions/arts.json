@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "art-0001",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el caballo de don Quijote?",
+    "answer": "Rocinante",
+    "accepted": [],
+    "wrong_options": [
+      "Babieca",
+      "Bucéfalo"
+    ],
+    "note": "Babieca era el del Cid y Bucéfalo, el de Alejandro Magno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0002",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién pintó el «Guernica»?",
+    "answer": "Pablo Picasso",
+    "accepted": [],
+    "wrong_options": [
+      "Salvador Dalí",
+      "Joan Miró"
+    ],
+    "note": "Está en el Museo Reina Sofía, en Madrid.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0003",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué museo están «Las meninas»?",
+    "answer": "El Prado",
+    "accepted": [],
+    "wrong_options": [
+      "El Louvre",
+      "El Reina Sofía"
+    ],
+    "note": "Velázquez se pintó a sí mismo dentro del cuadro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0004",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién diseñó el Guggenheim de Bilbao?",
+    "answer": "Frank Gehry",
+    "accepted": [],
+    "wrong_options": [
+      "Norman Foster",
+      "Santiago Calatrava"
+    ],
+    "note": "Abrió en 1997. Las bocas del metro sí son de Foster.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0005",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién escribió «Don Quijote de la Mancha»?",
+    "answer": "Miguel de Cervantes",
+    "accepted": [],
+    "wrong_options": [
+      "Lope de Vega",
+      "Francisco de Quevedo"
+    ],
+    "note": "La primera parte se publicó en 1605.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0006",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién pintó «La Gioconda»?",
+    "answer": "Leonardo da Vinci",
+    "accepted": [],
+    "wrong_options": [
+      "Miguel Ángel",
+      "Rafael"
+    ],
+    "note": "Está en el Louvre y también se la llama «Mona Lisa».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0007",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién escribió «Romeo y Julieta»?",
+    "answer": "William Shakespeare",
+    "accepted": [],
+    "wrong_options": [
+      "Charles Dickens",
+      "Oscar Wilde"
+    ],
+    "note": "La historia ocurre en Verona.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0008",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama el fiel escudero de don Quijote?",
+    "answer": "Sancho Panza",
+    "accepted": [],
+    "wrong_options": [
+      "Sansón Carrasco",
+      "Lazarillo"
+    ],
+    "note": "Su burro es conocido como el rucio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0009",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿A qué muñeco de madera le crece la nariz al mentir?",
+    "answer": "A Pinocho",
+    "accepted": [
+      "Pinocho"
+    ],
+    "wrong_options": [
+      "A Peter Pan",
+      "A Geppetto"
+    ],
+    "note": "Lo escribió el italiano Carlo Collodi.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0010",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué pintor se cortó parte de una oreja?",
+    "answer": "Vincent van Gogh",
+    "accepted": [],
+    "wrong_options": [
+      "Claude Monet",
+      "Paul Gauguin"
+    ],
+    "note": "Pasó en Arlés, en 1888.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0011",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué arquitecto proyectó la Sagrada Familia?",
+    "answer": "Antoni Gaudí",
+    "accepted": [],
+    "wrong_options": [
+      "Santiago Calatrava",
+      "Rafael Moneo"
+    ],
+    "note": "Murió en 1926, atropellado por un tranvía.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0012",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué personaje sigue a un conejo blanco?",
+    "answer": "Alicia",
+    "accepted": [],
+    "wrong_options": [
+      "Dorothy",
+      "Wendy"
+    ],
+    "note": "El conejo va con prisa y mira su reloj.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0013",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién escribió «El principito»?",
+    "answer": "Antoine de Saint-Exupéry",
+    "accepted": [],
+    "wrong_options": [
+      "Julio Verne",
+      "Victor Hugo"
+    ],
+    "note": "Era aviador, y desapareció en vuelo en 1944.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0014",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué colores mezclas para conseguir el verde?",
+    "answer": "Azul y amarillo",
+    "accepted": [],
+    "wrong_options": [
+      "Rojo y azul",
+      "Rojo y amarillo"
+    ],
+    "note": "Rojo y azul dan morado; rojo y amarillo, naranja.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0015",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Cien años de soledad»?",
+    "answer": "Gabriel García Márquez",
+    "accepted": [],
+    "wrong_options": [
+      "Mario Vargas Llosa",
+      "Julio Cortázar"
+    ],
+    "note": "El pueblo de la novela se llama Macondo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0016",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Bodas de sangre»?",
+    "answer": "Federico García Lorca",
+    "accepted": [],
+    "wrong_options": [
+      "Antonio Machado",
+      "Rafael Alberti"
+    ],
+    "note": "Se inspiró en un crimen ocurrido en Níjar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0017",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «El grito»?",
+    "answer": "Edvard Munch",
+    "accepted": [],
+    "wrong_options": [
+      "Gustav Klimt",
+      "Egon Schiele"
+    ],
+    "note": "Era noruego e hizo varias versiones.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0018",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién esculpió el «David» de mármol de más de cinco metros?",
+    "answer": "Miguel Ángel",
+    "accepted": [],
+    "wrong_options": [
+      "Donatello",
+      "Bernini"
+    ],
+    "note": "Usó un bloque de mármol que otros habían dejado a medias.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0019",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién creó a Sherlock Holmes?",
+    "answer": "Arthur Conan Doyle",
+    "accepted": [],
+    "wrong_options": [
+      "Agatha Christie",
+      "Edgar Allan Poe"
+    ],
+    "note": "Llegó a matarlo, y los lectores le obligaron a resucitarlo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0020",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «La persistencia de la memoria», la de los relojes blandos?",
+    "answer": "Salvador Dalí",
+    "accepted": [],
+    "wrong_options": [
+      "René Magritte",
+      "Joan Miró"
+    ],
+    "note": "Es de 1931 y está en Nueva York.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0021",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La casa de Bernarda Alba»?",
+    "answer": "Federico García Lorca",
+    "accepted": [],
+    "wrong_options": [
+      "Benito Pérez Galdós",
+      "Jacinto Benavente"
+    ],
+    "note": "La acabó en 1936, el año en que lo mataron.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0022",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «1984»?",
+    "answer": "George Orwell",
+    "accepted": [],
+    "wrong_options": [
+      "Aldous Huxley",
+      "Ray Bradbury"
+    ],
+    "note": "De ahí sale el Gran Hermano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0023",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «Los fusilamientos del 3 de mayo»?",
+    "answer": "Francisco de Goya",
+    "accepted": [],
+    "wrong_options": [
+      "Diego Velázquez",
+      "El Greco"
+    ],
+    "note": "Representa la represión francesa en Madrid, en 1808.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0024",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Cuántos versos tiene un soneto?",
+    "answer": "Catorce",
+    "accepted": [
+      "14"
+    ],
+    "wrong_options": [
+      "Doce",
+      "Diez"
+    ],
+    "note": "Dos cuartetos y dos tercetos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0025",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad está la galería de los Uffizi?",
+    "answer": "En Florencia",
+    "accepted": [
+      "Florencia"
+    ],
+    "wrong_options": [
+      "En Venecia",
+      "En Milán"
+    ],
+    "note": "Allí está «El nacimiento de Venus», de Botticelli.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0026",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Frankenstein»?",
+    "answer": "Mary Shelley",
+    "accepted": [],
+    "wrong_options": [
+      "Bram Stoker",
+      "Jane Austen"
+    ],
+    "note": "Frankenstein es el doctor; la criatura no tiene nombre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0027",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «La Regenta»?",
+    "answer": "Leopoldo Alas, Clarín",
+    "accepted": [],
+    "wrong_options": [
+      "Benito Pérez Galdós",
+      "Emilia Pardo Bazán"
+    ],
+    "note": "Vetusta, la ciudad de la novela, es un trasunto de Oviedo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0028",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «El jardín de las delicias»?",
+    "answer": "El Bosco",
+    "accepted": [
+      "Bosco"
+    ],
+    "wrong_options": [
+      "Brueghel el Viejo",
+      "Durero"
+    ],
+    "note": "Es un tríptico y está en el Prado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0029",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Rayuela»?",
+    "answer": "Julio Cortázar",
+    "accepted": [],
+    "wrong_options": [
+      "Jorge Luis Borges",
+      "Juan Rulfo"
+    ],
+    "note": "Propone leer los capítulos en más de un orden.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0030",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «La joven de la perla»?",
+    "answer": "Johannes Vermeer",
+    "accepted": [],
+    "wrong_options": [
+      "Rembrandt",
+      "Frans Hals"
+    ],
+    "note": "Está en el Mauritshuis, en La Haya.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0031",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién es el autor de «Pedro Páramo»?",
+    "answer": "Juan Rulfo",
+    "accepted": [],
+    "wrong_options": [
+      "Carlos Fuentes",
+      "Octavio Paz"
+    ],
+    "note": "Comala es un pueblo habitado por muertos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0032",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué novela empieza diciendo «Llamadme Ismael»?",
+    "answer": "Moby Dick",
+    "accepted": [],
+    "wrong_options": [
+      "La isla del tesoro",
+      "El viejo y el mar"
+    ],
+    "note": "La escribió Herman Melville en 1851.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0033",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Nada», ganadora del primer premio Nadal?",
+    "answer": "Carmen Laforet",
+    "accepted": [],
+    "wrong_options": [
+      "Ana María Matute",
+      "Carmen Martín Gaite"
+    ],
+    "note": "Tenía poco más de veinte años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0034",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué arquitecto diseñó la Casa de la Cascada?",
+    "answer": "Frank Lloyd Wright",
+    "accepted": [],
+    "wrong_options": [
+      "Le Corbusier",
+      "Mies van der Rohe"
+    ],
+    "note": "Está construida sobre un salto de agua, en Pensilvania.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0035",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién esculpió «El éxtasis de santa Teresa»?",
+    "answer": "Bernini",
+    "accepted": [],
+    "wrong_options": [
+      "Miguel Ángel",
+      "Canova"
+    ],
+    "note": "Está en una iglesia de Roma.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0036",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué novela rusa protagoniza Raskólnikov?",
+    "answer": "Crimen y castigo",
+    "accepted": [],
+    "wrong_options": [
+      "Guerra y paz",
+      "Anna Karénina"
+    ],
+    "note": "Es de Dostoyevski; las otras dos son de Tolstói.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0037",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «El entierro del conde de Orgaz»?",
+    "answer": "El Greco",
+    "accepted": [
+      "Greco"
+    ],
+    "wrong_options": [
+      "Zurbarán",
+      "Ribera"
+    ],
+    "note": "Sigue en la iglesia de Santo Tomé, en Toledo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0038",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué poeta escribió «Veinte poemas de amor y una canción desesperada»?",
+    "answer": "Pablo Neruda",
+    "accepted": [],
+    "wrong_options": [
+      "César Vallejo",
+      "Rubén Darío"
+    ],
+    "note": "Los publicó en 1924, antes de cumplir los veinte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0039",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿A qué movimiento pertenece Claude Monet?",
+    "answer": "Al impresionismo",
+    "accepted": [
+      "impresionismo"
+    ],
+    "wrong_options": [
+      "Al cubismo",
+      "Al expresionismo"
+    ],
+    "note": "El nombre viene de su cuadro «Impresión, sol naciente».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0040",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién es el autor de «Luces de bohemia»?",
+    "answer": "Ramón María del Valle-Inclán",
+    "accepted": [],
+    "wrong_options": [
+      "Pío Baroja",
+      "Miguel de Unamuno"
+    ],
+    "note": "Con esta obra nació el esperpento.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0041",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué niño que no quería crecer vuela con Campanilla?",
+    "answer": "Peter Pan",
+    "accepted": [],
+    "wrong_options": [
+      "Pinocho",
+      "Tom Sawyer"
+    ],
+    "note": "Vive en el país de Nunca Jamás.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0042",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué personaje pierde un zapato de cristal?",
+    "answer": "Cenicienta",
+    "accepted": [],
+    "wrong_options": [
+      "Blancanieves",
+      "Rapunzel"
+    ],
+    "note": "Tenía que volver antes de medianoche.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0043",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿A quién se encuentra Caperucita Roja en el bosque?",
+    "answer": "A un lobo",
+    "accepted": [],
+    "wrong_options": [
+      "A un oso",
+      "A un zorro"
+    ],
+    "note": "Perrault la publicó antes que los hermanos Grimm.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0044",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién escribió los libros de Harry Potter?",
+    "answer": "J. K. Rowling",
+    "accepted": [],
+    "wrong_options": [
+      "J. R. R. Tolkien",
+      "C. S. Lewis"
+    ],
+    "note": "El primero salió en 1997.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0045",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿De qué color es la etapa más triste de Picasso?",
+    "answer": "Azul",
+    "accepted": [],
+    "wrong_options": [
+      "Rosa",
+      "Verde"
+    ],
+    "note": "Después vino la época rosa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0046",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Cuáles son los tres colores primarios que se enseñan en el colegio?",
+    "answer": "Rojo, azul y amarillo",
+    "accepted": [],
+    "wrong_options": [
+      "Verde, naranja y morado",
+      "Blanco, negro y gris"
+    ],
+    "note": "En imprenta se usan cian, magenta y amarillo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0047",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿De qué nacionalidad era Pablo Picasso?",
+    "answer": "Español",
+    "accepted": [],
+    "wrong_options": [
+      "Francés",
+      "Italiano"
+    ],
+    "note": "Nació en Málaga y vivió casi siempre en Francia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0048",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué hombre muy pequeño ata al gigante Gulliver?",
+    "answer": "Un liliputiense",
+    "accepted": [],
+    "wrong_options": [
+      "Un troyano",
+      "Un duende"
+    ],
+    "note": "La novela es de Jonathan Swift.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0049",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Quién escribió «La vuelta al mundo en ochenta días»?",
+    "answer": "Julio Verne",
+    "accepted": [],
+    "wrong_options": [
+      "Emilio Salgari",
+      "H. G. Wells"
+    ],
+    "note": "El protagonista se llama Phileas Fogg.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0050",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué náufrago conoce a Viernes?",
+    "answer": "Robinson Crusoe",
+    "accepted": [],
+    "wrong_options": [
+      "Simbad",
+      "El capitán Nemo"
+    ],
+    "note": "Lo escribió Daniel Defoe.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0051",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué parte del cuerpo le falta a la Venus de Milo?",
+    "answer": "Los brazos",
+    "accepted": [
+      "brazos"
+    ],
+    "wrong_options": [
+      "La cabeza",
+      "Las piernas"
+    ],
+    "note": "Está en el Louvre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0052",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Con qué material trabaja un alfarero?",
+    "answer": "Con barro",
+    "accepted": [
+      "barro"
+    ],
+    "wrong_options": [
+      "Con madera",
+      "Con vidrio"
+    ],
+    "note": "Le da forma en un torno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0053",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Cómo se llama una pintura que una persona hace de sí misma?",
+    "answer": "Autorretrato",
+    "accepted": [],
+    "wrong_options": [
+      "Bodegón",
+      "Paisaje"
+    ],
+    "note": "Rembrandt pintó decenas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0054",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Cuántos mosqueteros da el título de Dumas?",
+    "answer": "Tres",
+    "accepted": [
+      "3"
+    ],
+    "wrong_options": [
+      "Cuatro",
+      "Dos"
+    ],
+    "note": "Athos, Porthos y Aramis; D'Artagnan se une después.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0055",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué vampiro creó Bram Stoker?",
+    "answer": "Drácula",
+    "accepted": [],
+    "wrong_options": [
+      "Nosferatu",
+      "Lestat"
+    ],
+    "note": "La novela es de 1897.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0056",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué ballena persigue el capitán Ahab?",
+    "answer": "Moby Dick",
+    "accepted": [],
+    "wrong_options": [
+      "Willy",
+      "Monstro"
+    ],
+    "note": "Es un cachalote blanco.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0057",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Con qué frase suelen empezar los cuentos?",
+    "answer": "Érase una vez",
+    "accepted": [],
+    "wrong_options": [
+      "Colorín, colorado",
+      "Continuará"
+    ],
+    "note": "Con «colorín, colorado» terminan.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0058",
+    "category": "arts",
+    "difficulty": "easy",
+    "text": "¿Qué pintora mexicana se retrataba con cejas muy juntas?",
+    "answer": "Frida Kahlo",
+    "accepted": [],
+    "wrong_options": [
+      "Remedios Varo",
+      "Leonora Carrington"
+    ],
+    "note": "Estuvo casada con Diego Rivera.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0059",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «Las meninas»?",
+    "answer": "Diego Velázquez",
+    "accepted": [],
+    "wrong_options": [
+      "Bartolomé Esteban Murillo",
+      "Francisco de Goya"
+    ],
+    "note": "Se pintó a sí mismo en el cuadro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0060",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «La noche estrellada»?",
+    "answer": "Vincent van Gogh",
+    "accepted": [],
+    "wrong_options": [
+      "Paul Cézanne",
+      "Georges Seurat"
+    ],
+    "note": "Es la vista desde el sanatorio de Saint-Rémy.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0061",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «El beso», cubierto de pan de oro?",
+    "answer": "Gustav Klimt",
+    "accepted": [],
+    "wrong_options": [
+      "Alfons Mucha",
+      "Egon Schiele"
+    ],
+    "note": "Está en Viena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0062",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó el techo de la Capilla Sixtina?",
+    "answer": "Miguel Ángel",
+    "accepted": [],
+    "wrong_options": [
+      "Rafael",
+      "Botticelli"
+    ],
+    "note": "Tardó unos cuatro años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0063",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «El nacimiento de Venus»?",
+    "answer": "Botticelli",
+    "accepted": [],
+    "wrong_options": [
+      "Tiziano",
+      "Leonardo da Vinci"
+    ],
+    "note": "La diosa aparece sobre una concha.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0064",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién hizo las latas de sopa Campbell?",
+    "answer": "Andy Warhol",
+    "accepted": [],
+    "wrong_options": [
+      "Roy Lichtenstein",
+      "Keith Haring"
+    ],
+    "note": "Eran 32, una por cada sabor.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0065",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién esculpió «El pensador»?",
+    "answer": "Auguste Rodin",
+    "accepted": [],
+    "wrong_options": [
+      "Constantin Brancusi",
+      "Camille Claudel"
+    ],
+    "note": "Nació como parte de «La puerta del infierno».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0066",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El amor en los tiempos del cólera»?",
+    "answer": "Gabriel García Márquez",
+    "accepted": [],
+    "wrong_options": [
+      "Isabel Allende",
+      "Alejo Carpentier"
+    ],
+    "note": "Cuenta un amor que espera más de medio siglo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0067",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La casa de los espíritus»?",
+    "answer": "Isabel Allende",
+    "accepted": [],
+    "wrong_options": [
+      "Laura Esquivel",
+      "Elena Poniatowska"
+    ],
+    "note": "Fue su primera novela.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0068",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Fuenteovejuna»?",
+    "answer": "Lope de Vega",
+    "accepted": [],
+    "wrong_options": [
+      "Tirso de Molina",
+      "Calderón de la Barca"
+    ],
+    "note": "Todo el pueblo se declara culpable.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0069",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La vida es sueño»?",
+    "answer": "Calderón de la Barca",
+    "accepted": [],
+    "wrong_options": [
+      "Lope de Vega",
+      "Luis de Góngora"
+    ],
+    "note": "Su protagonista es Segismundo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0070",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Campos de Castilla»?",
+    "answer": "Antonio Machado",
+    "accepted": [],
+    "wrong_options": [
+      "Miguel de Unamuno",
+      "Juan Ramón Jiménez"
+    ],
+    "note": "De ahí es «Caminante, no hay camino».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0071",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Platero y yo»?",
+    "answer": "Juan Ramón Jiménez",
+    "accepted": [],
+    "wrong_options": [
+      "Gustavo Adolfo Bécquer",
+      "Miguel Hernández"
+    ],
+    "note": "Ganó el Nobel en 1956.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0072",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Volverán las oscuras golondrinas»?",
+    "answer": "Gustavo Adolfo Bécquer",
+    "accepted": [],
+    "wrong_options": [
+      "José de Espronceda",
+      "Rosalía de Castro"
+    ],
+    "note": "Es la rima LIII.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0073",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Orgullo y prejuicio»?",
+    "answer": "Jane Austen",
+    "accepted": [],
+    "wrong_options": [
+      "Emily Brontë",
+      "Virginia Woolf"
+    ],
+    "note": "Los protagonistas son Elizabeth Bennet y el señor Darcy.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0074",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Oliver Twist»?",
+    "answer": "Charles Dickens",
+    "accepted": [],
+    "wrong_options": [
+      "Mark Twain",
+      "Rudyard Kipling"
+    ],
+    "note": "También es suyo «Cuento de Navidad».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0075",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Los miserables»?",
+    "answer": "Victor Hugo",
+    "accepted": [],
+    "wrong_options": [
+      "Émile Zola",
+      "Honoré de Balzac"
+    ],
+    "note": "Su protagonista es Jean Valjean.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0076",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El señor de los anillos»?",
+    "answer": "J. R. R. Tolkien",
+    "accepted": [],
+    "wrong_options": [
+      "C. S. Lewis",
+      "Terry Pratchett"
+    ],
+    "note": "Era profesor de Oxford.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0077",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué detective belga creó Agatha Christie?",
+    "answer": "Hércules Poirot",
+    "accepted": [],
+    "wrong_options": [
+      "Jules Maigret",
+      "Auguste Dupin"
+    ],
+    "note": "También creó a miss Marple.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0078",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué museo está el «Guernica»?",
+    "answer": "En el Reina Sofía",
+    "accepted": [
+      "el Reina Sofía"
+    ],
+    "wrong_options": [
+      "En el Prado",
+      "En el Thyssen"
+    ],
+    "note": "Llegó a España en 1981.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0079",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué obra de Shakespeare se dice «Ser o no ser»?",
+    "answer": "Hamlet",
+    "accepted": [],
+    "wrong_options": [
+      "Macbeth",
+      "Otelo"
+    ],
+    "note": "Hamlet es príncipe de Dinamarca.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0080",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La metamorfosis», donde un hombre despierta convertido en insecto?",
+    "answer": "Franz Kafka",
+    "accepted": [],
+    "wrong_options": [
+      "Thomas Mann",
+      "Hermann Hesse"
+    ],
+    "note": "El hombre se llama Gregor Samsa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0081",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿A qué estilo pertenece la catedral de Burgos?",
+    "answer": "Al gótico",
+    "accepted": [
+      "gótico"
+    ],
+    "wrong_options": [
+      "Al románico",
+      "Al barroco"
+    ],
+    "note": "Se empezó en 1221.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0082",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el poema griego que cuenta el regreso de Ulises?",
+    "answer": "La Odisea",
+    "accepted": [
+      "Odisea"
+    ],
+    "wrong_options": [
+      "La Ilíada",
+      "La Eneida"
+    ],
+    "note": "Tarda diez años en volver a Ítaca.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0083",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Fortunata y Jacinta»?",
+    "answer": "Benito Pérez Galdós",
+    "accepted": [],
+    "wrong_options": [
+      "Juan Valera",
+      "Vicente Blasco Ibáñez"
+    ],
+    "note": "Transcurre en el Madrid del siglo diecinueve.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0084",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «El árbol de la ciencia»?",
+    "answer": "Pío Baroja",
+    "accepted": [],
+    "wrong_options": [
+      "Azorín",
+      "Ramón J. Sender"
+    ],
+    "note": "Su protagonista, Andrés Hurtado, estudia Medicina.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0085",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Niebla»?",
+    "answer": "Miguel de Unamuno",
+    "accepted": [],
+    "wrong_options": [
+      "Ramón Pérez de Ayala",
+      "Pío Baroja"
+    ],
+    "note": "Él la llamó «nivola».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0086",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «La colmena»?",
+    "answer": "Camilo José Cela",
+    "accepted": [],
+    "wrong_options": [
+      "Miguel Delibes",
+      "Rafael Sánchez Ferlosio"
+    ],
+    "note": "Se publicó primero en Buenos Aires, por la censura.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0087",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Cinco horas con Mario»?",
+    "answer": "Miguel Delibes",
+    "accepted": [],
+    "wrong_options": [
+      "Camilo José Cela",
+      "Carmen Martín Gaite"
+    ],
+    "note": "Es casi todo el monólogo de una viuda.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0088",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «La señora Dalloway»?",
+    "answer": "Virginia Woolf",
+    "accepted": [],
+    "wrong_options": [
+      "Katherine Mansfield",
+      "Doris Lessing"
+    ],
+    "note": "Todo pasa en un solo día.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0089",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Madame Bovary»?",
+    "answer": "Gustave Flaubert",
+    "accepted": [],
+    "wrong_options": [
+      "Stendhal",
+      "Guy de Maupassant"
+    ],
+    "note": "Lo juzgaron por inmoral y salió absuelto.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0090",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «El extranjero»?",
+    "answer": "Albert Camus",
+    "accepted": [],
+    "wrong_options": [
+      "Jean-Paul Sartre",
+      "André Gide"
+    ],
+    "note": "Ganó el Nobel en 1957.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0091",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió la «Divina comedia»?",
+    "answer": "Dante Alighieri",
+    "accepted": [],
+    "wrong_options": [
+      "Petrarca",
+      "Boccaccio"
+    ],
+    "note": "Virgilio le guía por el infierno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0092",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué pintor español firmó «El sueño de la razón produce monstruos»?",
+    "answer": "Francisco de Goya",
+    "accepted": [],
+    "wrong_options": [
+      "José de Ribera",
+      "Mariano Fortuny"
+    ],
+    "note": "Es uno de los «Caprichos».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0093",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «La ronda de noche»?",
+    "answer": "Rembrandt",
+    "accepted": [],
+    "wrong_options": [
+      "Vermeer",
+      "Rubens"
+    ],
+    "note": "Está en el Rijksmuseum de Ámsterdam.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0094",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «La balsa de la Medusa»?",
+    "answer": "Théodore Géricault",
+    "accepted": [],
+    "wrong_options": [
+      "Eugène Delacroix",
+      "Jacques-Louis David"
+    ],
+    "note": "Se basa en un naufragio real de 1816.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0095",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué pintora italiana del Barroco pintó «Judit decapitando a Holofernes»?",
+    "answer": "Artemisia Gentileschi",
+    "accepted": [],
+    "wrong_options": [
+      "Sofonisba Anguissola",
+      "Lavinia Fontana"
+    ],
+    "note": "Caravaggio también había pintado esa escena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0096",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién pintó «El matrimonio Arnolfini»?",
+    "answer": "Jan van Eyck",
+    "accepted": [],
+    "wrong_options": [
+      "Rogier van der Weyden",
+      "Hans Memling"
+    ],
+    "note": "Un espejo del fondo refleja la escena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0097",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué arquitecto diseñó la cúpula de la catedral de Florencia?",
+    "answer": "Filippo Brunelleschi",
+    "accepted": [],
+    "wrong_options": [
+      "Bramante",
+      "Leon Battista Alberti"
+    ],
+    "note": "La construyó sin apoyar una cimbra en el suelo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0098",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué arquitecta diseñó el Centro Heydar Aliyev de Bakú?",
+    "answer": "Zaha Hadid",
+    "accepted": [],
+    "wrong_options": [
+      "Kazuyo Sejima",
+      "Carme Pigem"
+    ],
+    "note": "Fue la primera mujer en ganar sola el premio Pritzker.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0099",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Quién escribió «Ficciones»?",
+    "answer": "Jorge Luis Borges",
+    "accepted": [],
+    "wrong_options": [
+      "Adolfo Bioy Casares",
+      "Ernesto Sabato"
+    ],
+    "note": "Incluye «La biblioteca de Babel».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0100",
+    "category": "arts",
+    "difficulty": "hard",
+    "text": "¿Qué escultor donostiarra hizo el «Peine del viento»?",
+    "answer": "Eduardo Chillida",
+    "accepted": [],
+    "wrong_options": [
+      "Jorge Oteiza",
+      "Agustín Ibarrola"
+    ],
+    "note": "Está al final de la playa de Ondarreta.",
+    "source_url": null,
+    "status": "draft"
+  }
+]

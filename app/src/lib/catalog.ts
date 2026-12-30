@@ -1,0 +1,71 @@
+import type { Category, Difficulty, Joker } from './types'
+
+interface CategoryLook {
+  id: Category
+  name: string
+  color: string
+  ink: string
+  icon: string
+}
+
+const WHITE = '#fff'
+const DARK = '#17130a'
+
+export const CATEGORIES: CategoryLook[] = [
+  { id: 'geography', name: 'Geografía', color: '#0a6cf5', ink: WHITE, icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/>' },
+  { id: 'entertainment', name: 'Entretenimiento', color: '#e8246f', ink: WHITE, icon: '<path d="M3.500 10h17v9.500h-17zM3.500 10l16-5 1 3.500-13 4M8 8.600l3 1.200M13 7l3 1.200"/>' },
+  { id: 'history', name: 'Historia', color: '#ffc91f', ink: DARK, icon: '<path d="M3 9.500L12 4l9 5.500zM4 20h16M6 9.500V17M10 9.500V17M14 9.500V17M18 9.500V17M5 17h14"/>' },
+  { id: 'arts', name: 'Arte y literatura', color: '#7838e8', ink: WHITE, icon: '<path d="M14 4l6 6-8 6-4-4zM8 12c-3 0-4 2-4 4.500 0 1.500-.5 2.500-1 3.500 5 .500 9-1 9-4"/>' },
+  { id: 'science', name: 'Ciencia y naturaleza', color: '#2cc264', ink: DARK, icon: '<path d="M5 19C3 9 10 4 20 4c0 10-5 17-15 15zM5 19c3-5 6-7.500 10-10"/>' },
+  { id: 'sports', name: 'Deportes y juegos', color: '#ff7d24', ink: DARK, icon: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.600 5.600c4 3.500 4 9.300 0 12.800M18.400 5.600c-4 3.500-4 9.300 0 12.800"/>' },
+]
+
+export const COLORS = CATEGORIES.map((c) => c.color)
+
+export const look = (id: Category): CategoryLook => {
+  const found = CATEGORIES.find((c) => c.id === id)
+  if (!found) throw new Error(`unknown category ${id}`)
+  return found
+}
+
+export const JOKERS: Record<Joker, { name: string; does: string; icon: string }> = {
+  swap: { name: 'Cambiazo', does: 'Cambia la pregunta por otra del mismo color.', icon: '<path d="M4 9h15l-4-4M20 15H5l4 4"/>' },
+  three_options: { name: 'Tres opciones', does: 'La pregunta pasa a ser tipo test.', icon: '<path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/>' },
+  steal: { name: 'Robo', does: 'Si otro falla sin destaparla, contestas tú y te llevas el quesito. El turno sigue su orden.', icon: '<path d="M7 11V6.500a1.500 1.500 0 013 0V10M10 10V4.500a1.500 1.500 0 013 0V10M13 10V5.500a1.500 1.500 0 013 0V12M16 9.500a1.500 1.500 0 013 0V14c0 4-2.500 7-6.500 7-3 0-4.500-1.500-6-4l-2-3.500c-.8-1.500 1-2.700 2-1.500L7 13.500"/>' },
+  pass: { name: 'Marrón', does: 'Le pasas la pregunta a otro. Si falla, pierde un turno; si acierta, se lleva el premio.', icon: '<path d="M4 5h9a5 5 0 015 5v8M14 14l4 4 4-4"/>' },
+}
+
+export const DIFFICULTIES: Record<Difficulty, string> = { easy: 'Fácil', medium: 'Media', hard: 'Difícil' }
+
+export const ICONS = {
+  close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  undo: '<path d="M8 5L4 9l4 4M4 9h10a6 6 0 010 12h-3"/>',
+  menu: '<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/>',
+  sound: '<path d="M4 9.500v5h3.500L12 18.500V5.500L7.500 9.500z"/><path d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/>',
+  muted: '<path d="M4 9.500v5h3.500L12 18.500V5.500L7.500 9.500z"/><path d="M16 9.500l5 5M21 9.500l-5 5"/>',
+  yes: '<path d="M4.500 12.500l5 5L19.500 7"/>',
+  handle: '<path d="M5 9h14M5 15h14"/>',
+  up: '<path d="M6 14l6-6 6 6"/>',
+  down: '<path d="M6 10l6 6 6-6"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  trash: '<path d="M5 7h14M10 7V4.500h4V7M7 7l1 13h8l1-13"/>',
+  phone: '<rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/>',
+}
+
+const FAILURES: Record<string, string> = {
+  nothing_to_undo: 'No hay nada que deshacer.',
+  joker_unavailable: 'Ese comodín no se puede usar ahora.',
+  player_count: 'Hacen falta entre 2 y 8 jugadores.',
+  names: 'Cada jugador necesita un nombre distinto.',
+  no_questions: 'No quedan preguntas de ese color.',
+  storage: 'No se ha podido guardar en el móvil.',
+  not_allowed: 'Eso le toca a otro.',
+  no_such_room: 'Esa sala no existe o ya se ha cerrado.',
+  room_full: 'La sala está llena.',
+  server_full: 'No caben más salas ahora mismo. Prueba dentro de un rato.',
+  player_taken: 'Ese jugador ya está en otro móvil.',
+  already_started: 'La partida ya ha empezado.',
+  unreachable: 'No se puede conectar con la sala.',
+}
+
+export const explain = (code: string): string => FAILURES[code] ?? 'Ahora no se puede hacer eso.'

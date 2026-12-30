@@ -1,0 +1,10 @@
+{
+  "name": "mesa",
+  "private": true,
+  "packageManager": "pnpm@10.34.5",
+  "scripts": {
+    "dev": "pnpm --filter app dev",
+    "build": "pnpm --filter app build",
+    "check": "pnpm --filter app check"
+  }
+}
