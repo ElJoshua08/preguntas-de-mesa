@@ -1,9 +1,10 @@
 <script lang="ts">
   import { flip } from 'svelte/animate'
-  import { DIFFICULTIES, ICONS, explain } from '../lib/catalog'
+  import { DIFFICULTIES, ICONS, explain, playerColor } from '../lib/catalog'
   import { buzz, native } from '../lib/device'
   import { calm } from '../lib/motion'
   import { preferences } from '../lib/preferences.svelte'
+  import { isDark } from '../lib/theme'
   import type { Difficulty, Setup } from '../lib/types'
   import Icon from '../ui/Icon.svelte'
   import Sheet from '../ui/Sheet.svelte'
@@ -108,7 +109,12 @@
 </script>
 
 <section class="screen">
-  <h1>¿Quién juega?</h1>
+  <header>
+    <h1>¿Quién juega?</h1>
+    <button class="round" aria-label={isDark() ? 'Poner el modo claro' : 'Poner el modo oscuro'} onclick={() => preferences.setTheme(isDark() ? 'light' : 'dark')}>
+      <Icon path={isDark() ? ICONS.sun : ICONS.moon} />
+    </button>
+  </header>
 
   <div class="scroll">
     <ul bind:this={list}>
@@ -116,6 +122,7 @@
         <li class={{ dragging: dragging === player.key }} animate:flip={{ duration: calm() ? 0 : 260 }}>
           <button
             class="handle"
+            style:--player={playerColor(i)}
             aria-label="Mover o quitar a {player.name || placeholder(i)}"
             aria-expanded={selected === player.key}
             onpointerdown={(e) => grab(e, player.key)}
@@ -194,11 +201,16 @@
 {/if}
 
 <style>
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+  }
   h1 {
     font-size: clamp(36px, 10vw, 44px);
     line-height: 1.05;
     letter-spacing: -0.035em;
-    padding-top: 8px;
   }
   .scroll {
     flex: 1;
@@ -220,9 +232,9 @@
   li {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
     height: 60px;
-    padding: 0 8px 0 4px;
+    padding: 0 8px;
     border-radius: 22px;
     background: var(--fill);
   }
@@ -235,10 +247,20 @@
     height: 52px;
     display: grid;
     place-items: center;
-    color: var(--soft);
+    color: #1e1438;
     touch-action: none;
   }
+  .handle::before {
+    content: '';
+    grid-area: 1 / 1;
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+    background: var(--player);
+  }
   .handle :global(svg) {
+    grid-area: 1 / 1;
+    z-index: 1;
     width: 20px;
   }
   li input,
@@ -271,14 +293,15 @@
     border-radius: 22px;
     font-size: 15px;
     font-weight: 600;
-    background: var(--bg);
+    background: var(--science);
+    color: #1e1438;
   }
   .level.hard {
-    background: var(--ink);
-    color: var(--bg);
+    background: var(--entertainment);
+    color: #fff;
   }
   .level.medium {
-    background: var(--off);
+    background: var(--history);
   }
   li .round {
     background: var(--bg);

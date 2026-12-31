@@ -8,6 +8,11 @@ interface CategoryLook {
   icon: string
 }
 
+/** Softer than the colours of the categories, so nobody takes one for the other. */
+const PLAYER_COLORS = ['#ff8a80', '#3fd6cc', '#b99aff', '#bfe64a', '#74ccff', '#ffba75', '#ff9bdc', '#7fe8b0']
+/** By id, which is where they sat at the start, so moving someone does not repaint them. All of them take dark text. */
+export const playerColor = (id: number): string => PLAYER_COLORS[id % PLAYER_COLORS.length]!
+
 const WHITE = '#fff'
 const DARK = '#17130a'
 
@@ -28,11 +33,11 @@ export const look = (id: Category): CategoryLook => {
   return found
 }
 
-export const JOKERS: Record<Joker, { name: string; does: string; icon: string }> = {
-  swap: { name: 'Cambiazo', does: 'Cambia la pregunta por otra del mismo color.', icon: '<path d="M4 9h15l-4-4M20 15H5l4 4"/>' },
-  three_options: { name: 'Tres opciones', does: 'La pregunta pasa a ser tipo test.', icon: '<path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/>' },
-  steal: { name: 'Robo', does: 'Si otro falla sin destaparla, contestas tú y te llevas el quesito. El turno sigue su orden.', icon: '<path d="M7 11V6.500a1.500 1.500 0 013 0V10M10 10V4.500a1.500 1.500 0 013 0V10M13 10V5.500a1.500 1.500 0 013 0V12M16 9.500a1.500 1.500 0 013 0V14c0 4-2.500 7-6.500 7-3 0-4.500-1.500-6-4l-2-3.500c-.8-1.500 1-2.700 2-1.500L7 13.500"/>' },
-  pass: { name: 'Marrón', does: 'Le pasas la pregunta a otro. Si falla, pierde un turno; si acierta, se lleva el premio.', icon: '<path d="M4 5h9a5 5 0 015 5v8M14 14l4 4 4-4"/>' },
+export const JOKERS: Record<Joker, { name: string; does: string; color: string; icon: string }> = {
+  swap: { name: 'Cambiazo', does: 'Cambia la pregunta por otra del mismo color.', color: '#74ccff', icon: '<path d="M4 9h15l-4-4M20 15H5l4 4"/>' },
+  three_options: { name: 'Tres opciones', does: 'La pregunta pasa a ser tipo test.', color: '#ffc91f', icon: '<path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/>' },
+  steal: { name: 'Robo', does: 'Si otro falla sin destaparla, contestas tú y te llevas el quesito. El turno sigue su orden.', color: '#ff9bdc', icon: '<path d="M7 11V6.500a1.500 1.500 0 013 0V10M10 10V4.500a1.500 1.500 0 013 0V10M13 10V5.500a1.500 1.500 0 013 0V12M16 9.500a1.500 1.500 0 013 0V14c0 4-2.500 7-6.500 7-3 0-4.500-1.500-6-4l-2-3.500c-.8-1.500 1-2.700 2-1.500L7 13.500"/>' },
+  pass: { name: 'Marrón', does: 'Le pasas la pregunta a otro. Si falla, pierde un turno; si acierta, se lleva el premio.', color: '#bfe64a', icon: '<path d="M4 5h9a5 5 0 015 5v8M14 14l4 4 4-4"/>' },
 }
 
 export const DIFFICULTIES: Record<Difficulty, string> = { easy: 'Fácil', medium: 'Media', hard: 'Difícil' }
@@ -49,6 +54,8 @@ export const ICONS = {
   down: '<path d="M6 10l6 6 6-6"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   trash: '<path d="M5 7h14M10 7V4.500h4V7M7 7l1 13h8l1-13"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600L7 7M17 17l1.400 1.400M18.400 5.600L17 7M7 17l-1.400 1.400"/>',
+  moon: '<path d="M20 14.500A8.500 8.500 0 019.500 4a8.500 8.500 0 1010.500 10.500z"/>',
   phone: '<rect x="7" y="3" width="10" height="18" rx="2.500"/><path d="M11 18h2"/>',
 }
 

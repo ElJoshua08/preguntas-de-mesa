@@ -1522,5 +1522,672 @@
     "note": "Recuperó las suites de Bach para ese instrumento.",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "ent-0101",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Titanic»?",
+    "answer": "James Cameron",
+    "accepted": [],
+    "wrong_options": [
+      "Ridley Scott",
+      "Ron Howard"
+    ],
+    "note": "Ganó once Óscar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0102",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Gladiator»?",
+    "answer": "Ridley Scott",
+    "accepted": [],
+    "wrong_options": [
+      "Mel Gibson",
+      "Wolfgang Petersen"
+    ],
+    "note": "También dirigió «Alien» y «Blade Runner».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0103",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Origen», la de los sueños dentro de sueños?",
+    "answer": "Christopher Nolan",
+    "accepted": [],
+    "wrong_options": [
+      "David Fincher",
+      "Denis Villeneuve"
+    ],
+    "note": "La protagoniza Leonardo DiCaprio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0104",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «El laberinto del fauno»?",
+    "answer": "Guillermo del Toro",
+    "accepted": [],
+    "wrong_options": [
+      "Alfonso Cuarón",
+      "Juan Antonio Bayona"
+    ],
+    "note": "Está ambientada en la posguerra española.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0105",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «Lo imposible»?",
+    "answer": "Juan Antonio Bayona",
+    "accepted": [
+      "J. A. Bayona",
+      "Bayona"
+    ],
+    "wrong_options": [
+      "Alejandro Amenábar",
+      "Rodrigo Cortés"
+    ],
+    "note": "Cuenta la historia de una familia en el tsunami de 2004.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0106",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién dirigió «El día de la bestia»?",
+    "answer": "Álex de la Iglesia",
+    "accepted": [],
+    "wrong_options": [
+      "Santiago Segura",
+      "Julio Medem"
+    ],
+    "note": "Santiago Segura ganó un Goya por su papel en ella.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0107",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Torrente?",
+    "answer": "Santiago Segura",
+    "accepted": [],
+    "wrong_options": [
+      "Javier Cámara",
+      "Gabino Diego"
+    ],
+    "note": "También dirigió las películas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0108",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Jack Sparrow en «Piratas del Caribe»?",
+    "answer": "Johnny Depp",
+    "accepted": [],
+    "wrong_options": [
+      "Orlando Bloom",
+      "Geoffrey Rush"
+    ],
+    "note": "Se inspiró en el guitarrista Keith Richards.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0109",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Neo en «Matrix»?",
+    "answer": "Keanu Reeves",
+    "accepted": [],
+    "wrong_options": [
+      "Brad Pitt",
+      "Hugo Weaving"
+    ],
+    "note": "Weaving era el agente Smith.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0110",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actriz protagonizó «Pretty Woman»?",
+    "answer": "Julia Roberts",
+    "accepted": [],
+    "wrong_options": [
+      "Meg Ryan",
+      "Sandra Bullock"
+    ],
+    "note": "Compartía cartel con Richard Gere.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0111",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor interpretó a Hannibal Lecter en «El silencio de los corderos»?",
+    "answer": "Anthony Hopkins",
+    "accepted": [],
+    "wrong_options": [
+      "Jack Nicholson",
+      "Robert De Niro"
+    ],
+    "note": "Ganó el Óscar con poco más de un cuarto de hora en pantalla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0112",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién fue el primer James Bond del cine?",
+    "answer": "Sean Connery",
+    "accepted": [],
+    "wrong_options": [
+      "Roger Moore",
+      "Pierce Brosnan"
+    ],
+    "note": "Debutó en 1962 con «Agente 007 contra el Dr. No».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0113",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actriz española ganó un Óscar por «Vicky Cristina Barcelona»?",
+    "answer": "Penélope Cruz",
+    "accepted": [],
+    "wrong_options": [
+      "Ángela Molina",
+      "Paz Vega"
+    ],
+    "note": "Fue la primera actriz española en ganar un Óscar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0114",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué actor hizo de Gandalf en «El señor de los anillos»?",
+    "answer": "Ian McKellen",
+    "accepted": [],
+    "wrong_options": [
+      "Christopher Lee",
+      "Michael Gambon"
+    ],
+    "note": "Christopher Lee era Saruman.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0115",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué película un DeLorean viaja en el tiempo?",
+    "answer": "Regreso al futuro",
+    "accepted": [],
+    "wrong_options": [
+      "Terminator",
+      "El planeta de los simios"
+    ],
+    "note": "Tenía que alcanzar las 88 millas por hora.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0116",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué película aparece el parque de dinosaurios de John Hammond?",
+    "answer": "Parque Jurásico",
+    "accepted": [
+      "Jurassic Park"
+    ],
+    "wrong_options": [
+      "King Kong",
+      "Viaje al centro de la Tierra"
+    ],
+    "note": "Está basada en una novela de Michael Crichton.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0117",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué robot bajito y con forma de cubo de basura acompaña a C-3PO en «Star Wars»?",
+    "answer": "R2-D2",
+    "accepted": [
+      "Erredós"
+    ],
+    "wrong_options": [
+      "BB-8",
+      "K-2SO"
+    ],
+    "note": "Habla con pitidos, y en español también se le llama Erredós.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0118",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿De qué grupo infantil salió Michael Jackson?",
+    "answer": "The Jackson 5",
+    "accepted": [
+      "Jackson 5",
+      "Los Jackson Five"
+    ],
+    "wrong_options": [
+      "The Temptations",
+      "The Osmonds"
+    ],
+    "note": "Cantaba con cuatro de sus hermanos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0119",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Y nos dieron las diez»?",
+    "answer": "Joaquín Sabina",
+    "accepted": [
+      "Sabina"
+    ],
+    "wrong_options": [
+      "Joan Manuel Serrat",
+      "Luis Eduardo Aute"
+    ],
+    "note": "Está en el disco «Física y química», de 1992.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0120",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué cantante hizo famosa «La chica de ayer»?",
+    "answer": "Antonio Vega",
+    "accepted": [],
+    "wrong_options": [
+      "Enrique Urquijo",
+      "Loquillo"
+    ],
+    "note": "La cantaba con Nacha Pop.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0121",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «Losing My Religion»?",
+    "answer": "R.E.M.",
+    "accepted": [
+      "REM"
+    ],
+    "wrong_options": [
+      "U2",
+      "The Cure"
+    ],
+    "note": "La canción se apoya en una mandolina.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0122",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «With or Without You»?",
+    "answer": "U2",
+    "accepted": [],
+    "wrong_options": [
+      "Coldplay",
+      "Simple Minds"
+    ],
+    "note": "Está en el disco «The Joshua Tree».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0123",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «Satisfaction»?",
+    "answer": "The Rolling Stones",
+    "accepted": [
+      "Rolling Stones",
+      "Los Rolling Stones"
+    ],
+    "wrong_options": [
+      "The Who",
+      "The Kinks"
+    ],
+    "note": "Keith Richards contó que el riff se le ocurrió medio dormido.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0124",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «Highway to Hell»?",
+    "answer": "AC/DC",
+    "accepted": [],
+    "wrong_options": [
+      "Metallica",
+      "Iron Maiden"
+    ],
+    "note": "Es el último disco que grabó Bon Scott con ellos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0125",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué grupo cantaba «Hotel California»?",
+    "answer": "Eagles",
+    "accepted": [
+      "The Eagles"
+    ],
+    "wrong_options": [
+      "Fleetwood Mac",
+      "The Doors"
+    ],
+    "note": "El solo final es de dos guitarras a la vez.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0126",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién era el cantante de Queen?",
+    "answer": "Freddie Mercury",
+    "accepted": [],
+    "wrong_options": [
+      "Brian May",
+      "Roger Taylor"
+    ],
+    "note": "Nació en Zanzíbar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0127",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Purple Rain»?",
+    "answer": "Prince",
+    "accepted": [],
+    "wrong_options": [
+      "David Bowie",
+      "Lionel Richie"
+    ],
+    "note": "También es el título de su película de 1984.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0128",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Imagine»?",
+    "answer": "John Lennon",
+    "accepted": [],
+    "wrong_options": [
+      "Paul McCartney",
+      "Elton John"
+    ],
+    "note": "La publicó en 1971, ya separado de los Beatles.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0129",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién canta «Corazón partío»?",
+    "answer": "Alejandro Sanz",
+    "accepted": [],
+    "wrong_options": [
+      "David Bisbal",
+      "Manuel Carrasco"
+    ],
+    "note": "Es del disco «Más», de 1997.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0130",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué cantante ganó la primera edición de «Operación Triunfo»?",
+    "answer": "Rosa López",
+    "accepted": [
+      "Rosa"
+    ],
+    "wrong_options": [
+      "David Bisbal",
+      "Chenoa"
+    ],
+    "note": "Después fue a Eurovisión con «Europe's Living a Celebration».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0131",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso «El lago de los cisnes»?",
+    "answer": "Chaikovski",
+    "accepted": [
+      "Piotr Ilich Chaikovski",
+      "Tchaikovsky"
+    ],
+    "wrong_options": [
+      "Stravinski",
+      "Prokófiev"
+    ],
+    "note": "También compuso «El cascanueces».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0132",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso «Para Elisa»?",
+    "answer": "Beethoven",
+    "accepted": [
+      "Ludwig van Beethoven"
+    ],
+    "wrong_options": [
+      "Mozart",
+      "Chopin"
+    ],
+    "note": "Se publicó cuarenta años después de su muerte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0133",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Quién compuso la ópera «Aida»?",
+    "answer": "Giuseppe Verdi",
+    "accepted": [
+      "Verdi"
+    ],
+    "wrong_options": [
+      "Giacomo Puccini",
+      "Gaetano Donizetti"
+    ],
+    "note": "Se estrenó en El Cairo en 1871.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0134",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué familia de instrumentos incluye el violín?",
+    "answer": "Cuerda",
+    "accepted": [
+      "La cuerda",
+      "Cuerda frotada"
+    ],
+    "wrong_options": [
+      "Viento",
+      "Percusión"
+    ],
+    "note": "También la viola, el violonchelo y el contrabajo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0135",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué serie tiene como protagonista a un médico cojo y antipático?",
+    "answer": "House",
+    "accepted": [],
+    "wrong_options": [
+      "Anatomía de Grey",
+      "Urgencias"
+    ],
+    "note": "Lo interpreta Hugh Laurie.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0136",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué serie trabaja Homer en una central nuclear?",
+    "answer": "Los Simpson",
+    "accepted": [],
+    "wrong_options": [
+      "Padre de familia",
+      "Futurama"
+    ],
+    "note": "El dueño de la central es el señor Burns.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0137",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué serie española contaba la vida de la familia Alcántara?",
+    "answer": "Cuéntame cómo pasó",
+    "accepted": [
+      "Cuéntame"
+    ],
+    "wrong_options": [
+      "Médico de familia",
+      "Los Serrano"
+    ],
+    "note": "Empezaba en 1968, con Massiel en Eurovisión.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0138",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Cómo se apellida la familia protagonista de «El padrino»?",
+    "answer": "Corleone",
+    "accepted": [],
+    "wrong_options": [
+      "Soprano",
+      "Montana"
+    ],
+    "note": "Es también el nombre de un pueblo de Sicilia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0139",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué personaje de videojuego es un erizo azul?",
+    "answer": "Sonic",
+    "accepted": [],
+    "wrong_options": [
+      "Crash",
+      "Spyro"
+    ],
+    "note": "Su enemigo es el doctor Eggman, o Robotnik.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0140",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿En qué videojuego hay que encajar piezas que caen?",
+    "answer": "Tetris",
+    "accepted": [
+      "El Tetris"
+    ],
+    "wrong_options": [
+      "Pac-Man",
+      "Arkanoid"
+    ],
+    "note": "Lo creó el ruso Alekséi Pázhitnov.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0141",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el héroe de los juegos de «The Legend of Zelda»?",
+    "answer": "Link",
+    "accepted": [],
+    "wrong_options": [
+      "Zelda",
+      "Ganon"
+    ],
+    "note": "Zelda es la princesa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "ent-0142",
+    "category": "entertainment",
+    "difficulty": "medium",
+    "text": "¿Qué detective televisivo llevaba una gabardina arrugada y siempre tenía «una cosa más»?",
+    "answer": "Colombo",
+    "accepted": [
+      "Columbo"
+    ],
+    "wrong_options": [
+      "Kojak",
+      "Perry Mason"
+    ],
+    "note": "Lo interpretaba Peter Falk.",
+    "source_url": null,
+    "status": "draft"
   }
 ]

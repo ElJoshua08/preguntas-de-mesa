@@ -6,6 +6,7 @@
   import { hush, keepScreenOn, native, voiceStatus } from './lib/device'
   import { LocalGame, RoomGame, pageServer, type Game } from './lib/game.svelte'
   import { preferences } from './lib/preferences.svelte'
+  import { isDark, paintTheme } from './lib/theme'
   import type { Setup } from './lib/types'
   import Board from './screens/Board.svelte'
   import Lobby from './screens/Lobby.svelte'
@@ -71,6 +72,8 @@
       ready = true
     })()
   })
+
+  $effect.pre(() => paintTheme(isDark()))
 
   // With a game open, Android's back button belongs to the game. Otherwise it leaves the app as usual.
   $effect(() => {

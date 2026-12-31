@@ -1606,5 +1606,715 @@
     "note": "Usó dos cestas de melocotones.",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "spo-0101",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial de fútbol masculino de 1998?",
+    "answer": "Francia",
+    "accepted": [],
+    "wrong_options": [
+      "Brasil",
+      "Italia"
+    ],
+    "note": "Ganó 3-0 a Brasil con dos goles de Zidane.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0102",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial de fútbol masculino de 2014?",
+    "answer": "Alemania",
+    "accepted": [],
+    "wrong_options": [
+      "Argentina",
+      "Holanda"
+    ],
+    "note": "Götze marcó en la prórroga.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0103",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial de fútbol masculino de 2022?",
+    "answer": "Argentina",
+    "accepted": [],
+    "wrong_options": [
+      "Francia",
+      "Croacia"
+    ],
+    "note": "Ganó a Francia en los penaltis.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0104",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué país ganó el Mundial de fútbol masculino de 2006?",
+    "answer": "Italia",
+    "accepted": [],
+    "wrong_options": [
+      "Francia",
+      "Alemania"
+    ],
+    "note": "Fue la final del cabezazo de Zidane.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0105",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué país se jugó el Mundial de fútbol de 2010?",
+    "answer": "En Sudáfrica",
+    "accepted": [
+      "Sudáfrica"
+    ],
+    "wrong_options": [
+      "En Brasil",
+      "En Alemania"
+    ],
+    "note": "Se recuerda por el ruido de las vuvuzelas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0106",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿A quién ganó España en la final del Mundial de 2010?",
+    "answer": "A Holanda",
+    "accepted": [
+      "Holanda",
+      "Países Bajos"
+    ],
+    "wrong_options": [
+      "A Alemania",
+      "A Portugal"
+    ],
+    "note": "Fue 1-0 en la prórroga.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0107",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿A quién dio un cabezazo Zidane en la final de 2006?",
+    "answer": "A Marco Materazzi",
+    "accepted": [
+      "Materazzi"
+    ],
+    "wrong_options": [
+      "A Gennaro Gattuso",
+      "A Fabio Cannavaro"
+    ],
+    "note": "Fue su último partido como profesional.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0108",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Quién marcó el gol de España en la final de la Eurocopa de 2008?",
+    "answer": "Fernando Torres",
+    "accepted": [],
+    "wrong_options": [
+      "David Villa",
+      "Xavi Hernández"
+    ],
+    "note": "Ganó 1-0 a Alemania en Viena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0109",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué estadio juega como local el Betis?",
+    "answer": "En el Benito Villamarín",
+    "accepted": [
+      "Benito Villamarín"
+    ],
+    "wrong_options": [
+      "En el Sánchez-Pizjuán",
+      "En La Rosaleda"
+    ],
+    "note": "El Sánchez-Pizjuán es el del Sevilla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0110",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué país era Johan Cruyff?",
+    "answer": "De Holanda",
+    "accepted": [
+      "Holanda",
+      "Países Bajos",
+      "Holandés"
+    ],
+    "wrong_options": [
+      "De Bélgica",
+      "De Dinamarca"
+    ],
+    "note": "Ganó tres Balones de Oro.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0111",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué portero ruso es el único que ha ganado el Balón de Oro?",
+    "answer": "Lev Yashin",
+    "accepted": [
+      "Yashin"
+    ],
+    "wrong_options": [
+      "Rinat Dasáyev",
+      "Dino Zoff"
+    ],
+    "note": "Lo apodaban la Araña Negra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0112",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Desde cuántos metros se lanza un penalti en fútbol?",
+    "answer": "Desde once",
+    "accepted": [
+      "Once",
+      "11"
+    ],
+    "wrong_options": [
+      "Desde nueve",
+      "Desde quince"
+    ],
+    "note": "Son doce yardas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0113",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos puntos vale un tiro libre en baloncesto?",
+    "answer": "Uno",
+    "accepted": [
+      "1"
+    ],
+    "wrong_options": [
+      "Dos",
+      "Tres"
+    ],
+    "note": "Se lanza sin oposición, desde la línea.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0114",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿A qué altura está el aro de baloncesto?",
+    "answer": "A 3,05 metros",
+    "accepted": [
+      "3,05"
+    ],
+    "wrong_options": [
+      "A 2,75 metros",
+      "A 3,50 metros"
+    ],
+    "note": "Son diez pies justos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0115",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué equipo de la NBA jugó siempre Kobe Bryant?",
+    "answer": "En Los Angeles Lakers",
+    "accepted": [
+      "Lakers",
+      "Los Lakers"
+    ],
+    "wrong_options": [
+      "En los Boston Celtics",
+      "En los Chicago Bulls"
+    ],
+    "note": "Estuvo veinte temporadas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0116",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos juegos hacen falta, como mínimo, para ganar un set de tenis?",
+    "answer": "Seis",
+    "accepted": [
+      "6"
+    ],
+    "wrong_options": [
+      "Cinco",
+      "Siete"
+    ],
+    "note": "Y con dos de ventaja, o en el desempate.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0117",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama en tenis el cuarenta iguales?",
+    "answer": "Deuce",
+    "accepted": [],
+    "wrong_options": [
+      "Match ball",
+      "Break"
+    ],
+    "note": "Después hay que ganar dos puntos seguidos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0118",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad se juega el Abierto de Australia de tenis?",
+    "answer": "En Melbourne",
+    "accepted": [
+      "Melbourne"
+    ],
+    "wrong_options": [
+      "En Sídney",
+      "En Brisbane"
+    ],
+    "note": "Es el primer grande del año.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0119",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué país es Roger Federer?",
+    "answer": "De Suiza",
+    "accepted": [
+      "Suiza",
+      "Suizo"
+    ],
+    "wrong_options": [
+      "De Austria",
+      "De Alemania"
+    ],
+    "note": "Ganó ocho veces Wimbledon.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0120",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué país es Novak Djokovic?",
+    "answer": "De Serbia",
+    "accepted": [
+      "Serbia",
+      "Serbio"
+    ],
+    "wrong_options": [
+      "De Croacia",
+      "De Eslovenia"
+    ],
+    "note": "Nació en Belgrado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0121",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué país se corre el Giro?",
+    "answer": "En Italia",
+    "accepted": [
+      "Italia"
+    ],
+    "wrong_options": [
+      "En Francia",
+      "En Bélgica"
+    ],
+    "note": "El líder va de rosa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0122",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué color es el maillot del líder del Giro de Italia?",
+    "answer": "Rosa",
+    "accepted": [],
+    "wrong_options": [
+      "Amarillo",
+      "Verde"
+    ],
+    "note": "Es el color del papel de «La Gazzetta dello Sport».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0123",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿De qué color es ahora el maillot del líder de la Vuelta a España?",
+    "answer": "Rojo",
+    "accepted": [],
+    "wrong_options": [
+      "Amarillo",
+      "Naranja"
+    ],
+    "note": "Antes fue dorado, y se cambió en 2010.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0124",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad fueron los Juegos Olímpicos de 2012?",
+    "answer": "En Londres",
+    "accepted": [
+      "Londres"
+    ],
+    "wrong_options": [
+      "En Pekín",
+      "En Río de Janeiro"
+    ],
+    "note": "Era la tercera vez que los acogía.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0125",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad fueron los Juegos Olímpicos de 2016?",
+    "answer": "En Río de Janeiro",
+    "accepted": [
+      "Río de Janeiro",
+      "Río"
+    ],
+    "wrong_options": [
+      "En Londres",
+      "En Tokio"
+    ],
+    "note": "Fueron los primeros en América del Sur.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0126",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad fueron los Juegos Olímpicos de 2008?",
+    "answer": "En Pekín",
+    "accepted": [
+      "Pekín"
+    ],
+    "wrong_options": [
+      "En Atenas",
+      "En Sídney"
+    ],
+    "note": "Allí ganó Phelps ocho oros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0127",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad fueron los Juegos Olímpicos de 2024?",
+    "answer": "En París",
+    "accepted": [
+      "París"
+    ],
+    "wrong_options": [
+      "En Los Ángeles",
+      "En Tokio"
+    ],
+    "note": "La inauguración fue en el río Sena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0128",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuánto mide una vuelta a una pista de atletismo al aire libre, en metros?",
+    "answer": "400",
+    "accepted": [
+      "Cuatrocientos"
+    ],
+    "wrong_options": [
+      "300",
+      "500"
+    ],
+    "note": "Se mide por la calle uno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0129",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué se pasan los corredores en una carrera de relevos?",
+    "answer": "El testigo",
+    "accepted": [
+      "Testigo"
+    ],
+    "wrong_options": [
+      "La antorcha",
+      "El dorsal"
+    ],
+    "note": "Si cae y no se recupera, el equipo queda eliminado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0130",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué deporte se usa una pértiga?",
+    "answer": "En atletismo",
+    "accepted": [
+      "Atletismo",
+      "Salto con pértiga"
+    ],
+    "wrong_options": [
+      "En remo",
+      "En esgrima"
+    ],
+    "note": "Con ella se salta un listón a más de seis metros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0131",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuál es el estilo más rápido en natación?",
+    "answer": "El crol",
+    "accepted": [
+      "Crol"
+    ],
+    "wrong_options": [
+      "La braza",
+      "La mariposa"
+    ],
+    "note": "Es el que se usa en las pruebas de estilo libre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0132",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué piloto español ganó los mundiales de Fórmula 1 de 2005 y 2006?",
+    "answer": "Fernando Alonso",
+    "accepted": [
+      "Alonso"
+    ],
+    "wrong_options": [
+      "Carlos Sainz",
+      "Pedro de la Rosa"
+    ],
+    "note": "Los ganó con Renault.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0133",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Con qué dorsal corre Marc Márquez?",
+    "answer": "Con el 93",
+    "accepted": [
+      "93"
+    ],
+    "wrong_options": [
+      "Con el 46",
+      "Con el 99"
+    ],
+    "note": "El 46 era el de Valentino Rossi.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0134",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué deporte se juega con palos sobre hielo y un disco?",
+    "answer": "El hockey",
+    "accepted": [
+      "Hockey",
+      "Hockey sobre hielo"
+    ],
+    "wrong_options": [
+      "El curling",
+      "El polo"
+    ],
+    "note": "El disco también se llama «puck».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0135",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿En qué deporte se frota el hielo con escobas?",
+    "answer": "En el curling",
+    "accepted": [
+      "Curling"
+    ],
+    "wrong_options": [
+      "En el hockey",
+      "En el bobsleigh"
+    ],
+    "note": "Así la piedra llega más lejos y se curva menos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0136",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama en béisbol el golpe que saca la pelota del campo?",
+    "answer": "Home run",
+    "accepted": [
+      "Jonrón"
+    ],
+    "wrong_options": [
+      "Strike",
+      "Touchdown"
+    ],
+    "note": "El touchdown es del fútbol americano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0137",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos peones tiene cada jugador al empezar una partida de ajedrez?",
+    "answer": "Ocho",
+    "accepted": [
+      "8"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Diez"
+    ],
+    "note": "Ocupan toda la segunda fila.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0138",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Qué pieza de ajedrez se mueve solo en diagonal?",
+    "answer": "El alfil",
+    "accepted": [
+      "Alfil"
+    ],
+    "wrong_options": [
+      "La torre",
+      "El caballo"
+    ],
+    "note": "Nunca cambia del color de casilla en que empieza.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0139",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama en ajedrez la jugada en que se mueven a la vez el rey y la torre?",
+    "answer": "Enroque",
+    "accepted": [
+      "El enroque"
+    ],
+    "wrong_options": [
+      "Jaque",
+      "Gambito"
+    ],
+    "note": "Puede ser corto o largo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0140",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Con qué número sales de casa en el parchís?",
+    "answer": "Con un cinco",
+    "accepted": [
+      "Cinco",
+      "5",
+      "Con el cinco"
+    ],
+    "wrong_options": [
+      "Con un seis",
+      "Con un uno"
+    ],
+    "note": "Con el seis se repite tirada.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0141",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántas casillas se cuentan en el parchís cuando comes una ficha?",
+    "answer": "Veinte",
+    "accepted": [
+      "20"
+    ],
+    "wrong_options": [
+      "Diez",
+      "Quince"
+    ],
+    "note": "Al meter una en casa se cuentan diez.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "spo-0142",
+    "category": "sports",
+    "difficulty": "medium",
+    "text": "¿Cuántos dados se tiran en el Yahtzee?",
+    "answer": "Cinco",
+    "accepted": [
+      "5"
+    ],
+    "wrong_options": [
+      "Tres",
+      "Seis"
+    ],
+    "note": "Sacar los cinco iguales vale cincuenta puntos.",
+    "source_url": null,
+    "status": "draft"
   }
 ]

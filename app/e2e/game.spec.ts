@@ -13,10 +13,15 @@ test('a whole game on one phone, from the first wedge to the victory', async ({ 
   await createRoom(page, ['Ana', 'Leo'])
   await start(page)
   for (const color of COLORS) {
-    await pick(page, color, true)
+    await pick(page, color)
     await expect(page.getByRole('button', { name: 'Por quesito' })).toHaveAttribute('aria-pressed', 'true')
     await reveal(page)
     await judge(page, true)
+    await expect(page.locator(`.pips .on[data-pip="${color}"]`)).toBeVisible()
+    await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
+    await page.waitForTimeout(800)
+    await page.getByRole('button', { name: 'Dar el turno a Ana' }).click()
+    await page.waitForTimeout(800)
   }
   await expect(page.getByRole('img', { name: '6 de 6 quesitos' })).toBeVisible()
   await page.getByRole('button', { name: 'Centro' }).click()
@@ -34,7 +39,7 @@ test('a whole game on one phone, from the first wedge to the victory', async ({ 
   await expect(page.getByRole('img', { name: '0 de 6 quesitos' })).toBeVisible()
 })
 
-test('a miss passes the turn and undo brings the question back', async ({ page }) => {
+test('any answer passes the turn, and undo brings the question back', async ({ page }) => {
   await createRoom(page, ['Ana', 'Leo'])
   await start(page)
   await pick(page, 'science')
@@ -44,7 +49,8 @@ test('a miss passes the turn and undo brings the question back', async ({ page }
   await page.getByRole('button', { name: 'Deshacer la última jugada' }).click()
   await expect(page.locator('.answer')).toBeVisible()
   await judge(page, true)
-  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Ana')
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
+  await expect(page.getByText('Quesito de ciencia y naturaleza para Ana.')).toBeVisible()
 })
 
 test('the card can be judged and put back with gestures', async ({ page }) => {
@@ -67,7 +73,7 @@ test('the card can be judged and put back with gestures', async ({ page }) => {
   await expect(page.locator('.stamp')).toContainText('Acertó')
   await page.mouse.up()
   await expect(page.locator('.card')).toHaveCount(0)
-  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Ana')
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
 })
 
 test('jokers: one per turn, options can be chosen', async ({ page }) => {
@@ -113,6 +119,29 @@ test('the turn is given by tapping and by dragging', async ({ page }) => {
   await expect(turnOf(page)).toHaveAttribute('aria-label', 'Ana')
 })
 
+test('holding a name and dragging it changes who comes next', async ({ page }) => {
+  await createRoom(page, ['Ana', 'Leo', 'Marta'])
+  await start(page)
+  const names = page.locator('.rail button span')
+  const marta = (await names.nth(2).boundingBox())!
+  await page.mouse.move(marta.x + marta.width / 2, marta.y + 10)
+  await page.mouse.down()
+  await page.waitForTimeout(500)
+  await expect(page.locator('.lifted')).toHaveText('Marta')
+  const leo = (await names.nth(1).boundingBox())!
+  await page.mouse.move(leo.x + leo.width / 2, leo.y + 10, { steps: 6 })
+  await page.mouse.up()
+  await expect(names).toHaveText(['Ana', 'Marta', 'Leo'])
+  await page.waitForTimeout(1700)
+  await expect(names).toHaveText(['Ana', 'Marta', 'Leo'])
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Ana')
+
+  await pick(page, 'arts')
+  await reveal(page)
+  await judge(page, true)
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Marta')
+})
+
 test('players can be reordered, and repeated names are explained', async ({ page }) => {
   await page.goto('/')
   const inputs = page.getByRole('textbox', { name: /Nombre del jugador/ })
@@ -138,7 +167,7 @@ test('a guest plays from another phone without ever receiving their own answer',
   await start(page)
 
   await expect(page.locator('[data-tile]').first()).toBeEnabled()
-  await pick(ana, 'geography', true)
+  await pick(ana, 'geography')
   await expect(ana.getByText('Los demás deciden')).toBeVisible()
   await expect(ana.locator('.answer')).toHaveCount(0)
   await expect(page.locator('.answer')).toBeVisible()
@@ -147,6 +176,9 @@ test('a guest plays from another phone without ever receiving their own answer',
   await page.waitForTimeout(600)
   await judge(page, true)
   await expect(ana.locator('.card')).toHaveCount(0)
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
+  await page.waitForTimeout(800)
+  await page.getByRole('button', { name: 'Dar el turno a Ana' }).click()
   await expect(ana.getByRole('img', { name: '1 de 6 quesitos' })).toBeVisible()
   expect(answer).toBeTruthy()
 

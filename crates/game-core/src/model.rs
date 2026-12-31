@@ -316,19 +316,39 @@ impl GameState {
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum Action {
-    PickCategory { category: Category, for_wedge: bool },
+    PickCategory {
+        category: Category,
+        for_wedge: bool,
+    },
     ToggleWedge,
     EnterCenter,
     CancelQuestion,
-    UseJoker { joker: Joker },
-    PassTo { player: PlayerId },
-    ChooseOption { index: u8 },
+    UseJoker {
+        joker: Joker,
+    },
+    PassTo {
+        player: PlayerId,
+    },
+    ChooseOption {
+        index: u8,
+    },
     Reveal,
-    Judge { correct: bool },
-    Steal { player: PlayerId },
+    Judge {
+        correct: bool,
+    },
+    Steal {
+        player: PlayerId,
+    },
     CloseSteal,
     Continue,
-    GiveTurnTo { player: PlayerId },
+    GiveTurnTo {
+        player: PlayerId,
+    },
+    /// Moves someone to another place in the order of play. The turn stays with whoever has it.
+    MovePlayer {
+        player: PlayerId,
+        to: usize,
+    },
     DiscardQuestion,
     Undo,
 }

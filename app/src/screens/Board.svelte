@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte'
-  import { CATEGORIES, COLORS, ICONS, JOKERS, explain, look } from '../lib/catalog'
+  import { CATEGORIES, COLORS, ICONS, JOKERS, explain, look, playerColor } from '../lib/catalog'
   import { buzz, hush, voiceStatus } from '../lib/device'
   import { RoomGame, type Game } from '../lib/game.svelte'
   import { centerOf, confetti, flyWedge, letters, tileOf } from '../lib/motion'
@@ -12,6 +12,7 @@
   import QuestionCard from '../ui/QuestionCard.svelte'
   import SeatPicker from '../ui/SeatPicker.svelte'
   import Sheet from '../ui/Sheet.svelte'
+  import ThemePicker from '../ui/ThemePicker.svelte'
   import TileGrid from '../ui/TileGrid.svelte'
   import Victory from '../ui/Victory.svelte'
 
@@ -23,7 +24,9 @@
   }: { game: Game; first: GameView; onleave: () => void; onchange: () => void } = $props()
 
   const NOTICE_MS = 4500
-  const NOTHING_NEW = 'Mantén pulsado el color si es casilla de quesito.'
+  /** Long enough to see the wedge land before the board moves on to the next player. */
+  const PRIZE_MS = 1700
+  const NOTHING_NEW = 'Toca el color de la pregunta. Para cambiar el orden, mantén pulsado un nombre y arrástralo.'
 
   /** What is on screen. It trails the game while a card is still on its way back. */
   // svelte-ignore state_referenced_locally
@@ -36,6 +39,7 @@
   let sheet = $state<'menu' | 'invite' | 'seats' | null>(null)
   let confirming = $state(false)
   let picking = $state(false)
+  let showingPrize = $state(false)
   let watching = $state(false)
   let queue = Promise.resolve()
 
@@ -46,12 +50,13 @@
   const mayPick = $derived(
     view.phase === 'choosing' &&
       !picking &&
+      !showingPrize &&
       (view.finalQuestion ? view.host || view.controls.some((id) => id !== view.turn) : ownTurn),
   )
   const lead = $derived.by(() => {
     if (view.finalQuestion) return 'Los demás eligen color para'
     const hits = current.hitStreak
-    if (hits) return hits === 1 ? 'Repite, lleva un acierto' : `Repite, lleva ${hits} seguidos`
+    if (hits > 1) return `Lleva ${hits} aciertos seguidos`
     return 'Le toca a'
   })
   const tip = $derived.by(() => {
@@ -73,7 +78,7 @@
     const wedge = events.some((e) => e.type === 'wedge_won')
     for (const e of events) {
       if (e.type === 'wedge_won') parts.push(`Quesito de ${look(e.category).name.toLowerCase()} para ${nameOf(e.player)}.`)
-      if (e.type === 'judged' && e.correct && !wedge) parts.push(`${nameOf(e.player)} acierta y sigue.`)
+      if (e.type === 'judged' && e.correct && !wedge) parts.push(`${nameOf(e.player)} acierta.`)
       if (e.type === 'joker_won') parts.push(`${e.comeback ? 'Remontada' : 'Racha'}: ${nameOf(e.player)} gana ${JOKERS[e.joker].name}.`)
       if (e.type === 'turn_skipped') parts.push(`${nameOf(e.player)} pierde el turno.`)
       if (e.type === 'turn_changed') parts.push(`Turno para ${nameOf(e.player)}.`)
@@ -90,7 +95,6 @@
     if (!hit || !tile) return
     const won = events.find((e) => e.type === 'wedge_won')
     confetti(...centerOf(tile), won ? 34 : 14, won ? COLORS : [look(from).color])
-    // Only whoever keeps the turn sees their slots; the prize is always theirs.
     if (won) void flyWedge(won.category, look(won.category).color).then(() => buzz('tap'))
   }
 
@@ -99,9 +103,27 @@
     const after = next.question
     if (before && !after) {
       await card?.leave()
+      const text = describe(events)
+      if (text) say(text)
+      const prize = events.find((e) => e.type === 'wedge_won')
+      if (prize && prize.player !== next.turn) {
+        showingPrize = true
+        picking = false
+        view = { ...next, turn: prize.player }
+        await tick()
+        celebrate(events.filter((e) => e.type !== 'turn_changed'), before.category)
+        await new Promise((done) => setTimeout(done, PRIZE_MS))
+        showingPrize = false
+        view = next
+        await tick()
+        grid.deal(60)
+        return
+      }
       view = next
       await tick()
       if (next.phase !== 'finished') celebrate(events, before.category)
+      if (next.phase === 'choosing') picking = false
+      return
     } else if (before && after && before.id !== after.id) {
       await card?.swapOut()
       view = next
@@ -117,10 +139,10 @@
     if (text) say(text)
   }
 
-  function pick(category: Category, held: boolean) {
+  function pick(category: Category) {
     picking = true
     notice = ''
-    void game.act({ type: 'pick_category', category, for_wedge: held })
+    void game.act({ type: 'pick_category', category, for_wedge: true })
   }
 
   /** The Android back button. Says whether there was something to close. */
@@ -177,7 +199,7 @@
   })
 </script>
 
-<section class="screen" inert={view.question !== null || view.phase === 'finished'}>
+<section class="screen" style:--player={playerColor(current.id)} inert={view.question !== null || view.phase === 'finished'}>
   <header>
     <p>{lead}</p>
     <div class="buttons">
@@ -197,12 +219,12 @@
   <div class="status">
     <div class="pips" role="img" aria-label="{current.wedges.length} de 6 quesitos">
       {#each CATEGORIES as { id, color } (id)}
-        <i class={{ on: current.wedges.includes(id) }} data-pip={id} style:background={current.wedges.includes(id) ? color : null}></i>
+        <i class={{ on: current.wedges.includes(id) }} data-pip={id} style:background={color}></i>
       {/each}
     </div>
     <div class="jokers">
       {#each current.jokers as joker, i (i)}
-        <span role="img" aria-label={JOKERS[joker].name}><Icon path={JOKERS[joker].icon} /></span>
+        <span role="img" aria-label={JOKERS[joker].name} style:background={JOKERS[joker].color}><Icon path={JOKERS[joker].icon} /></span>
       {/each}
     </div>
   </div>
@@ -218,7 +240,7 @@
     </button>
   </div>
 
-  <PlayerRail players={view.players} turn={view.turn} seats={game.seats} enabled={ownTurn && view.phase === 'choosing'} ongive={(player) => game.act({ type: 'give_turn_to', player })} />
+  <PlayerRail players={view.players} turn={view.turn} seats={game.seats} enabled={ownTurn && view.phase === 'choosing' && !showingPrize} ongive={(player) => game.act({ type: 'give_turn_to', player })} onmove={(player, to) => game.act({ type: 'move_player', player, to })} />
 </section>
 
 {#if view.question}
@@ -243,18 +265,20 @@
       {#if view.jokersEnabled && current.jokers.length}
         <p class="heading">Comodines de {current.name}</p>
         {#each current.jokers as joker, i (i)}
-          <div class="joker"><Icon path={JOKERS[joker].icon} /><p><b>{JOKERS[joker].name}.</b> {JOKERS[joker].does}</p></div>
+          <div class="joker"><span style:background={JOKERS[joker].color}><Icon path={JOKERS[joker].icon} /></span><p><b>{JOKERS[joker].name}.</b> {JOKERS[joker].does}</p></div>
         {/each}
       {/if}
       {#if room}
         <button class="big" onclick={() => (sheet = 'invite')}>Entrar con otro móvil</button>
         <button class="big" onclick={() => (sheet = 'seats')}>Quién usa este móvil</button>
       {/if}
+      <p class="heading">Aspecto</p>
+      <ThemePicker />
       {#if confirming}
         <p>{room && !view.host ? 'Podrás volver con el mismo código.' : 'Se perderá la partida en curso.'}</p>
         <button class="big primary" onclick={onleave}>Sí, salir</button>
       {:else}
-        <button class="big" onclick={() => (confirming = true)}>Salir de la partida</button>
+        <button class="big danger" onclick={() => (confirming = true)}>Salir de la partida</button>
       {/if}
     {:else if room && sheet === 'invite'}
       <Invite link={room.link} code={room.code} />
@@ -276,6 +300,9 @@
 {/if}
 
 <style>
+  .screen {
+    background: radial-gradient(50% 38% at 50% 0, color-mix(in srgb, var(--player) 42%, transparent), transparent);
+  }
   header {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -316,19 +343,29 @@
     width: 26px;
     height: 10px;
     border-radius: 5px;
-    background: var(--off);
-    transition: background 0.3s, transform 0.6s var(--spring);
+    opacity: 0.3;
+    transition: opacity 0.3s, transform 0.6s var(--spring);
   }
   .pips .on {
+    opacity: 1;
     transform: scaleY(1.35);
   }
   .jokers {
     display: flex;
-    gap: 10px;
-    color: var(--soft);
+    gap: 6px;
+  }
+  .jokers span,
+  .joker span {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    color: #1e1438;
   }
   .jokers :global(svg) {
-    width: 24px;
+    width: 21px;
   }
   .hint {
     display: flex;
@@ -359,8 +396,8 @@
     opacity: 0.4;
   }
   .center.on {
-    background: var(--ink);
-    color: var(--bg);
+    background: var(--accent);
+    color: var(--on-accent);
   }
   .over {
     position: absolute;
@@ -382,12 +419,17 @@
   }
   .joker {
     display: flex;
+    align-items: center;
     gap: 14px;
     padding: 0 4px 6px;
     font-size: 15px;
   }
+  .joker span {
+    width: 44px;
+    height: 44px;
+    border-radius: 15px;
+  }
   .joker :global(svg) {
-    flex: none;
     width: 26px;
   }
   .takeback {

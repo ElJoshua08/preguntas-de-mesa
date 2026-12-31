@@ -38,6 +38,7 @@ pub fn apply(
         Action::CloseSteal => close_steal(&mut next),
         Action::Continue => continue_after_miss(&mut next),
         Action::GiveTurnTo { player } => give_turn_to(&mut next, *player),
+        Action::MovePlayer { player, to } => move_player(&mut next, *player, *to),
         Action::DiscardQuestion => discard_question(&mut next, fate),
         Action::Undo => next.undo().map(|()| vec![Event::Undone]),
     }?;
@@ -200,9 +201,8 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
         });
         return Ok(events);
     }
-    // A stolen question is worth its wedge and nothing else: no streak, no turn.
-    let stolen = ask.role == Role::Thief;
-    if !stolen {
+    // A stolen question is worth its wedge and nothing else.
+    if ask.role != Role::Thief {
         update_streaks(state, ask.answerer, correct, fate, &mut events);
     }
 
@@ -213,12 +213,11 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
                 category: ask.category,
             });
         }
-        if stolen {
-            next_turn(state, &mut events);
-        } else if ask.answerer == state.current().id {
-            choose_next(state);
-        } else {
+        // Right or wrong, a question ends the turn. A passed one takes the turn with it.
+        if ask.role == Role::Passed {
             set_turn(state, ask.answerer, &mut events);
+        } else {
+            next_turn(state, &mut events);
         }
         return Ok(events);
     }
@@ -305,6 +304,25 @@ fn give_turn_to(state: &mut GameState, to: PlayerId) -> Outcome {
     let mut events = Vec::new();
     set_turn(state, to, &mut events);
     Ok(events)
+}
+
+fn move_player(state: &mut GameState, id: PlayerId, to: usize) -> Outcome {
+    if !matches!(state.phase, Phase::ChoosingCategory { .. }) {
+        return Err(GameError::WrongPhase);
+    }
+    let from = state.players.iter().position(|p| p.id == id);
+    let Some(from) = from.filter(|_| to < state.players.len()) else {
+        return Err(GameError::UnknownPlayer);
+    };
+    state.remember();
+    let current = state.current().id;
+    let table = state.table_mut();
+    let player = table.players.remove(from);
+    table.players.insert(to, player);
+    if let Some(turn) = table.players.iter().position(|p| p.id == current) {
+        table.turn = turn;
+    }
+    Ok(Vec::new())
 }
 
 fn discard_question(state: &mut GameState, fate: &Fate) -> Outcome {

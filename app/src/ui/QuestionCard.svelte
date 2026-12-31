@@ -452,7 +452,7 @@
   .card {
     z-index: 2;
     gap: 16px;
-    background: var(--c);
+    background: linear-gradient(170deg, color-mix(in srgb, var(--c) 86%, #fff), var(--c) 45%) var(--c);
     color: var(--f);
     overflow: hidden auto;
     --on-solid: var(--c);

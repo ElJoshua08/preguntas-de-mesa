@@ -1,11 +1,19 @@
+/* The theme is chosen in lib/theme.ts, which also knows what the system prefers. */
 :root {
-  color-scheme: light dark;
-  --bg: #fff;
-  --ink: #111114;
-  --soft: #66666e;
-  --fill: #efeff2;
-  --off: #dcdce1;
-  --raised: #fff;
+  color-scheme: light;
+  --bg: #f1ebff;
+  --ink: #1e1438;
+  --soft: #62567f;
+  --fill: #fff;
+  --off: #dccffa;
+  --sheet: #fff;
+  --sheet-fill: #f1ebff;
+  --danger: #bd0f4c;
+  --glow-a: #ff5c9a3d;
+  --glow-b: #3f8cff3d;
+  --accent: #ffc91f;
+  --accent-edge: #dc9c00;
+  --on-accent: #241a05;
   --geography: #0a6cf5;
   --entertainment: #e8246f;
   --history: #ffc91f;
@@ -14,15 +22,18 @@
   --sports: #ff7d24;
   --spring: ease-out;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #000;
-    --ink: #f7f7fa;
-    --soft: #a0a0a8;
-    --fill: #1d1d20;
-    --off: #36363b;
-    --raised: #4a4a50;
-  }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #17102e;
+  --ink: #f9f6ff;
+  --soft: #b9aedb;
+  --fill: #2d2350;
+  --off: #493b78;
+  --sheet: #241b43;
+  --sheet-fill: #382c63;
+  --danger: #ff8fb4;
+  --glow-a: #e8246f47;
+  --glow-b: #2f6bff47;
 }
 /* A custom property accepts anything, so old WebViews need to be kept away from linear() by hand. */
 @supports (transition-timing-function: linear(0, 1)) {
@@ -42,7 +53,10 @@ body {
 body {
   margin: 0;
   overflow: hidden;
-  background: var(--bg);
+  background:
+    radial-gradient(90% 55% at 100% 0, var(--glow-a), transparent),
+    radial-gradient(90% 55% at 0 100%, var(--glow-b), transparent),
+    var(--bg);
   color: var(--ink);
   font: 17px/1.4 -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, Roboto, 'Segoe UI', sans-serif;
   -webkit-user-select: none;
@@ -132,11 +146,15 @@ svg {
   transition: transform 0.5s var(--spring);
 }
 .big.primary {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: inset 0 -5px 0 var(--accent-edge);
 }
 .big:active {
   transform: scale(0.97);
+}
+.big.danger {
+  color: var(--danger);
 }
 .big:disabled {
   opacity: 0.4;

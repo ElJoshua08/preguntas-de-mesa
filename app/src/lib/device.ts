@@ -39,6 +39,11 @@ document.addEventListener('visibilitychange', () => {
   if (!native && wantsScreenOn && !document.hidden) void keepScreenOn(true)
 })
 
+/** Android draws its clock and icons over the app, so they have to contrast with it. */
+export function darkBars(dark: boolean): void {
+  if (native) void invoke('plugin:table|dark_bars', { dark }).catch(() => {})
+}
+
 export type VoiceStatus = 'ready' | 'no_spanish' | 'unavailable'
 
 interface Reading {

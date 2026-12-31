@@ -1590,5 +1590,675 @@
     "note": "La palabra significa «dorado».",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "geo-0101",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Egipto?",
+    "answer": "El Cairo",
+    "accepted": [
+      "Cairo"
+    ],
+    "wrong_options": [
+      "Alejandría",
+      "Luxor"
+    ],
+    "note": "Está junto al Nilo, muy cerca de las pirámides de Guiza.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0102",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Argentina?",
+    "answer": "Buenos Aires",
+    "accepted": [],
+    "wrong_options": [
+      "Córdoba",
+      "Rosario"
+    ],
+    "note": "Está a orillas del Río de la Plata.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0103",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Colombia?",
+    "answer": "Bogotá",
+    "accepted": [],
+    "wrong_options": [
+      "Medellín",
+      "Cali"
+    ],
+    "note": "Está a unos 2.600 metros de altura.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0104",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Chile?",
+    "answer": "Santiago",
+    "accepted": [
+      "Santiago de Chile"
+    ],
+    "wrong_options": [
+      "Valparaíso",
+      "Concepción"
+    ],
+    "note": "El Congreso, en cambio, está en Valparaíso.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0105",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Venezuela?",
+    "answer": "Caracas",
+    "accepted": [],
+    "wrong_options": [
+      "Maracaibo",
+      "Valencia"
+    ],
+    "note": "La separa del mar Caribe el cerro El Ávila.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0106",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Uruguay?",
+    "answer": "Montevideo",
+    "accepted": [],
+    "wrong_options": [
+      "Punta del Este",
+      "Asunción"
+    ],
+    "note": "Está en la orilla norte del Río de la Plata.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0107",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Suecia?",
+    "answer": "Estocolmo",
+    "accepted": [],
+    "wrong_options": [
+      "Gotemburgo",
+      "Malmö"
+    ],
+    "note": "Se extiende sobre catorce islas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0108",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Finlandia?",
+    "answer": "Helsinki",
+    "accepted": [],
+    "wrong_options": [
+      "Turku",
+      "Tampere"
+    ],
+    "note": "Está a orillas del golfo de Finlandia, frente a Tallin.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0109",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Dinamarca?",
+    "answer": "Copenhague",
+    "accepted": [],
+    "wrong_options": [
+      "Aarhus",
+      "Odense"
+    ],
+    "note": "Su estatua más famosa es la de la Sirenita.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0110",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Austria?",
+    "answer": "Viena",
+    "accepted": [],
+    "wrong_options": [
+      "Salzburgo",
+      "Graz"
+    ],
+    "note": "La atraviesa el Danubio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0111",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de la República Checa?",
+    "answer": "Praga",
+    "accepted": [],
+    "wrong_options": [
+      "Brno",
+      "Ostrava"
+    ],
+    "note": "El puente de Carlos cruza allí el río Moldava.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0112",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Rumanía?",
+    "answer": "Bucarest",
+    "accepted": [],
+    "wrong_options": [
+      "Cluj-Napoca",
+      "Timișoara"
+    ],
+    "note": "Mucha gente la confunde con Budapest, que es la de Hungría.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0113",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Bulgaria?",
+    "answer": "Sofía",
+    "accepted": [],
+    "wrong_options": [
+      "Plovdiv",
+      "Varna"
+    ],
+    "note": "Está al pie del monte Vitosha.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0114",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Croacia?",
+    "answer": "Zagreb",
+    "accepted": [],
+    "wrong_options": [
+      "Split",
+      "Dubrovnik"
+    ],
+    "note": "Está en el interior, lejos de la costa adriática.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0115",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Ucrania?",
+    "answer": "Kiev",
+    "accepted": [
+      "Kyiv"
+    ],
+    "wrong_options": [
+      "Odesa",
+      "Leópolis"
+    ],
+    "note": "La cruza el río Dniéper.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0116",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Corea del Sur?",
+    "answer": "Seúl",
+    "accepted": [],
+    "wrong_options": [
+      "Busan",
+      "Incheon"
+    ],
+    "note": "Está a unos cincuenta kilómetros de la frontera con Corea del Norte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0117",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Tailandia?",
+    "answer": "Bangkok",
+    "accepted": [],
+    "wrong_options": [
+      "Chiang Mai",
+      "Phuket"
+    ],
+    "note": "La cruza el río Chao Phraya.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0118",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Vietnam?",
+    "answer": "Hanói",
+    "accepted": [],
+    "wrong_options": [
+      "Ciudad Ho Chi Minh",
+      "Da Nang"
+    ],
+    "note": "La ciudad más poblada es Ho Chi Minh, la antigua Saigón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0119",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Filipinas?",
+    "answer": "Manila",
+    "accepted": [],
+    "wrong_options": [
+      "Cebú",
+      "Davao"
+    ],
+    "note": "Está en la isla de Luzón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0120",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Irán?",
+    "answer": "Teherán",
+    "accepted": [],
+    "wrong_options": [
+      "Isfahán",
+      "Shiraz"
+    ],
+    "note": "Está al pie de los montes Elburz.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0121",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de Irak?",
+    "answer": "Bagdad",
+    "accepted": [],
+    "wrong_options": [
+      "Basora",
+      "Mosul"
+    ],
+    "note": "Está a orillas del Tigris.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0122",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por París?",
+    "answer": "El Sena",
+    "accepted": [
+      "Sena"
+    ],
+    "wrong_options": [
+      "El Loira",
+      "El Ródano"
+    ],
+    "note": "Desemboca en el canal de la Mancha, cerca de El Havre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0123",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por Roma?",
+    "answer": "El Tíber",
+    "accepted": [
+      "Tíber"
+    ],
+    "wrong_options": [
+      "El Po",
+      "El Arno"
+    ],
+    "note": "Según la leyenda, en él abandonaron a Rómulo y Remo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0124",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río rodea la ciudad de Toledo?",
+    "answer": "El Tajo",
+    "accepted": [
+      "Tajo"
+    ],
+    "wrong_options": [
+      "El Guadiana",
+      "El Jarama"
+    ],
+    "note": "Lo cruzan los puentes de Alcántara y de San Martín.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0125",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río pasa por Salamanca?",
+    "answer": "El Tormes",
+    "accepted": [
+      "Tormes"
+    ],
+    "wrong_options": [
+      "El Duero",
+      "El Tera"
+    ],
+    "note": "Da nombre al Lazarillo, que nació en su orilla.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0126",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué río forma las cataratas Victoria?",
+    "answer": "El Zambeze",
+    "accepted": [
+      "Zambeze"
+    ],
+    "wrong_options": [
+      "El Congo",
+      "El Níger"
+    ],
+    "note": "Están entre Zambia y Zimbabue.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0127",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué océano está Madagascar?",
+    "answer": "En el Índico",
+    "accepted": [
+      "Índico",
+      "Océano Índico"
+    ],
+    "wrong_options": [
+      "En el Atlántico",
+      "En el Pacífico"
+    ],
+    "note": "La separa de África el canal de Mozambique.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0128",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué país está la ciudad de Marrakech?",
+    "answer": "En Marruecos",
+    "accepted": [
+      "Marruecos"
+    ],
+    "wrong_options": [
+      "En Túnez",
+      "En Argelia"
+    ],
+    "note": "Se la conoce como la Ciudad Roja, por el color de sus murallas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0129",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué país está el Taj Mahal?",
+    "answer": "En la India",
+    "accepted": [
+      "India",
+      "La India"
+    ],
+    "wrong_options": [
+      "En Pakistán",
+      "En Irán"
+    ],
+    "note": "Está en Agra y es un mausoleo, no un palacio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0130",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué país está la ciudad de Cracovia?",
+    "answer": "En Polonia",
+    "accepted": [
+      "Polonia"
+    ],
+    "wrong_options": [
+      "En Austria",
+      "En Ucrania"
+    ],
+    "note": "Fue la capital polaca antes que Varsovia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0131",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia española está Benidorm?",
+    "answer": "En Alicante",
+    "accepted": [
+      "Alicante"
+    ],
+    "wrong_options": [
+      "En Valencia",
+      "En Murcia"
+    ],
+    "note": "Es famosa por sus rascacielos junto a la playa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0132",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia española está Jerez de la Frontera?",
+    "answer": "En Cádiz",
+    "accepted": [
+      "Cádiz"
+    ],
+    "wrong_options": [
+      "En Sevilla",
+      "En Huelva"
+    ],
+    "note": "Es la ciudad más poblada de la provincia, por delante de la capital.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0133",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué provincia española está Ponferrada?",
+    "answer": "En León",
+    "accepted": [
+      "León"
+    ],
+    "wrong_options": [
+      "En Lugo",
+      "En Zamora"
+    ],
+    "note": "Es la capital de la comarca del Bierzo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0134",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿En qué isla está la ciudad de Arrecife?",
+    "answer": "En Lanzarote",
+    "accepted": [
+      "Lanzarote"
+    ],
+    "wrong_options": [
+      "En Fuerteventura",
+      "En La Palma"
+    ],
+    "note": "Es la capital de la isla del Timanfaya.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0135",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es la capital de la isla de Menorca?",
+    "answer": "Mahón",
+    "accepted": [
+      "Maó"
+    ],
+    "wrong_options": [
+      "Ciudadela",
+      "Ibiza"
+    ],
+    "note": "Ciudadela lo fue hasta el siglo XVIII.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0136",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad es la capital de Cantabria?",
+    "answer": "Santander",
+    "accepted": [],
+    "wrong_options": [
+      "Torrelavega",
+      "Laredo"
+    ],
+    "note": "Su playa más conocida es la del Sardinero.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0137",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad es la capital de Extremadura?",
+    "answer": "Mérida",
+    "accepted": [],
+    "wrong_options": [
+      "Badajoz",
+      "Cáceres"
+    ],
+    "note": "No es capital de provincia, aunque sí de la comunidad.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0138",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué canal de mar separa Francia de Inglaterra?",
+    "answer": "El de la Mancha",
+    "accepted": [
+      "La Mancha"
+    ],
+    "wrong_options": [
+      "El de San Jorge",
+      "El de Bristol"
+    ],
+    "note": "Por debajo pasa el Eurotúnel.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0139",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué canal une el Atlántico con el Pacífico?",
+    "answer": "El de Panamá",
+    "accepted": [
+      "Panamá"
+    ],
+    "wrong_options": [
+      "El de Suez",
+      "El de Corinto"
+    ],
+    "note": "Se inauguró en 1914 y funciona con esclusas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0140",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Qué país tiene un círculo rojo sobre fondo blanco en la bandera?",
+    "answer": "Japón",
+    "accepted": [],
+    "wrong_options": [
+      "Corea del Sur",
+      "Bangladés"
+    ],
+    "note": "El círculo representa el sol.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0141",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es el país más grande del mundo?",
+    "answer": "Rusia",
+    "accepted": [],
+    "wrong_options": [
+      "Canadá",
+      "China"
+    ],
+    "note": "Ocupa más de diecisiete millones de kilómetros cuadrados.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "geo-0142",
+    "category": "geography",
+    "difficulty": "medium",
+    "text": "¿Cuál es el estado más grande de Estados Unidos?",
+    "answer": "Alaska",
+    "accepted": [],
+    "wrong_options": [
+      "Texas",
+      "California"
+    ],
+    "note": "Se lo compraron a Rusia en 1867.",
+    "source_url": null,
+    "status": "draft"
   }
 ]

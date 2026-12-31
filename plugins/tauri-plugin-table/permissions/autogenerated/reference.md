@@ -8,6 +8,7 @@ Reading aloud with word progress, and keeping the screen on
 - `allow-speak`
 - `allow-hush`
 - `allow-keep-screen-on`
+- `allow-dark-bars`
 - `allow-register-listener`
 - `allow-remove-listener`
 
@@ -19,6 +20,32 @@ Reading aloud with word progress, and keeping the screen on
 <th>Description</th>
 </tr>
 
+
+<tr>
+<td>
+
+`table:allow-dark-bars`
+
+</td>
+<td>
+
+Enables the dark_bars command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`table:deny-dark-bars`
+
+</td>
+<td>
+
+Denies the dark_bars command without any pre-configured scope.
+
+</td>
+</tr>
 
 <tr>
 <td>

@@ -6,36 +6,19 @@
   import type { Category } from '../lib/types'
   import Icon from './Icon.svelte'
 
-  const HOLD_MS = 440
   const IDLE_MS = 7000
 
   let {
     enabled,
     resting,
     onpick,
-  }: { enabled: boolean; resting: boolean; onpick: (category: Category, held: boolean) => void } = $props()
+  }: { enabled: boolean; resting: boolean; onpick: (category: Category) => void } = $props()
 
   let grid: HTMLElement
   let over = $state<Category | null>(null)
-  let held = $state(false)
   let pointer: number | null = null
-  let timer: ReturnType<typeof setTimeout> | undefined
   let idleSince = Date.now()
 
-  function release() {
-    clearTimeout(timer)
-    over = null
-    held = false
-  }
-  function enter(category: Category | null) {
-    release()
-    over = category
-    if (!category) return
-    timer = setTimeout(() => {
-      held = true
-      buzz('tap')
-    }, HOLD_MS)
-  }
   function under(e: PointerEvent): Category | null {
     const tile = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-tile]')
     return (tile?.dataset.tile as Category | undefined) ?? null
@@ -59,14 +42,14 @@
     if (!category) return
     pointer = e.pointerId
     grid.setPointerCapture(pointer)
-    enter(category)
+    over = category
     lean(e)
   }
   function move(e: PointerEvent) {
     if (e.pointerId !== pointer) return
     const category = under(e)
     if (category !== over) {
-      enter(category)
+      over = category
       if (category) buzz('tick')
     }
     lean(e)
@@ -74,9 +57,9 @@
   function end(e: PointerEvent) {
     if (e.pointerId !== pointer) return
     pointer = null
-    const [category, wasHeld] = [over, held]
-    release()
-    if (category && enabled) onpick(category, wasHeld)
+    const category = over
+    over = null
+    if (category && enabled) onpick(category)
   }
 
   export function deal(delay = 0) {
@@ -111,13 +94,12 @@
     }, 1000)
     return () => {
       clearInterval(wave)
-      clearTimeout(timer)
     }
   })
   $effect(() => {
     if (!enabled) {
       pointer = null
-      release()
+      over = null
     }
   })
 </script>
@@ -132,19 +114,20 @@
   onpointerup={end}
   onpointercancel={() => {
     pointer = null
-    release()
+    over = null
   }}
   oncontextmenu={(e) => e.preventDefault()}
 >
   {#each CATEGORIES as category, i (category.id)}
     <button
-      class={[`tile icon-${i}`, { down: over === category.id, held: over === category.id && held }]}
+      class={[`tile icon-${i}`, { down: over === category.id }]}
       data-tile={category.id}
       style:--c={category.color}
       style:--f={category.ink}
       disabled={!enabled}
-      onclick={(e) => e.detail === 0 && onpick(category.id, false)}
+      onclick={(e) => e.detail === 0 && onpick(category.id)}
     >
+      <span class="ghost"><Icon path={category.icon} /></span>
       <Icon path={category.icon} />
       <b>{category.name}</b>
     </button>
@@ -166,7 +149,8 @@
     position: relative;
     overflow: hidden;
     border-radius: 28px;
-    background: var(--c);
+    background: linear-gradient(155deg, color-mix(in srgb, var(--c) 80%, #fff), var(--c) 50%, color-mix(in srgb, var(--c) 88%, #000));
+    box-shadow: inset 0 -6px 0 #0000002e, inset 0 2px 0 #ffffff4d;
     color: var(--f);
     text-align: left;
     hyphens: auto;
@@ -180,9 +164,6 @@
   .down {
     transform: perspective(500px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(0.95);
     transition: transform 0.16s ease-out;
-  }
-  .held {
-    transform: scale(1.04);
   }
   .tile::before {
     content: '';
@@ -222,6 +203,18 @@
     width: clamp(38px, 11vw, 50px);
     position: relative;
     transform-origin: 50% 60%;
+  }
+  .tile .ghost {
+    position: absolute;
+    right: -26px;
+    top: -14px;
+    opacity: 0.17;
+    transform: rotate(-14deg);
+  }
+  .tile .ghost :global(svg) {
+    width: 128px;
+    stroke-width: 1.4;
+    animation: none;
   }
   b {
     position: relative;

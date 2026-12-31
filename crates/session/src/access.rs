@@ -64,7 +64,8 @@ impl Viewer {
             | Action::CancelQuestion
             | Action::UseJoker { .. }
             | Action::PassTo { .. }
-            | Action::GiveTurnTo { .. } => own_turn,
+            | Action::GiveTurnTo { .. }
+            | Action::MovePlayer { .. } => own_turn,
             Action::ChooseOption { .. } => self.host || self.controls.contains(&answerer),
             // The table decides, not whoever is answering.
             Action::Reveal | Action::Judge { .. } => self.host || self.controls_rival_of(answerer),

@@ -36,9 +36,9 @@ async function press(page: Page, target: Locator, ms: number): Promise<void> {
   await page.mouse.up()
 }
 
-export async function pick(page: Page, category: string, held = false): Promise<void> {
+export async function pick(page: Page, category: string): Promise<void> {
   await expect(page.locator(`[data-tile="${category}"]`)).toBeEnabled()
-  await press(page, page.locator(`[data-tile="${category}"]`), held ? 650 : 40)
+  await press(page, page.locator(`[data-tile="${category}"]`), 40)
   await expect(page.locator('.card')).toBeVisible()
   await page.waitForTimeout(700)
 }

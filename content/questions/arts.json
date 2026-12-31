@@ -1522,5 +1522,700 @@
     "note": "Está al final de la playa de Ondarreta.",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "art-0101",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El Lazarillo de Tormes»?",
+    "answer": "No se sabe, es anónimo",
+    "accepted": [
+      "Anónimo",
+      "Es anónimo"
+    ],
+    "wrong_options": [
+      "Francisco de Quevedo",
+      "Mateo Alemán"
+    ],
+    "note": "Se publicó en 1554 y se ha atribuido a varios autores.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0102",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La Celestina»?",
+    "answer": "Fernando de Rojas",
+    "accepted": [],
+    "wrong_options": [
+      "Jorge Manrique",
+      "Garcilaso de la Vega"
+    ],
+    "note": "Cuenta los amores de Calisto y Melibea.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0103",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Don Juan Tenorio»?",
+    "answer": "José Zorrilla",
+    "accepted": [
+      "Zorrilla"
+    ],
+    "wrong_options": [
+      "Tirso de Molina",
+      "José de Espronceda"
+    ],
+    "note": "Tirso escribió «El burlador de Sevilla», sobre el mismo personaje.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0104",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió las «Coplas por la muerte de su padre»?",
+    "answer": "Jorge Manrique",
+    "accepted": [
+      "Manrique"
+    ],
+    "wrong_options": [
+      "Garcilaso de la Vega",
+      "Fray Luis de León"
+    ],
+    "note": "Comparan la vida con los ríos que van a dar a la mar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0105",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué animal es Platero?",
+    "answer": "Un burro",
+    "accepted": [
+      "Burro",
+      "Un asno"
+    ],
+    "wrong_options": [
+      "Un perro",
+      "Un caballo"
+    ],
+    "note": "Es «pequeño, peludo, suave».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0106",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La canción del pirata»?",
+    "answer": "José de Espronceda",
+    "accepted": [
+      "Espronceda"
+    ],
+    "wrong_options": [
+      "Gustavo Adolfo Bécquer",
+      "José Zorrilla"
+    ],
+    "note": "Empieza con «Con diez cañones por banda».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0107",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Marinero en tierra»?",
+    "answer": "Rafael Alberti",
+    "accepted": [
+      "Alberti"
+    ],
+    "wrong_options": [
+      "Pedro Salinas",
+      "Vicente Aleixandre"
+    ],
+    "note": "Nació en El Puerto de Santa María.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0108",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La sombra del viento»?",
+    "answer": "Carlos Ruiz Zafón",
+    "accepted": [],
+    "wrong_options": [
+      "Arturo Pérez-Reverte",
+      "Javier Marías"
+    ],
+    "note": "Empieza en el Cementerio de los Libros Olvidados.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0109",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió las novelas del capitán Alatriste?",
+    "answer": "Arturo Pérez-Reverte",
+    "accepted": [],
+    "wrong_options": [
+      "Ildefonso Falcones",
+      "Juan Eslava Galán"
+    ],
+    "note": "Están ambientadas en el siglo XVII.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0110",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La catedral del mar»?",
+    "answer": "Ildefonso Falcones",
+    "accepted": [],
+    "wrong_options": [
+      "Ken Follett",
+      "Matilde Asensi"
+    ],
+    "note": "Gira en torno a Santa María del Mar, en Barcelona.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0111",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Los pilares de la Tierra»?",
+    "answer": "Ken Follett",
+    "accepted": [],
+    "wrong_options": [
+      "Noah Gordon",
+      "Umberto Eco"
+    ],
+    "note": "Cuenta la construcción de una catedral inglesa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0112",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El nombre de la rosa»?",
+    "answer": "Umberto Eco",
+    "accepted": [],
+    "wrong_options": [
+      "Italo Calvino",
+      "Dan Brown"
+    ],
+    "note": "Su detective es fray Guillermo de Baskerville.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0113",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La ciudad y los perros»?",
+    "answer": "Mario Vargas Llosa",
+    "accepted": [
+      "Vargas Llosa"
+    ],
+    "wrong_options": [
+      "Carlos Fuentes",
+      "Ernesto Sabato"
+    ],
+    "note": "Transcurre en un colegio militar de Lima.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0114",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La isla del tesoro»?",
+    "answer": "Robert Louis Stevenson",
+    "accepted": [
+      "Stevenson"
+    ],
+    "wrong_options": [
+      "Julio Verne",
+      "Jack London"
+    ],
+    "note": "También escribió «El extraño caso del doctor Jekyll y el señor Hyde».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0115",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El viejo y el mar»?",
+    "answer": "Ernest Hemingway",
+    "accepted": [
+      "Hemingway"
+    ],
+    "wrong_options": [
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "note": "Un pescador cubano lucha con un pez enorme.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0116",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El retrato de Dorian Gray»?",
+    "answer": "Oscar Wilde",
+    "accepted": [],
+    "wrong_options": [
+      "Bram Stoker",
+      "Henry James"
+    ],
+    "note": "Es su única novela.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0117",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Las aventuras de Tom Sawyer»?",
+    "answer": "Mark Twain",
+    "accepted": [],
+    "wrong_options": [
+      "Jack London",
+      "Herman Melville"
+    ],
+    "note": "Su nombre real era Samuel Clemens.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0118",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Guerra y paz»?",
+    "answer": "León Tolstói",
+    "accepted": [
+      "Tolstói"
+    ],
+    "wrong_options": [
+      "Fiódor Dostoyevski",
+      "Antón Chéjov"
+    ],
+    "note": "Trata de Rusia durante las guerras napoleónicas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0119",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «El cuervo», donde el pájaro repite «nunca más»?",
+    "answer": "Edgar Allan Poe",
+    "accepted": [
+      "Poe"
+    ],
+    "wrong_options": [
+      "H. P. Lovecraft",
+      "Walt Whitman"
+    ],
+    "note": "También creó al detective Auguste Dupin.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0120",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Fahrenheit 451»?",
+    "answer": "Ray Bradbury",
+    "accepted": [],
+    "wrong_options": [
+      "Isaac Asimov",
+      "Aldous Huxley"
+    ],
+    "note": "En ella los bomberos queman libros.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0121",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «Un mundo feliz»?",
+    "answer": "Aldous Huxley",
+    "accepted": [],
+    "wrong_options": [
+      "George Orwell",
+      "H. G. Wells"
+    ],
+    "note": "Se publicó en 1932.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0122",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad se escondió Ana Frank mientras escribía su diario?",
+    "answer": "En Ámsterdam",
+    "accepted": [
+      "Ámsterdam"
+    ],
+    "wrong_options": [
+      "En Berlín",
+      "En Bruselas"
+    ],
+    "note": "Pasó más de dos años escondida con su familia en la «casa de atrás».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0123",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad italiana transcurre «Romeo y Julieta»?",
+    "answer": "En Verona",
+    "accepted": [
+      "Verona"
+    ],
+    "wrong_options": [
+      "En Venecia",
+      "En Padua"
+    ],
+    "note": "Los turistas visitan allí un balcón que se añadió en el siglo XX.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0124",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué personaje de Shakespeare mata a Desdémona por celos?",
+    "answer": "Otelo",
+    "accepted": [],
+    "wrong_options": [
+      "Macbeth",
+      "Hamlet"
+    ],
+    "note": "Lo engaña el malvado Yago.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0125",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué hermanos recopilaron «Hansel y Gretel»?",
+    "answer": "Los hermanos Grimm",
+    "accepted": [
+      "Grimm"
+    ],
+    "wrong_options": [
+      "Los hermanos Machado",
+      "Los hermanos Lumière"
+    ],
+    "note": "Eran lingüistas y se llamaban Jacob y Wilhelm.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0126",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién escribió «La sirenita» y «El patito feo»?",
+    "answer": "Hans Christian Andersen",
+    "accepted": [
+      "Andersen"
+    ],
+    "wrong_options": [
+      "Charles Perrault",
+      "Jacob Grimm"
+    ],
+    "note": "Era danés, y por eso la estatua está en Copenhague.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0127",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «Los girasoles» de la National Gallery de Londres?",
+    "answer": "Vincent van Gogh",
+    "accepted": [
+      "Van Gogh"
+    ],
+    "wrong_options": [
+      "Paul Gauguin",
+      "Claude Monet"
+    ],
+    "note": "Los pintó en Arlés para decorar el cuarto de Gauguin.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0128",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó la serie de los «Nenúfares»?",
+    "answer": "Claude Monet",
+    "accepted": [
+      "Monet"
+    ],
+    "wrong_options": [
+      "Édouard Manet",
+      "Edgar Degas"
+    ],
+    "note": "Pintó los del estanque de su jardín, en Giverny.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0129",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué pintor es famoso por sus bailarinas de ballet?",
+    "answer": "Edgar Degas",
+    "accepted": [
+      "Degas"
+    ],
+    "wrong_options": [
+      "Paul Cézanne",
+      "Camille Pissarro"
+    ],
+    "note": "También las esculpió.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0130",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «La libertad guiando al pueblo»?",
+    "answer": "Eugène Delacroix",
+    "accepted": [
+      "Delacroix"
+    ],
+    "wrong_options": [
+      "Jacques-Louis David",
+      "Gustave Courbet"
+    ],
+    "note": "Recuerda la revolución de 1830.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0131",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «Las señoritas de Avignon»?",
+    "answer": "Pablo Picasso",
+    "accepted": [
+      "Picasso"
+    ],
+    "wrong_options": [
+      "Georges Braque",
+      "Henri Matisse"
+    ],
+    "note": "Abrió el camino al cubismo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0132",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «Las hilanderas»?",
+    "answer": "Diego Velázquez",
+    "accepted": [
+      "Velázquez"
+    ],
+    "wrong_options": [
+      "Francisco de Zurbarán",
+      "José de Ribera"
+    ],
+    "note": "Está en el Museo del Prado.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0133",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó a la «Maja desnuda»?",
+    "answer": "Francisco de Goya",
+    "accepted": [
+      "Goya"
+    ],
+    "wrong_options": [
+      "Diego Velázquez",
+      "Bartolomé Esteban Murillo"
+    ],
+    "note": "También la pintó vestida.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0134",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué pintor valenciano es famoso por sus escenas de playa llenas de luz?",
+    "answer": "Joaquín Sorolla",
+    "accepted": [
+      "Sorolla"
+    ],
+    "wrong_options": [
+      "Julio Romero de Torres",
+      "Ignacio Zuloaga"
+    ],
+    "note": "Su casa de Madrid es hoy un museo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0135",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién pintó «El hijo del hombre», con una manzana delante de la cara?",
+    "answer": "René Magritte",
+    "accepted": [
+      "Magritte"
+    ],
+    "wrong_options": [
+      "Giorgio de Chirico",
+      "Joan Miró"
+    ],
+    "note": "Era belga y surrealista.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0136",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad está el Museo del Louvre?",
+    "answer": "En París",
+    "accepted": [
+      "París"
+    ],
+    "wrong_options": [
+      "En Bruselas",
+      "En Lyon"
+    ],
+    "note": "Se entra por una pirámide de cristal.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0137",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad está el Museo del Hermitage?",
+    "answer": "En San Petersburgo",
+    "accepted": [
+      "San Petersburgo"
+    ],
+    "wrong_options": [
+      "En Moscú",
+      "En Kiev"
+    ],
+    "note": "Ocupa el antiguo Palacio de Invierno de los zares.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0138",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad está el Museo Van Gogh?",
+    "answer": "En Ámsterdam",
+    "accepted": [
+      "Ámsterdam"
+    ],
+    "wrong_options": [
+      "En Arlés",
+      "En Amberes"
+    ],
+    "note": "Tiene la mayor colección de sus obras.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0139",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad está el Park Güell?",
+    "answer": "En Barcelona",
+    "accepted": [
+      "Barcelona"
+    ],
+    "wrong_options": [
+      "En Reus",
+      "En Palma"
+    ],
+    "note": "Lo diseñó Antoni Gaudí.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0140",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Quién esculpió la «Piedad» del Vaticano?",
+    "answer": "Miguel Ángel",
+    "accepted": [
+      "Michelangelo"
+    ],
+    "wrong_options": [
+      "Donatello",
+      "Gian Lorenzo Bernini"
+    ],
+    "note": "Es la única obra que firmó.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0141",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Qué técnica de pintura se hace sobre una pared con el yeso húmedo?",
+    "answer": "El fresco",
+    "accepted": [
+      "Fresco",
+      "Al fresco"
+    ],
+    "wrong_options": [
+      "La acuarela",
+      "El óleo"
+    ],
+    "note": "Así pintó Miguel Ángel la Capilla Sixtina.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "art-0142",
+    "category": "arts",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el arte japonés de doblar papel?",
+    "answer": "Origami",
+    "accepted": [
+      "Papiroflexia"
+    ],
+    "wrong_options": [
+      "Ikebana",
+      "Kabuki"
+    ],
+    "note": "En España también se llama papiroflexia.",
+    "source_url": null,
+    "status": "draft"
   }
 ]

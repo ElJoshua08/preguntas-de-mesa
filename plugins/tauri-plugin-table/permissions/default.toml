@@ -5,6 +5,7 @@ permissions = [
     "allow-speak",
     "allow-hush",
     "allow-keep-screen-on",
+    "allow-dark-bars",
     "allow-register-listener",
     "allow-remove-listener",
 ]

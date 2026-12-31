@@ -295,6 +295,18 @@
       "type": "string",
       "oneOf": [
         {
+          "description": "Enables the dark_bars command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-dark-bars",
+          "markdownDescription": "Enables the dark_bars command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the dark_bars command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-dark-bars",
+          "markdownDescription": "Denies the dark_bars command without any pre-configured scope."
+        },
+        {
           "description": "Enables the hush command without any pre-configured scope.",
           "type": "string",
           "const": "allow-hush",
@@ -367,10 +379,10 @@
           "markdownDescription": "Denies the voice_status command without any pre-configured scope."
         },
         {
-          "description": "Reading aloud with word progress, and keeping the screen on\n#### This default permission set includes:\n\n- `allow-voice-status`\n- `allow-speak`\n- `allow-hush`\n- `allow-keep-screen-on`\n- `allow-register-listener`\n- `allow-remove-listener`",
+          "description": "Reading aloud with word progress, and keeping the screen on\n#### This default permission set includes:\n\n- `allow-voice-status`\n- `allow-speak`\n- `allow-hush`\n- `allow-keep-screen-on`\n- `allow-dark-bars`\n- `allow-register-listener`\n- `allow-remove-listener`",
           "type": "string",
           "const": "default",
-          "markdownDescription": "Reading aloud with word progress, and keeping the screen on\n#### This default permission set includes:\n\n- `allow-voice-status`\n- `allow-speak`\n- `allow-hush`\n- `allow-keep-screen-on`\n- `allow-register-listener`\n- `allow-remove-listener`"
+          "markdownDescription": "Reading aloud with word progress, and keeping the screen on\n#### This default permission set includes:\n\n- `allow-voice-status`\n- `allow-speak`\n- `allow-hush`\n- `allow-keep-screen-on`\n- `allow-dark-bars`\n- `allow-register-listener`\n- `allow-remove-listener`"
         }
       ]
     }

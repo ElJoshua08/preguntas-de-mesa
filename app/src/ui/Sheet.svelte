@@ -11,6 +11,8 @@
 
   onMount(() => {
     dialog.showModal()
+    // Focusing the first button would make WebKit scroll after it while the panel is still below.
+    panel.focus({ preventScroll: true })
     void animate(panel, [{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 380, easing: OUT })
   })
 </script>
@@ -24,7 +26,7 @@
   }}
   onclick={(e) => e.target === dialog && onclose()}
 >
-  <div class="panel" bind:this={panel}>
+  <div class="panel" tabindex="-1" bind:this={panel}>
     <div class="top">
       <h2>{title}</h2>
       <button class="round" aria-label="Cerrar" onclick={onclose}><Icon path={ICONS.close} /></button>
@@ -45,11 +47,14 @@
     background: none;
     color: inherit;
     overflow: hidden;
+    overflow: clip;
   }
   dialog::backdrop {
-    background: #0007;
+    background: #0c061fa6;
   }
   .panel {
+    --fill: var(--sheet-fill);
+    outline: none;
     position: absolute;
     inset: auto 0 0;
     max-height: 92%;
@@ -58,7 +63,7 @@
     flex-direction: column;
     gap: 12px;
     padding: 18px 16px max(20px, env(safe-area-inset-bottom));
-    background: var(--bg);
+    background: var(--sheet);
     border-radius: 32px 32px 0 0;
   }
   .top {

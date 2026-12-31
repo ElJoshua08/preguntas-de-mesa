@@ -54,8 +54,8 @@
     font-weight: 600;
   }
   button[aria-pressed='true'] {
-    background: var(--ink);
-    color: var(--bg);
+    background: var(--accent);
+    color: var(--on-accent);
   }
   button:disabled {
     opacity: 0.5;

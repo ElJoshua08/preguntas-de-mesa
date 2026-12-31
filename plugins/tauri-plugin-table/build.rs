@@ -3,6 +3,7 @@ const COMMANDS: &[&str] = &[
     "speak",
     "hush",
     "keep_screen_on",
+    "dark_bars",
     "register_listener",
     "remove_listener",
 ];

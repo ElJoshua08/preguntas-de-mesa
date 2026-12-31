@@ -9,6 +9,7 @@ import app.tauri.plugin.Invoke
 import app.tauri.plugin.JSObject
 import app.tauri.plugin.Plugin
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.WindowCompat
 
 @InvokeArg
 class SpeakArgs {
@@ -20,6 +21,11 @@ class SpeakArgs {
 @InvokeArg
 class KeepScreenOnArgs {
     var on: Boolean = true
+}
+
+@InvokeArg
+class DarkBarsArgs {
+    var dark: Boolean = false
 }
 
 @TauriPlugin
@@ -57,6 +63,19 @@ class TablePlugin(private val activity: Activity) : Plugin(activity) {
         activity.runOnUiThread {
             val flag = WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
             if (args.on) activity.window.addFlags(flag) else activity.window.clearFlags(flag)
+            invoke.resolve()
+        }
+    }
+
+    /** The theme can be chosen in the app, so the system bars cannot just follow the phone's. */
+    @Command
+    fun darkBars(invoke: Invoke) {
+        val args = invoke.parseArgs(DarkBarsArgs::class.java)
+        activity.runOnUiThread {
+            WindowCompat.getInsetsController(activity.window, activity.window.decorView).apply {
+                isAppearanceLightStatusBars = !args.dark
+                isAppearanceLightNavigationBars = !args.dark
+            }
             invoke.resolve()
         }
     }

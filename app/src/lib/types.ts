@@ -64,6 +64,7 @@ export type Action =
   | { type: 'pick_category'; category: Category; for_wedge: boolean }
   | { type: 'use_joker'; joker: Joker }
   | { type: 'pass_to' | 'steal' | 'give_turn_to'; player: PlayerId }
+  | { type: 'move_player'; player: PlayerId; to: number }
   | { type: 'choose_option'; index: number }
   | { type: 'judge'; correct: boolean }
   | {

@@ -1558,5 +1558,680 @@
     "note": "Era la madre de Carlos I.",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "his-0101",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año terminó la Segunda Guerra Mundial?",
+    "answer": "1945",
+    "accepted": [],
+    "wrong_options": [
+      "1943",
+      "1948"
+    ],
+    "note": "Alemania se rindió en mayo y Japón, en agosto.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0102",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año empezó la Segunda Guerra Mundial?",
+    "answer": "1939",
+    "accepted": [],
+    "wrong_options": [
+      "1936",
+      "1941"
+    ],
+    "note": "Empezó con la invasión alemana de Polonia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0103",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año terminó la Primera Guerra Mundial?",
+    "answer": "1918",
+    "accepted": [],
+    "wrong_options": [
+      "1916",
+      "1921"
+    ],
+    "note": "El armisticio se firmó el 11 de noviembre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0104",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año murió Francisco Franco?",
+    "answer": "1975",
+    "accepted": [],
+    "wrong_options": [
+      "1973",
+      "1978"
+    ],
+    "note": "Murió el 20 de noviembre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0105",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año terminó la guerra civil española?",
+    "answer": "1939",
+    "accepted": [],
+    "wrong_options": [
+      "1937",
+      "1941"
+    ],
+    "note": "El último parte de guerra es del 1 de abril.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0106",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año llegó el ser humano a la Luna?",
+    "answer": "1969",
+    "accepted": [],
+    "wrong_options": [
+      "1965",
+      "1972"
+    ],
+    "note": "Fue en la misión Apolo 11.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0107",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año conquistaron Granada los Reyes Católicos?",
+    "answer": "1492",
+    "accepted": [],
+    "wrong_options": [
+      "1469",
+      "1512"
+    ],
+    "note": "Fue el 2 de enero, meses antes del viaje de Colón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0108",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año se proclamó la Segunda República española?",
+    "answer": "1931",
+    "accepted": [],
+    "wrong_options": [
+      "1923",
+      "1936"
+    ],
+    "note": "Se proclamó el 14 de abril.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0109",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué año empezaron a circular los billetes y monedas de euro?",
+    "answer": "2002",
+    "accepted": [],
+    "wrong_options": [
+      "1999",
+      "2004"
+    ],
+    "note": "En 1999 ya existía, pero solo para las cuentas.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0110",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué siglo vivió Napoleón su época de emperador?",
+    "answer": "En el diecinueve",
+    "accepted": [
+      "XIX",
+      "Siglo XIX",
+      "Diecinueve"
+    ],
+    "wrong_options": [
+      "En el diecisiete",
+      "En el dieciséis"
+    ],
+    "note": "Se coronó emperador en 1804.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0111",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién conquistó el Imperio inca?",
+    "answer": "Francisco Pizarro",
+    "accepted": [
+      "Pizarro"
+    ],
+    "wrong_options": [
+      "Hernán Cortés",
+      "Diego de Almagro"
+    ],
+    "note": "Capturó a Atahualpa en Cajamarca.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0112",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién era el emperador azteca cuando llegó Hernán Cortés?",
+    "answer": "Moctezuma",
+    "accepted": [
+      "Moctezuma II"
+    ],
+    "wrong_options": [
+      "Atahualpa",
+      "Cuauhtémoc"
+    ],
+    "note": "Cuauhtémoc fue el último emperador.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0113",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién fue el padre de Felipe II?",
+    "answer": "Carlos I",
+    "accepted": [
+      "Carlos V"
+    ],
+    "wrong_options": [
+      "Felipe el Hermoso",
+      "Fernando el Católico"
+    ],
+    "note": "También era emperador, como Carlos V.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0114",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué rey perdió la Armada Invencible?",
+    "answer": "Felipe II",
+    "accepted": [],
+    "wrong_options": [
+      "Carlos I",
+      "Felipe IV"
+    ],
+    "note": "Fue en 1588, en su intento de invadir Inglaterra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0115",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién era la reina de Inglaterra cuando llegó la Armada Invencible?",
+    "answer": "Isabel I",
+    "accepted": [],
+    "wrong_options": [
+      "María Tudor",
+      "Victoria"
+    ],
+    "note": "Era hija de Enrique VIII y Ana Bolena.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0116",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué reina francesa murió en la guillotina?",
+    "answer": "María Antonieta",
+    "accepted": [],
+    "wrong_options": [
+      "Catalina de Médici",
+      "Josefina"
+    ],
+    "note": "Era austriaca y murió en 1793.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0117",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué prisión asaltaron los parisinos el 14 de julio de 1789?",
+    "answer": "La Bastilla",
+    "accepted": [
+      "Bastilla"
+    ],
+    "wrong_options": [
+      "La Conciergerie",
+      "Las Tullerías"
+    ],
+    "note": "Ese día es la fiesta nacional de Francia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0118",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién gobernaba Italia durante el fascismo?",
+    "answer": "Benito Mussolini",
+    "accepted": [
+      "Mussolini"
+    ],
+    "wrong_options": [
+      "Giuseppe Garibaldi",
+      "Aldo Moro"
+    ],
+    "note": "Lo llamaban «il Duce».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0119",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién sucedió a Lenin al frente de la Unión Soviética?",
+    "answer": "Stalin",
+    "accepted": [
+      "Iósif Stalin"
+    ],
+    "wrong_options": [
+      "Trotski",
+      "Jrushchov"
+    ],
+    "note": "Trotski acabó exiliado y asesinado en México.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0120",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién era el primer ministro británico durante casi toda la Segunda Guerra Mundial?",
+    "answer": "Winston Churchill",
+    "accepted": [
+      "Churchill"
+    ],
+    "wrong_options": [
+      "Neville Chamberlain",
+      "Clement Attlee"
+    ],
+    "note": "Prometió «sangre, sudor y lágrimas».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0121",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué presidente estadounidense dimitió por el caso Watergate?",
+    "answer": "Richard Nixon",
+    "accepted": [
+      "Nixon"
+    ],
+    "wrong_options": [
+      "Gerald Ford",
+      "Jimmy Carter"
+    ],
+    "note": "Es el único que ha dimitido.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0122",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién pronunció el discurso «Tengo un sueño»?",
+    "answer": "Martin Luther King",
+    "accepted": [],
+    "wrong_options": [
+      "Malcolm X",
+      "Jesse Jackson"
+    ],
+    "note": "Lo dio en Washington en 1963.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0123",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué líder comunista fundó la República Popular China?",
+    "answer": "Mao Zedong",
+    "accepted": [
+      "Mao"
+    ],
+    "wrong_options": [
+      "Deng Xiaoping",
+      "Chiang Kai-shek"
+    ],
+    "note": "La proclamó en 1949.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0124",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién llegó al poder en Cuba con la revolución de 1959?",
+    "answer": "Fidel Castro",
+    "accepted": [],
+    "wrong_options": [
+      "Fulgencio Batista",
+      "Camilo Cienfuegos"
+    ],
+    "note": "Batista era el dictador que huyó.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0125",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿De qué país era el Che Guevara?",
+    "answer": "De Argentina",
+    "accepted": [
+      "Argentina",
+      "Argentino"
+    ],
+    "wrong_options": [
+      "De Cuba",
+      "De Bolivia"
+    ],
+    "note": "Nació en Rosario y murió en Bolivia.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0126",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad vasca fue bombardeada en abril de 1937 por la aviación alemana e italiana?",
+    "answer": "Guernica",
+    "accepted": [
+      "Gernika"
+    ],
+    "wrong_options": [
+      "Durango",
+      "Éibar"
+    ],
+    "note": "Picasso pintó su famoso cuadro ese mismo año.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0127",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué presidente del Gobierno español murió en un atentado en 1973?",
+    "answer": "Luis Carrero Blanco",
+    "accepted": [
+      "Carrero Blanco"
+    ],
+    "wrong_options": [
+      "Carlos Arias Navarro",
+      "Eduardo Dato"
+    ],
+    "note": "Una bomba de ETA hizo volar su coche.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0128",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién ganó las elecciones generales españolas de 1982?",
+    "answer": "Felipe González",
+    "accepted": [],
+    "wrong_options": [
+      "Adolfo Suárez",
+      "Manuel Fraga"
+    ],
+    "note": "El PSOE sacó mayoría absoluta.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0129",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué guardia civil entró pistola en mano en el Congreso el 23-F?",
+    "answer": "Antonio Tejero",
+    "accepted": [
+      "Tejero"
+    ],
+    "wrong_options": [
+      "Jaime Milans del Bosch",
+      "Alfonso Armada"
+    ],
+    "note": "Gritó «¡Quieto todo el mundo!».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0130",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué pueblo invadió la península ibérica en el año 711?",
+    "answer": "Los musulmanes",
+    "accepted": [
+      "Los árabes",
+      "Los moros"
+    ],
+    "wrong_options": [
+      "Los vikingos",
+      "Los visigodos"
+    ],
+    "note": "Acabaron con el reino visigodo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0131",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad fue la capital del califato omeya de Al-Ándalus?",
+    "answer": "Córdoba",
+    "accepted": [],
+    "wrong_options": [
+      "Granada",
+      "Sevilla"
+    ],
+    "note": "Fue una de las mayores ciudades de Europa en el siglo X.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0132",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Cómo se llamaba de verdad el Cid Campeador?",
+    "answer": "Rodrigo Díaz de Vivar",
+    "accepted": [
+      "Rodrigo Díaz"
+    ],
+    "wrong_options": [
+      "Fernán González",
+      "Guzmán el Bueno"
+    ],
+    "note": "Conquistó Valencia en 1094.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0133",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad de Hispania resistió a los romanos hasta morir casi todos de hambre?",
+    "answer": "Numancia",
+    "accepted": [],
+    "wrong_options": [
+      "Tarraco",
+      "Itálica"
+    ],
+    "note": "Estaba cerca de la actual Soria.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0134",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué pastor lusitano plantó cara a los romanos?",
+    "answer": "Viriato",
+    "accepted": [],
+    "wrong_options": [
+      "Indíbil",
+      "Sertorio"
+    ],
+    "note": "Lo mataron sus propios hombres, sobornados.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0135",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué gladiador encabezó una gran rebelión de esclavos contra Roma?",
+    "answer": "Espartaco",
+    "accepted": [],
+    "wrong_options": [
+      "Cómodo",
+      "Catilina"
+    ],
+    "note": "Empezó en Capua en el año 73 antes de Cristo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0136",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué río cruzó Julio César diciendo que la suerte estaba echada?",
+    "answer": "El Rubicón",
+    "accepted": [
+      "Rubicón"
+    ],
+    "wrong_options": [
+      "El Tíber",
+      "El Rin"
+    ],
+    "note": "Cruzarlo con el ejército significaba la guerra civil.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0137",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué ciudad griega era famosa por sus guerreros y su educación militar?",
+    "answer": "Esparta",
+    "accepted": [],
+    "wrong_options": [
+      "Atenas",
+      "Corinto"
+    ],
+    "note": "Los niños empezaban a entrenarse a los siete años.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0138",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Contra qué imperio lucharon los griegos en la batalla de Maratón?",
+    "answer": "El persa",
+    "accepted": [
+      "Los persas",
+      "Persia"
+    ],
+    "wrong_options": [
+      "El romano",
+      "El egipcio"
+    ],
+    "note": "Fue en 490 antes de Cristo, y ganaron los atenienses.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0139",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué faraón famoso tenía una tumba casi intacta, descubierta en 1922?",
+    "answer": "Tutankamón",
+    "accepted": [],
+    "wrong_options": [
+      "Ramsés II",
+      "Keops"
+    ],
+    "note": "La encontró Howard Carter.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0140",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Qué viajero veneciano contó su estancia en la corte de Kublai Kan?",
+    "answer": "Marco Polo",
+    "accepted": [],
+    "wrong_options": [
+      "Américo Vespucio",
+      "Niccolò Polo"
+    ],
+    "note": "Dictó sus viajes mientras estaba preso en Génova.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0141",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿Quién empezó el viaje de la primera vuelta al mundo, aunque murió en Filipinas?",
+    "answer": "Fernando de Magallanes",
+    "accepted": [
+      "Magallanes"
+    ],
+    "wrong_options": [
+      "Juan de la Cosa",
+      "Vasco Núñez de Balboa"
+    ],
+    "note": "La completó Elcano en 1522.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "his-0142",
+    "category": "history",
+    "difficulty": "medium",
+    "text": "¿En qué ciudad sufrió Estados Unidos el atentado de las Torres Gemelas?",
+    "answer": "En Nueva York",
+    "accepted": [
+      "Nueva York"
+    ],
+    "wrong_options": [
+      "En Washington",
+      "En Chicago"
+    ],
+    "note": "Fue el 11 de septiembre de 2001.",
+    "source_url": null,
+    "status": "draft"
   }
 ]

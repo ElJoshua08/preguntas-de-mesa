@@ -1620,5 +1620,712 @@
     "note": "Puede pasar de los seis metros.",
     "source_url": null,
     "status": "draft"
+  },
+  {
+    "id": "sci-0101",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico de la plata?",
+    "answer": "Ag",
+    "accepted": [],
+    "wrong_options": [
+      "Pt",
+      "Pl"
+    ],
+    "note": "Viene del latín «argentum».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0102",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del potasio?",
+    "answer": "K",
+    "accepted": [],
+    "wrong_options": [
+      "P",
+      "Po"
+    ],
+    "note": "Viene de «kalium». La P es el fósforo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0103",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del cobre?",
+    "answer": "Cu",
+    "accepted": [],
+    "wrong_options": [
+      "Co",
+      "Cb"
+    ],
+    "note": "Viene del latín «cuprum».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0104",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del plomo?",
+    "answer": "Pb",
+    "accepted": [],
+    "wrong_options": [
+      "Pl",
+      "Pm"
+    ],
+    "note": "Viene de «plumbum», como la palabra «plomero».",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0105",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué dos elementos forman la sal de mesa?",
+    "answer": "Cloro y sodio",
+    "accepted": [
+      "Sodio y cloro"
+    ],
+    "wrong_options": [
+      "Calcio y sodio",
+      "Cloro y potasio"
+    ],
+    "note": "Es cloruro de sodio.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0106",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué dos metales forman el bronce clásico?",
+    "answer": "Cobre y estaño",
+    "accepted": [
+      "Estaño y cobre"
+    ],
+    "wrong_options": [
+      "Cobre y zinc",
+      "Hierro y estaño"
+    ],
+    "note": "Con zinc sale latón.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0107",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué metal es el componente principal del acero?",
+    "answer": "El hierro",
+    "accepted": [
+      "Hierro"
+    ],
+    "wrong_options": [
+      "El aluminio",
+      "El níquel"
+    ],
+    "note": "Se le añade un poco de carbono.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0108",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué gas necesitamos respirar para vivir?",
+    "answer": "El oxígeno",
+    "accepted": [
+      "Oxígeno"
+    ],
+    "wrong_options": [
+      "El nitrógeno",
+      "El argón"
+    ],
+    "note": "Es más o menos la quinta parte del aire.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0109",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué gas de la atmósfera nos protege de los rayos ultravioleta?",
+    "answer": "El ozono",
+    "accepted": [
+      "Ozono"
+    ],
+    "wrong_options": [
+      "El metano",
+      "El helio"
+    ],
+    "note": "Son moléculas de tres átomos de oxígeno.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0110",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿A qué temperatura se congela el agua a nivel del mar, en grados Celsius?",
+    "answer": "A cero",
+    "accepted": [
+      "0",
+      "Cero",
+      "A cero grados"
+    ],
+    "wrong_options": [
+      "A cuatro",
+      "A diez bajo cero"
+    ],
+    "note": "A cuatro grados es cuando es más densa.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0111",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué unidad mide la fuerza en el sistema internacional?",
+    "answer": "El newton",
+    "accepted": [
+      "Newton"
+    ],
+    "wrong_options": [
+      "El julio",
+      "El pascal"
+    ],
+    "note": "Lleva el nombre de Isaac Newton.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0112",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué unidad mide la potencia eléctrica?",
+    "answer": "El vatio",
+    "accepted": [
+      "Vatio",
+      "Watt"
+    ],
+    "wrong_options": [
+      "El voltio",
+      "El amperio"
+    ],
+    "note": "Lleva el nombre de James Watt.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0113",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué unidad mide la intensidad de la corriente eléctrica?",
+    "answer": "El amperio",
+    "accepted": [
+      "Amperio"
+    ],
+    "wrong_options": [
+      "El voltio",
+      "El vatio"
+    ],
+    "note": "Lleva el nombre del francés André-Marie Ampère.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0114",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos kilómetros por segundo recorre la luz, más o menos?",
+    "answer": "Trescientos mil",
+    "accepted": [
+      "300.000",
+      "300000"
+    ],
+    "wrong_options": [
+      "Treinta mil",
+      "Tres millones"
+    ],
+    "note": "Del Sol a la Tierra tarda unos ocho minutos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0115",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
+    "answer": "Un año",
+    "accepted": [
+      "365 días"
+    ],
+    "wrong_options": [
+      "Un mes",
+      "Un día"
+    ],
+    "note": "Son unos 365 días y cuarto, por eso hay bisiestos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0116",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué causa principalmente las mareas?",
+    "answer": "La atracción de la Luna",
+    "accepted": [
+      "La Luna"
+    ],
+    "wrong_options": [
+      "El viento",
+      "El calor del Sol"
+    ],
+    "note": "El Sol también influye, pero menos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0117",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué planeta es el más lejano del Sol?",
+    "answer": "Neptuno",
+    "accepted": [],
+    "wrong_options": [
+      "Urano",
+      "Saturno"
+    ],
+    "note": "Plutón dejó de contar como planeta en 2006.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0118",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué astro dejó de considerarse planeta en 2006?",
+    "answer": "Plutón",
+    "accepted": [],
+    "wrong_options": [
+      "Ceres",
+      "Eris"
+    ],
+    "note": "Ahora es un planeta enano.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0119",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Entre qué dos planetas está el cinturón de asteroides?",
+    "answer": "Marte y Júpiter",
+    "accepted": [
+      "Júpiter y Marte"
+    ],
+    "wrong_options": [
+      "La Tierra y Marte",
+      "Júpiter y Saturno"
+    ],
+    "note": "Su objeto más grande es Ceres.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0120",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué astrónomo defendió en el siglo XVI que la Tierra gira alrededor del Sol?",
+    "answer": "Nicolás Copérnico",
+    "accepted": [
+      "Copérnico"
+    ],
+    "wrong_options": [
+      "Ptolomeo",
+      "Tycho Brahe"
+    ],
+    "note": "Publicó su teoría en 1543, el año de su muerte.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0121",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué científico italiano observó cuatro lunas de Júpiter con un telescopio?",
+    "answer": "Galileo Galilei",
+    "accepted": [
+      "Galileo"
+    ],
+    "wrong_options": [
+      "Giordano Bruno",
+      "Evangelista Torricelli"
+    ],
+    "note": "La Inquisición lo condenó en 1633.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0122",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué griego gritó «eureka» en la bañera, según la leyenda?",
+    "answer": "Arquímedes",
+    "accepted": [],
+    "wrong_options": [
+      "Pitágoras",
+      "Euclides"
+    ],
+    "note": "Había descubierto cómo flotan los cuerpos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0123",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué científico francés creó la vacuna contra la rabia?",
+    "answer": "Louis Pasteur",
+    "accepted": [
+      "Pasteur"
+    ],
+    "wrong_options": [
+      "Robert Koch",
+      "Claude Bernard"
+    ],
+    "note": "La pasteurización lleva su nombre.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0124",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos lados tiene un heptágono?",
+    "answer": "Siete",
+    "accepted": [
+      "7"
+    ],
+    "wrong_options": [
+      "Seis",
+      "Nueve"
+    ],
+    "note": "«Hepta» es siete en griego.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0125",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos grados suman los ángulos de un triángulo plano?",
+    "answer": "180",
+    "accepted": [
+      "Ciento ochenta"
+    ],
+    "wrong_options": [
+      "360",
+      "90"
+    ],
+    "note": "Un cuadrado suma el doble.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0126",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuál es el único número primo par?",
+    "answer": "El dos",
+    "accepted": [
+      "Dos",
+      "2"
+    ],
+    "wrong_options": [
+      "El cuatro",
+      "El cero"
+    ],
+    "note": "Todos los demás pares se dividen entre él.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0127",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama el lado más largo de un triángulo rectángulo?",
+    "answer": "Hipotenusa",
+    "accepted": [
+      "La hipotenusa"
+    ],
+    "wrong_options": [
+      "Cateto",
+      "Diagonal"
+    ],
+    "note": "Los otros dos son los catetos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0128",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué órgano produce la bilis?",
+    "answer": "El hígado",
+    "accepted": [
+      "Hígado"
+    ],
+    "wrong_options": [
+      "El estómago",
+      "El páncreas"
+    ],
+    "note": "Se guarda en la vesícula biliar.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0129",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿En qué parte del cuerpo está el músculo bíceps más conocido?",
+    "answer": "En el brazo",
+    "accepted": [
+      "Brazo",
+      "El brazo"
+    ],
+    "wrong_options": [
+      "En la pierna",
+      "En la espalda"
+    ],
+    "note": "En el muslo hay otro: el bíceps femoral.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0130",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Dónde está el tímpano?",
+    "answer": "En el oído",
+    "accepted": [
+      "Oído",
+      "En la oreja"
+    ],
+    "wrong_options": [
+      "En el ojo",
+      "En la garganta"
+    ],
+    "note": "Vibra cuando le llega el sonido.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0131",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué parte del ojo le da su color?",
+    "answer": "El iris",
+    "accepted": [
+      "Iris"
+    ],
+    "wrong_options": [
+      "La pupila",
+      "La retina"
+    ],
+    "note": "La pupila es el agujero por el que entra la luz.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0132",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué parte de la sangre ayuda a que se cierren las heridas?",
+    "answer": "Las plaquetas",
+    "accepted": [
+      "Plaquetas"
+    ],
+    "wrong_options": [
+      "Los glóbulos blancos",
+      "Los glóbulos rojos"
+    ],
+    "note": "Los glóbulos blancos nos defienden de las infecciones.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0133",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cuántos pares de costillas suele tener una persona?",
+    "answer": "Doce",
+    "accepted": [
+      "12"
+    ],
+    "wrong_options": [
+      "Diez",
+      "Catorce"
+    ],
+    "note": "Es igual en hombres y en mujeres.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0134",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué mamífero tiene un embarazo de unos veintidós meses?",
+    "answer": "El elefante",
+    "accepted": [
+      "Elefante",
+      "La elefanta"
+    ],
+    "wrong_options": [
+      "La jirafa",
+      "El hipopótamo"
+    ],
+    "note": "Es el más largo de los mamíferos.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0135",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué ave es la más grande del mundo?",
+    "answer": "El avestruz",
+    "accepted": [
+      "Avestruz"
+    ],
+    "wrong_options": [
+      "El cóndor",
+      "El emú"
+    ],
+    "note": "No vuela, pero corre a unos setenta kilómetros por hora.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0136",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué animal es una orca?",
+    "answer": "Un delfín",
+    "accepted": [
+      "Delfín"
+    ],
+    "wrong_options": [
+      "Un tiburón",
+      "Un pez"
+    ],
+    "note": "Es el miembro más grande de la familia de los delfines.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0137",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama la cría de la oveja?",
+    "answer": "Cordero",
+    "accepted": [
+      "El cordero"
+    ],
+    "wrong_options": [
+      "Cabrito",
+      "Ternero"
+    ],
+    "note": "El cabrito es la cría de la cabra.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0138",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cómo se llaman los animales que solo comen plantas?",
+    "answer": "Herbívoros",
+    "accepted": [],
+    "wrong_options": [
+      "Omnívoros",
+      "Carnívoros"
+    ],
+    "note": "Los omnívoros comen de todo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0139",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué estudia un paleontólogo?",
+    "answer": "Los fósiles",
+    "accepted": [
+      "Fósiles"
+    ],
+    "wrong_options": [
+      "Los volcanes",
+      "Los insectos"
+    ],
+    "note": "Los insectos son cosa del entomólogo.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0140",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué estudia la ornitología?",
+    "answer": "Las aves",
+    "accepted": [
+      "Aves",
+      "Los pájaros"
+    ],
+    "wrong_options": [
+      "Los peces",
+      "Los reptiles"
+    ],
+    "note": "Los peces son cosa de la ictiología.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0141",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Cómo se llama la roca fundida cuando sale del volcán?",
+    "answer": "Lava",
+    "accepted": [
+      "La lava"
+    ],
+    "wrong_options": [
+      "Magma",
+      "Basalto"
+    ],
+    "note": "Mientras está bajo tierra se llama magma.",
+    "source_url": null,
+    "status": "draft"
+  },
+  {
+    "id": "sci-0142",
+    "category": "science",
+    "difficulty": "medium",
+    "text": "¿Qué escala se hizo famosa por medir la magnitud de los terremotos?",
+    "answer": "La de Richter",
+    "accepted": [
+      "Richter"
+    ],
+    "wrong_options": [
+      "La de Beaufort",
+      "La de Mohs"
+    ],
+    "note": "La de Beaufort mide el viento.",
+    "source_url": null,
+    "status": "draft"
   }
 ]
