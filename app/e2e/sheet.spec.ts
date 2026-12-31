@@ -7,12 +7,23 @@ test('the menu rises from the bottom without jumping', async ({ page }) => {
   const tops = await page.evaluate(async () => {
     document.querySelector<HTMLElement>('[aria-label="Menú de la partida"]')?.click()
     const seen: number[] = []
-    const began = performance.now()
-    while (performance.now() - began < 700) {
-      const panel = document.querySelector('dialog .panel')
-      if (panel) seen.push(panel.getBoundingClientRect().top)
-      await new Promise(requestAnimationFrame)
+    const frame = () => new Promise(requestAnimationFrame)
+    let rise: Animation | undefined
+    for (let i = 0; i < 100 && !rise; i++) {
+      await frame()
+      rise = document.querySelector('dialog .panel')?.getAnimations()[0]
     }
+    if (!rise) return seen
+    // Stepped by hand: a slow machine would only paint a couple of frames.
+    rise.pause()
+    for (let at = 0; at < 380; at += 20) {
+      rise.currentTime = at
+      await frame()
+      seen.push(document.querySelector('dialog .panel')!.getBoundingClientRect().top)
+    }
+    rise.finish()
+    await frame()
+    seen.push(document.querySelector('dialog .panel')!.getBoundingClientRect().top)
     return seen
   })
   const resting = tops.at(-1)!
