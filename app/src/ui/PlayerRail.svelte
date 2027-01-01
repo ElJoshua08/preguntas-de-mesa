@@ -169,7 +169,7 @@
     inset: 5px auto 5px 5px;
     border-radius: 19px;
     box-shadow: inset 0 -4px 0 #0000001f;
-    transition: transform 0.7s var(--spring), background 0.3s;
+    transition: transform 0.42s var(--glide), background 0.3s;
   }
   .drag {
     transition: none;
@@ -181,6 +181,7 @@
     font-size: 15px;
     font-weight: 600;
     color: var(--soft);
+    transition: color 0.2s;
     display: grid;
     place-content: center;
     justify-items: center;

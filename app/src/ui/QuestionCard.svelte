@@ -289,7 +289,7 @@
       if (!cancelled && (dy > 120 || (speed > FLICK && dy > 30))) return act({ type: 'cancel_question' })
       const from = card.style.transform
       card.style.transform = ''
-      await animate(card, [{ transform: from }, { transform: 'none' }], { duration: 520, easing: SPRING })
+      await animate(card, [{ transform: from }, { transform: 'none' }], { duration: 380, easing: OUT })
       pulling = false
     } else if (axis === 'x') {
       const from = middle.style.transform

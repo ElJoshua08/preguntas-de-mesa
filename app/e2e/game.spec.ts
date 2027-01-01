@@ -177,6 +177,38 @@ test('the turn is given by tapping and by dragging', async ({ page }) => {
   await expect(turnOf(page)).toHaveAttribute('aria-label', 'Ana')
 })
 
+test('the mark of the turn never leaves its bar', async ({ page }) => {
+  await createRoom(page, ['Ana', 'Leo', 'Marta', 'Nico'])
+  await start(page)
+  for (const name of ['Nico', 'Ana']) {
+    const outside = await page.evaluate(async (label) => {
+      document.querySelector<HTMLElement>(`[aria-label="${label}"]`)!.click()
+      const thumb = document.querySelector<HTMLElement>('.rail .thumb')!
+      const rail = document.querySelector('.rail')!.getBoundingClientRect()
+      const frame = () => new Promise(requestAnimationFrame)
+      let slide: Animation | undefined
+      for (let i = 0; i < 100 && !slide; i++) {
+        await frame()
+        slide = thumb.getAnimations().find((a) => (a as CSSTransition).transitionProperty === 'transform')
+      }
+      if (!slide) return null
+      slide.pause()
+      let worst = -Infinity
+      for (let at = 0; at <= Number(slide.effect!.getComputedTiming().endTime); at += 15) {
+        slide.currentTime = at
+        const box = thumb.getBoundingClientRect()
+        worst = Math.max(worst, rail.left - box.left, box.right - rail.right)
+      }
+      slide.finish()
+      return worst
+    }, `Dar el turno a ${name}`)
+    expect(outside).not.toBeNull()
+    expect(outside).toBeLessThan(0)
+    await expect(turnOf(page)).toHaveAttribute('aria-label', name)
+    await page.waitForTimeout(900)
+  }
+})
+
 test('holding a name and dragging it changes who comes next', async ({ page }) => {
   await createRoom(page, ['Ana', 'Leo', 'Marta'])
   await start(page)

@@ -21,6 +21,8 @@
   --science: #2cc264;
   --sports: #ff7d24;
   --spring: ease-out;
+  /* For what slides inside a container: a spring would carry it over the edge. */
+  --glide: cubic-bezier(0.3, 1, 0.4, 1);
 }
 :root[data-theme='dark'] {
   color-scheme: dark;

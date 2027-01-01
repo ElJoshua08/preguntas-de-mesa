@@ -351,7 +351,7 @@
     border-radius: 50%;
     background: #fff;
     box-shadow: 0 1px 4px #0004;
-    transition: transform 0.45s var(--spring);
+    transition: transform 0.3s var(--glide);
   }
   .option[aria-checked='true'] i {
     background: var(--science);
