@@ -71,6 +71,10 @@ export function letters(element: HTMLElement, text: string): void {
   )
 }
 
+export function rise(node: HTMLElement): void {
+  void animate(node, [{ opacity: 0, transform: 'translateY(24px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: OUT })
+}
+
 export const tileOf = (category: Category): HTMLElement | null =>
   document.querySelector(`[data-tile="${category}"]`)
 export const pipOf = (category: Category): HTMLElement | null =>
@@ -87,9 +91,10 @@ export function centerOf(element: Element): [number, number] {
 /** The clip that leaves only a tile's place visible, for the card to grow from and go back to. */
 export function clipOf(category: Category): string {
   const tile = tileOf(category)
-  if (!tile) return 'inset(45% 45% 45% 45% round 28px)'
+  return tile ? clipAround(tile.getBoundingClientRect()) : 'inset(45% 45% 45% 45% round 28px)'
+}
+export function clipAround(r: DOMRect): string {
   const a = stage().getBoundingClientRect()
-  const r = tile.getBoundingClientRect()
   return `inset(${r.top - a.top}px ${a.right - r.right}px ${a.bottom - r.bottom}px ${r.left - a.left}px round 28px)`
 }
 export const FULL_CLIP = 'inset(0px 0px 0px 0px round 0px)'

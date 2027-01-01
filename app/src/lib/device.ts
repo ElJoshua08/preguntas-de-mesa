@@ -76,6 +76,28 @@ function stopSound(): void {
   sound = null
 }
 
+/** Two notes that carry across a table: pencils down. */
+export function chime(): void {
+  try {
+    context ??= new AudioContext()
+    void context.resume()
+    ;[784, 1047].forEach((pitch, i) => {
+      const at = context!.currentTime + i * 0.17
+      const note = context!.createOscillator()
+      const volume = context!.createGain()
+      note.type = 'triangle'
+      note.frequency.value = pitch
+      volume.gain.setValueAtTime(0.6, at)
+      volume.gain.exponentialRampToValueAtTime(0.001, at + 0.7)
+      note.connect(volume).connect(context!.destination)
+      note.start(at)
+      note.stop(at + 0.7)
+    })
+  } catch {
+    // The phone also shakes, and the screen says it.
+  }
+}
+
 let ownVoice: Promise<boolean> | null = null
 const startOwnVoice = (): Promise<boolean> => (ownVoice ??= invoke<boolean>('voice_ready').catch(() => false))
 

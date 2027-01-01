@@ -11,11 +11,13 @@
 
   let {
     last,
+    onhome,
     onplay,
     onroom,
     onjoin,
   }: {
     last: Setup | null
+    onhome: () => void
     /** Absent in a browser, where every game lives in a room. */
     onplay?: (setup: Setup) => Promise<void>
     onroom: (setup: Setup) => Promise<void>
@@ -110,6 +112,7 @@
 
 <section class="screen">
   <header>
+    <button class="round" aria-label="Volver a los juegos" onclick={onhome}><Icon path={ICONS.back} /></button>
     <h1>¿Quién juega?</h1>
     <button class="round" aria-label={isDark() ? 'Poner el modo claro' : 'Poner el modo oscuro'} onclick={() => preferences.setTheme(isDark() ? 'light' : 'dark')}>
       <Icon path={isDark() ? ICONS.sun : ICONS.moon} />
@@ -205,10 +208,12 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 12px;
     padding-top: 8px;
   }
   h1 {
-    font-size: clamp(36px, 10vw, 44px);
+    flex: 1;
+    font-size: clamp(30px, 8.6vw, 38px);
     line-height: 1.05;
     letter-spacing: -0.035em;
   }

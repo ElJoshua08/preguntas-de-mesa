@@ -18,7 +18,7 @@ export default defineConfig({
   projects: [
     { name: 'chromium' },
     // The engine of the Linux app. It animates and scrolls in its own way.
-    { name: 'webkit', testMatch: 'sheet.spec.ts', use: { browserName: 'webkit' } },
+    { name: 'webkit', testMatch: ['sheet.spec.ts', 'stop.spec.ts'], use: { browserName: 'webkit' } },
   ],
   webServer: {
     command: 'cargo run -p server',

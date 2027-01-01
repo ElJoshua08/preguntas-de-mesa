@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { createRoom, drag, guest, judge, pick, reveal, start, startHolding, turnOf } from './table'
+import { createRoom, drag, guest, judge, openQuestions, pick, reveal, start, startHolding, turnOf } from './table'
 
 const COLORS = ['geography', 'entertainment', 'history', 'arts', 'science', 'sports']
 
@@ -233,7 +233,7 @@ test('holding a name and dragging it changes who comes next', async ({ page }) =
 })
 
 test('players can be reordered, and repeated names are explained', async ({ page }) => {
-  await page.goto('/')
+  await openQuestions(page)
   const inputs = page.getByRole('textbox', { name: /Nombre del jugador/ })
   await inputs.nth(0).fill('Ana')
   await inputs.nth(1).fill('Leo')

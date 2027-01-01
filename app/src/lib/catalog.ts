@@ -50,6 +50,7 @@ export const DIFFICULTIES: Record<Difficulty, string> = { easy: 'Fácil', medium
 
 export const ICONS = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
   undo: '<path d="M8 5L4 9l4 4M4 9h10a6 6 0 010 12h-3"/>',
   menu: '<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/>',
   sound: '<path d="M4 9.500v5h3.500L12 18.500V5.500L7.500 9.500z"/><path d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/>',

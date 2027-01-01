@@ -1,4 +1,11 @@
 /* The theme is chosen in lib/theme.ts, which also knows what the system prefers. */
+/* Fredoka, cut down to the letters that the games show big. */
+@font-face {
+  font-family: Letters;
+  src: url('/fonts/letters.woff2') format('woff2');
+  font-weight: 700;
+  font-display: block;
+}
 :root {
   color-scheme: light;
   --bg: #f1ebff;

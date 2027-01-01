@@ -1,7 +1,15 @@
 import { type Browser, type Locator, type Page, expect } from '@playwright/test'
 
-export async function createRoom(page: Page, names: string[], jokers = true): Promise<string> {
+/** From the list of games to the players of the trivia one. */
+export async function openQuestions(page: Page): Promise<void> {
   await page.goto('/')
+  await page.getByRole('button', { name: /^Trivial/ }).click()
+  // Nobody drags while the screen is still growing out of its card.
+  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+}
+
+export async function createRoom(page: Page, names: string[], jokers = true): Promise<string> {
+  await openQuestions(page)
   const inputs = page.getByRole('textbox', { name: /Nombre del jugador/ })
   while ((await inputs.count()) > names.length) {
     await page.getByRole('button', { name: /Mover o quitar/ }).last().click()

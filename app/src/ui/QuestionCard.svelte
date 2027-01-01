@@ -3,7 +3,7 @@
   import { ICONS, JOKERS, look } from '../lib/catalog'
   import { buzz, hush, speak } from '../lib/device'
   import type { Game } from '../lib/game.svelte'
-  import { FULL_CLIP, OUT, SPRING, animate, calm, centerOf, clipOf, confetti, letters, tileOf } from '../lib/motion'
+  import { FULL_CLIP, OUT, SPRING, animate, calm, centerOf, clipOf, confetti, letters, rise, tileOf } from '../lib/motion'
   import { preferences } from '../lib/preferences.svelte'
   import type { Action, GameView, Joker, PlayerId, QuestionView } from '../lib/types'
   import HoldButton from './HoldButton.svelte'
@@ -183,9 +183,6 @@
         : [0, -12, 11, -8, 6, -3, 0].map((x) => ({ transform: `translateX(${x}px)` })),
       { duration: right ? 420 : 460 },
     )
-  }
-  function rise(node: HTMLElement) {
-    void animate(node, [{ opacity: 0, transform: 'translateY(24px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: OUT })
   }
   function spell(node: HTMLElement) {
     letters(node, node.textContent ?? '')

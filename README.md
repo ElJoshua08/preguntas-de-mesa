@@ -1,6 +1,10 @@
-# Preguntas de mesa
+# Sobremesa
 
-Companion app for a trivia board game: it reads the questions, keeps score and handles the jokers.
+Companion app for games played around a table. Two so far:
+
+- **Trivial:** for a trivia board game. It reads the questions, keeps score and handles the jokers.
+- **Stop:** draws the letter, keeps the time and suggests categories. It lives in `app/src/stop`.
+
 The name is provisional. The interface is in Spanish.
 
 | Path | What it is |
@@ -48,3 +52,6 @@ with `http://localhost:8787` as the server. A public HTTPS server is not affecte
 The code and the questions are under the [MIT licence](LICENSE). The voice is Supertonic 3, by
 Supertone Inc.: it is not in this repository, and it has its own licence, OpenRAIL-M, which has to go
 with any app that carries the model. See [docs/voice.md](docs/voice.md).
+
+The big letters are [Fredoka](https://github.com/hafontia/Fredoka-One), cut down to the alphabet, under the
+[SIL Open Font License](app/public/fonts/Fredoka-OFL.txt).

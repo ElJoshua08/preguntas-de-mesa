@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Preguntas de mesa",
+  "productName": "Sobremesa",
   "version": "0.1.0",
   "identifier": "app.preguntasdemesa",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Preguntas de mesa",
+        "title": "Sobremesa",
         "width": 390,
         "height": 780
       }

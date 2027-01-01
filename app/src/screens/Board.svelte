@@ -19,9 +19,10 @@
   let {
     game,
     first,
+    onhome,
     onleave,
     onchange,
-  }: { game: Game; first: GameView; onleave: () => void; onchange: () => void } = $props()
+  }: { game: Game; first: GameView; /** Leaves the game waiting. */ onhome: () => void; onleave: () => void; onchange: () => void } = $props()
 
   const NOTICE_MS = 4500
   /** Long enough to see the wedge land before the board moves on to the next player. */
@@ -291,6 +292,7 @@
       {/if}
       <p class="heading">Aspecto</p>
       <ThemePicker />
+      <button class="big" onclick={onhome}>Volver a los juegos</button>
       {#if confirming}
         <p>{room && !view.host ? 'Podrás volver con el mismo código.' : 'Se perderá la partida en curso.'}</p>
         <button class="big primary" onclick={onleave}>Sí, salir</button>
