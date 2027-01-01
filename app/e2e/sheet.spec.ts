@@ -5,17 +5,23 @@ test('the menu rises from the bottom without jumping', async ({ page }) => {
   await createRoom(page, ['Ana', 'Leo'])
   await start(page)
   const tops = await page.evaluate(async () => {
-    document.querySelector<HTMLElement>('[aria-label="Menú de la partida"]')?.click()
     const seen: number[] = []
     const frame = () => new Promise(requestAnimationFrame)
+    // Caught as it is made and stepped by hand: on a slow machine it could be over before the next frame.
     let rise: Animation | undefined
-    for (let i = 0; i < 100 && !rise; i++) {
-      await frame()
-      rise = document.querySelector('dialog .panel')?.getAnimations()[0]
+    const original = Element.prototype.animate
+    Element.prototype.animate = function (...args) {
+      const animation = original.apply(this, args)
+      if (this.matches('dialog .panel')) {
+        rise = animation
+        animation.pause()
+      }
+      return animation
     }
+    document.querySelector<HTMLElement>('[aria-label="Menú de la partida"]')?.click()
+    for (let i = 0; i < 100 && !rise; i++) await frame()
+    Element.prototype.animate = original
     if (!rise) return seen
-    // Stepped by hand: a slow machine would only paint a couple of frames.
-    rise.pause()
     for (let at = 0; at < 380; at += 20) {
       rise.currentTime = at
       await frame()
