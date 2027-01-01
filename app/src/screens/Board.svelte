@@ -5,7 +5,7 @@
   import { RoomGame, type Game } from '../lib/game.svelte'
   import { centerOf, confetti, flyWedge, letters, tileOf } from '../lib/motion'
   import { preferences } from '../lib/preferences.svelte'
-  import type { Category, GameEvent, GameView, PlayerId } from '../lib/types'
+  import type { Category, GameEvent, GameView, Joker, PlayerId } from '../lib/types'
   import Icon from '../ui/Icon.svelte'
   import Invite from '../ui/Invite.svelte'
   import PlayerRail from '../ui/PlayerRail.svelte'
@@ -26,6 +26,8 @@
   const NOTICE_MS = 4500
   /** Long enough to see the wedge land before the board moves on to the next player. */
   const PRIZE_MS = 1700
+  const HOLD_TIP = 'Toca el color. Si es una casilla especial, mantenlo pulsado: acertar da un comodín.'
+  const WON = { streak: 'Racha', comeback: 'Remontada', special: 'Casilla especial' }
   const NOTHING_NEW = 'Toca el color de la pregunta. Para cambiar el orden, mantén pulsado un nombre y arrástralo.'
 
   /** What is on screen. It trails the game while a card is still on its way back. */
@@ -36,7 +38,7 @@
   let title: HTMLElement
   let notice = $state('')
   let noticeTimer: ReturnType<typeof setTimeout> | undefined
-  let sheet = $state<'menu' | 'invite' | 'seats' | null>(null)
+  let sheet = $state<'menu' | 'jokers' | 'invite' | 'seats' | null>(null)
   let confirming = $state(false)
   let picking = $state(false)
   let showingPrize = $state(false)
@@ -63,7 +65,7 @@
     if (view.finalQuestion) return 'Pregunta final: si acierta, gana.'
     if (!ownTurn) return `Elige ${current.name}, en su móvil.`
     if (current.wedges.length === 6) return 'Ya tiene los seis. Le falta llegar al centro.'
-    return NOTHING_NEW
+    return view.jokersEnabled ? HOLD_TIP : NOTHING_NEW
   })
   const chooseSeat = $derived(room !== null && !view.host && view.controls.length === 0 && !watching)
 
@@ -76,10 +78,17 @@
   function describe(events: GameEvent[]): string {
     const parts: string[] = []
     const wedge = events.some((e) => e.type === 'wedge_won')
+    const skipped = events.some((e) => e.type === 'turn_skipped')
     for (const e of events) {
       if (e.type === 'wedge_won') parts.push(`Quesito de ${look(e.category).name.toLowerCase()} para ${nameOf(e.player)}.`)
       if (e.type === 'judged' && e.correct && !wedge) parts.push(`${nameOf(e.player)} acierta.`)
-      if (e.type === 'joker_won') parts.push(`${e.comeback ? 'Remontada' : 'Racha'}: ${nameOf(e.player)} gana ${JOKERS[e.joker].name}.`)
+      if (e.type === 'joker_won') parts.push(`${WON[e.reason]}: ${nameOf(e.player)} gana ${JOKERS[e.joker].name}.`)
+      if (e.type === 'jokers_full') parts.push(`${nameOf(e.player)} ya no puede guardar más comodines.`)
+      if (e.type === 'joker_blocked') parts.push(`El Escudo de ${nameOf(e.player)} para ${JOKERS[e.joker].name}.`)
+      if (e.type === 'joker_taken') parts.push(`${nameOf(e.to)} le quita ${JOKERS[e.joker].name} a ${nameOf(e.from)}.`)
+      if (e.type === 'wedge_lost') parts.push(`${nameOf(e.player)} pierde el quesito de ${look(e.category).name.toLowerCase()}.`)
+      if (e.type === 'will_skip_turn' && !skipped) parts.push(`${nameOf(e.player)} perderá su próximo turno.`)
+      if (e.type === 'extra_turn') parts.push(`${nameOf(e.player)} repite turno.`)
       if (e.type === 'turn_skipped') parts.push(`${nameOf(e.player)} pierde el turno.`)
       if (e.type === 'turn_changed') parts.push(`Turno para ${nameOf(e.player)}.`)
       if (e.type === 'center_is_free') parts.push('Sin los seis quesitos, en el centro eliges tú el color.')
@@ -89,13 +98,13 @@
   }
 
   function celebrate(events: GameEvent[], from: Category | null) {
-    if (events.some((e) => e.type === 'turn_changed')) grid.deal(60)
+    if (events.some((e) => e.type === 'turn_changed' || e.type === 'extra_turn')) grid.deal(60)
     const hit = events.some((e) => e.type === 'judged' && e.correct)
     const tile = from && tileOf(from)
     if (!hit || !tile) return
-    const won = events.find((e) => e.type === 'wedge_won')
-    confetti(...centerOf(tile), won ? 34 : 14, won ? COLORS : [look(from).color])
-    if (won) void flyWedge(won.category, look(won.category).color).then(() => buzz('tap'))
+    const wedges = events.flatMap((e) => (e.type === 'wedge_won' ? [e.category] : []))
+    confetti(...centerOf(tile), wedges.length ? 34 : 14, wedges.length ? COLORS : [look(from).color])
+    for (const won of wedges) void flyWedge(won, look(won).color).then(() => buzz('tap'))
   }
 
   async function present(next: GameView, events: GameEvent[]) {
@@ -105,11 +114,11 @@
       await card?.leave()
       const text = describe(events)
       if (text) say(text)
-      const prize = events.find((e) => e.type === 'wedge_won')
-      if (prize && prize.player !== next.turn) {
+      const winner = events.flatMap((e) => (e.type === 'wedge_won' || (e.type === 'joker_won' && e.reason === 'special') ? [e.player] : []))[0]
+      if (winner !== undefined && winner !== next.turn) {
         showingPrize = true
         picking = false
-        view = { ...next, turn: prize.player }
+        view = { ...next, turn: winner }
         await tick()
         celebrate(events.filter((e) => e.type !== 'turn_changed'), before.category)
         await new Promise((done) => setTimeout(done, PRIZE_MS))
@@ -139,10 +148,10 @@
     if (text) say(text)
   }
 
-  function pick(category: Category) {
+  function pick(category: Category, special: boolean) {
     picking = true
     notice = ''
-    void game.act({ type: 'pick_category', category, for_wedge: true })
+    void game.act({ type: 'pick_category', category, for_wedge: true, special })
   }
 
   /** The Android back button. Says whether there was something to close. */
@@ -199,6 +208,10 @@
   })
 </script>
 
+{#snippet explained(joker: Joker)}
+  <div class="joker"><span style:background={JOKERS[joker].color}><Icon path={JOKERS[joker].icon} /></span><p><b>{JOKERS[joker].name}.</b> {JOKERS[joker].does}</p></div>
+{/snippet}
+
 <section class="screen" style:--player={playerColor(current.id)} inert={view.question !== null || view.phase === 'finished'}>
   <header>
     <p>{lead}</p>
@@ -229,7 +242,7 @@
     </div>
   </div>
 
-  <TileGrid bind:this={grid} enabled={mayPick} resting={!view.question && !sheet} onpick={pick} />
+  <TileGrid bind:this={grid} enabled={mayPick} resting={!view.question && !sheet} holdable={view.jokersEnabled && !view.finalQuestion} onpick={pick} />
 
   <div class="hint">
     <p class={{ news: notice || (room && !room.online) }} role="status">
@@ -260,13 +273,16 @@
     <SeatPicker players={view.players} controls={view.controls} seats={game.seats} onclaim={(p) => room.claim(p)} />
   </Sheet>
 {:else if sheet}
-  <Sheet title={sheet === 'menu' ? 'Partida' : sheet === 'invite' ? 'Entrar en la sala' : '¿Quién usa este móvil?'} onclose={() => (sheet = null)}>
+  <Sheet title={sheet === 'menu' ? 'Partida' : sheet === 'jokers' ? 'Comodines' : sheet === 'invite' ? 'Entrar en la sala' : '¿Quién usa este móvil?'} onclose={() => (sheet = null)}>
     {#if sheet === 'menu'}
       {#if view.jokersEnabled && current.jokers.length}
         <p class="heading">Comodines de {current.name}</p>
         {#each current.jokers as joker, i (i)}
-          <div class="joker"><span style:background={JOKERS[joker].color}><Icon path={JOKERS[joker].icon} /></span><p><b>{JOKERS[joker].name}.</b> {JOKERS[joker].does}</p></div>
+          {@render explained(joker)}
         {/each}
+      {/if}
+      {#if view.jokersEnabled}
+        <button class="big" onclick={() => (sheet = 'jokers')}>Ver todos los comodines</button>
       {/if}
       {#if room}
         <button class="big" onclick={() => (sheet = 'invite')}>Entrar con otro móvil</button>
@@ -280,6 +296,11 @@
       {:else}
         <button class="big danger" onclick={() => (confirming = true)}>Salir de la partida</button>
       {/if}
+    {:else if sheet === 'jokers'}
+      <p>Se ganan en las casillas especiales y con tres aciertos o tres fallos seguidos. Uno por turno y cuatro guardados como mucho.</p>
+      {#each Object.keys(JOKERS) as joker (joker)}
+        {@render explained(joker as Joker)}
+      {/each}
     {:else if room && sheet === 'invite'}
       <Invite link={room.link} code={room.code} />
     {:else if room && sheet === 'seats'}
@@ -363,6 +384,12 @@
     display: grid;
     place-items: center;
     color: #1e1438;
+  }
+  .jokers span {
+    animation: arrive 0.6s var(--spring) backwards;
+  }
+  @keyframes arrive {
+    from { transform: scale(0); }
   }
   .jokers :global(svg) {
     width: 21px;

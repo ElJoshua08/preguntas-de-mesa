@@ -1,6 +1,6 @@
 import { type Browser, type Locator, type Page, expect } from '@playwright/test'
 
-export async function createRoom(page: Page, names: string[]): Promise<string> {
+export async function createRoom(page: Page, names: string[], jokers = true): Promise<string> {
   await page.goto('/')
   const inputs = page.getByRole('textbox', { name: /Nombre del jugador/ })
   while ((await inputs.count()) > names.length) {
@@ -8,6 +8,7 @@ export async function createRoom(page: Page, names: string[]): Promise<string> {
     await page.getByRole('button', { name: 'Quitar', exact: true }).click()
   }
   for (const [i, name] of names.entries()) await inputs.nth(i).fill(name)
+  if (!jokers) await page.getByRole('switch', { name: /Comodines/ }).click()
   await page.getByRole('button', { name: 'Crear la sala' }).click()
   await expect(page.getByRole('img', { name: /Código QR/ })).toBeVisible()
   return (await page.locator('h1 span').innerText()).trim()
@@ -36,9 +37,39 @@ async function press(page: Page, target: Locator, ms: number): Promise<void> {
   await page.mouse.up()
 }
 
-export async function pick(page: Page, category: string): Promise<void> {
+/** Starts a game and gives the turn to someone who was dealt all these jokers. */
+export async function startHolding(page: Page, ...jokers: string[]): Promise<string> {
+  type Dealt = { name: string; jokers: string[] }
+  let players: Dealt[] = []
+  page.on('websocket', (socket) =>
+    socket.on('framereceived', ({ payload }) => {
+      const found = /"players":(\[.*?\]),"turn"/.exec(String(payload))
+      if (found) players = JSON.parse(found[1]!) as Dealt[]
+    }),
+  )
+  for (let attempt = 0; attempt < 30; attempt++) {
+    // The phone would otherwise go back to the room it already hosts.
+    if (attempt > 0) await page.evaluate(() => (localStorage.clear(), sessionStorage.clear()))
+    players = []
+    await createRoom(page, ['Ana', 'Leo', 'Marta', 'Nico'])
+    await page.getByRole('button', { name: 'Empezar' }).click()
+    await expect.poll(() => players.length).toBeGreaterThan(0)
+    const holder = players.findIndex((p) => jokers.every((j) => p.jokers.includes(j)))
+    if (holder < 0) continue
+    await expect(page.locator('[data-tile]').first()).toBeEnabled()
+    await page.waitForTimeout(1000)
+    const { name } = players[holder]!
+    if (holder > 0) await page.getByRole('button', { name: `Dar el turno a ${name}` }).click()
+    await expect(turnOf(page)).toHaveAttribute('aria-label', name)
+    await page.waitForTimeout(800)
+    return name
+  }
+  throw new Error(`nobody was dealt ${jokers.join(' and ')}`)
+}
+
+export async function pick(page: Page, category: string, special = false): Promise<void> {
   await expect(page.locator(`[data-tile="${category}"]`)).toBeEnabled()
-  await press(page, page.locator(`[data-tile="${category}"]`), 40)
+  await press(page, page.locator(`[data-tile="${category}"]`), special ? 600 : 40)
   await expect(page.locator('.card')).toBeVisible()
   await page.waitForTimeout(700)
 }

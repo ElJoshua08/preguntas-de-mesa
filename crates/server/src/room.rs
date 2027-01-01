@@ -441,6 +441,7 @@ mod tests {
             &Action::PickCategory {
                 category: Category::Arts,
                 for_wedge: false,
+                special: false,
             },
         )
         .unwrap();

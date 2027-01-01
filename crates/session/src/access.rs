@@ -63,7 +63,7 @@ impl Viewer {
             | Action::EnterCenter
             | Action::CancelQuestion
             | Action::UseJoker { .. }
-            | Action::PassTo { .. }
+            | Action::UseJokerOn { .. }
             | Action::GiveTurnTo { .. }
             | Action::MovePlayer { .. } => own_turn,
             Action::ChooseOption { .. } => self.host || self.controls.contains(&answerer),

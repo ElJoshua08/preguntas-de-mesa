@@ -3,7 +3,8 @@ use std::ops::Deref;
 
 use serde::{Deserialize, Serialize};
 
-pub const MAX_JOKERS: usize = 2;
+pub const STARTING_JOKERS: usize = 2;
+pub const MAX_JOKERS: usize = 4;
 pub const STREAK_FOR_JOKER: u8 = 3;
 pub const OPTION_COUNT: u8 = 3;
 pub const MIN_PLAYERS: usize = 2;
@@ -78,10 +79,32 @@ pub enum Joker {
     ThreeOptions,
     Steal,
     Pass,
+    Easier,
+    DoubleOrNothing,
+    ExtraTurn,
+    SkipTurn,
+    Pickpocket,
+    Shield,
 }
 
 impl Joker {
-    pub const ALL: [Joker; 4] = [Joker::Swap, Joker::ThreeOptions, Joker::Steal, Joker::Pass];
+    pub const ALL: [Joker; 10] = [
+        Joker::Swap,
+        Joker::ThreeOptions,
+        Joker::Steal,
+        Joker::Pass,
+        Joker::Easier,
+        Joker::DoubleOrNothing,
+        Joker::ExtraTurn,
+        Joker::SkipTurn,
+        Joker::Pickpocket,
+        Joker::Shield,
+    ];
+
+    /// Played against one rival, who may hold a shield.
+    pub fn needs_target(self) -> bool {
+        matches!(self, Joker::Pass | Joker::SkipTurn | Joker::Pickpocket)
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -145,6 +168,12 @@ pub struct Ask {
     pub role: Role,
     /// Present once the options are on the table; every device shuffles them from this seed.
     pub options_seed: Option<u32>,
+    /// On a special square a hit also wins a joker.
+    #[serde(default)]
+    pub special: bool,
+    /// A joker already played that takes effect when the question ends.
+    #[serde(default)]
+    pub boost: Option<Joker>,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -215,10 +244,30 @@ impl Table {
             && ask.role == Role::Turn
             && self.current().has_joker(joker)
             && match joker {
-                Joker::Swap | Joker::Pass => true,
+                Joker::Swap | Joker::Easier | Joker::ExtraTurn => true,
                 Joker::ThreeOptions => ask.options_seed.is_none(),
-                Joker::Steal => false,
+                Joker::DoubleOrNothing => !self.current().has_all_wedges(),
+                Joker::Pass | Joker::SkipTurn | Joker::Pickpocket => {
+                    !self.targets(joker).is_empty()
+                }
+                Joker::Steal | Joker::Shield => false,
             }
+    }
+
+    /// The rivals this joker would do something to.
+    pub fn targets(&self, joker: Joker) -> Vec<PlayerId> {
+        let current = self.current().id;
+        self.players
+            .iter()
+            .filter(|p| p.id != current)
+            .filter(|p| match joker {
+                Joker::Pass => true,
+                Joker::SkipTurn => !p.skips_next_turn,
+                Joker::Pickpocket => !p.jokers.is_empty(),
+                _ => false,
+            })
+            .map(|p| p.id)
+            .collect()
     }
 
     /// Who could steal the open question if it were missed without uncovering the answer.
@@ -252,7 +301,12 @@ impl Deref for GameState {
 }
 
 impl GameState {
-    pub fn new(players: Vec<NewPlayer>, jokers_enabled: bool) -> Result<Self, GameError> {
+    /// `deal` gives each player the jokers they start with.
+    pub fn new(
+        players: Vec<NewPlayer>,
+        jokers_enabled: bool,
+        mut deal: impl FnMut() -> Vec<Joker>,
+    ) -> Result<Self, GameError> {
         if !(MIN_PLAYERS..=MAX_PLAYERS).contains(&players.len()) {
             return Err(GameError::PlayerCount);
         }
@@ -264,11 +318,7 @@ impl GameState {
                 name: p.name,
                 difficulty: p.difficulty,
                 wedges: BTreeSet::new(),
-                jokers: if jokers_enabled {
-                    vec![Joker::Swap, Joker::ThreeOptions]
-                } else {
-                    Vec::new()
-                },
+                jokers: if jokers_enabled { deal() } else { Vec::new() },
                 hit_streak: 0,
                 miss_streak: 0,
                 skips_next_turn: false,
@@ -319,6 +369,8 @@ pub enum Action {
     PickCategory {
         category: Category,
         for_wedge: bool,
+        #[serde(default)]
+        special: bool,
     },
     ToggleWedge,
     EnterCenter,
@@ -326,7 +378,8 @@ pub enum Action {
     UseJoker {
         joker: Joker,
     },
-    PassTo {
+    UseJokerOn {
+        joker: Joker,
         player: PlayerId,
     },
     ChooseOption {
@@ -359,8 +412,20 @@ pub struct Fate {
     /// Required when [`needs_question`](crate::needs_question) asks for one.
     pub question: Option<QuestionId>,
     /// The joker won if this action completes a streak.
-    pub joker: Option<Joker>,
+    pub streak_joker: Option<Joker>,
+    /// The joker won if this action is a hit on a special square.
+    pub special_joker: Option<Joker>,
     pub options_seed: u32,
+    /// Decides which wedge is doubled or lost and which joker is taken.
+    pub luck: u32,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum JokerReason {
+    Streak,
+    Comeback,
+    Special,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -384,7 +449,27 @@ pub enum Event {
     JokerWon {
         player: PlayerId,
         joker: Joker,
-        comeback: bool,
+        reason: JokerReason,
+    },
+    /// A joker was earned, but there is no room for it.
+    JokersFull {
+        player: PlayerId,
+    },
+    JokerBlocked {
+        player: PlayerId,
+        joker: Joker,
+    },
+    JokerTaken {
+        from: PlayerId,
+        to: PlayerId,
+        joker: Joker,
+    },
+    WedgeLost {
+        player: PlayerId,
+        category: Category,
+    },
+    ExtraTurn {
+        player: PlayerId,
     },
     JokerUsed {
         player: PlayerId,

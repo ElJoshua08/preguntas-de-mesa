@@ -11,6 +11,9 @@ pub fn needs_question(state: &GameState, action: &Action) -> Option<(Category, D
     match action {
         Action::PickCategory { category, .. } => Some((*category, state.current().difficulty)),
         Action::UseJoker { joker: Joker::Swap } | Action::DiscardQuestion => replacement(),
+        Action::UseJoker {
+            joker: Joker::Easier,
+        } => replacement().map(|(category, _)| (category, Difficulty::Easy)),
         _ => None,
     }
 }
@@ -25,12 +28,13 @@ pub fn apply(
         Action::PickCategory {
             category,
             for_wedge,
-        } => pick_category(&mut next, *category, *for_wedge, fate),
+            special,
+        } => pick_category(&mut next, *category, *for_wedge, *special, fate),
         Action::ToggleWedge => toggle_wedge(&mut next),
         Action::EnterCenter => enter_center(&mut next),
         Action::CancelQuestion => cancel_question(&mut next),
         Action::UseJoker { joker } => use_joker(&mut next, *joker, fate),
-        Action::PassTo { player } => pass_to(&mut next, *player),
+        Action::UseJokerOn { joker, player } => use_joker_on(&mut next, *joker, *player, fate),
         Action::ChooseOption { index } => choose_option(&mut next, *index),
         Action::Reveal => reveal(&mut next, None),
         Action::Judge { correct } => judge(&mut next, *correct, fate),
@@ -49,6 +53,7 @@ fn pick_category(
     state: &mut GameState,
     category: Category,
     for_wedge: bool,
+    special: bool,
     fate: &Fate,
 ) -> Outcome {
     let Phase::ChoosingCategory { final_question } = state.phase else {
@@ -64,6 +69,8 @@ fn pick_category(
         answerer: player.id,
         role: Role::Turn,
         options_seed: None,
+        special: special && !final_question && state.jokers_enabled,
+        boost: None,
     };
     state.table_mut().phase = Phase::Asking { ask };
     Ok(vec![Event::QuestionOpened { category }])
@@ -79,6 +86,7 @@ fn toggle_wedge(state: &mut GameState) -> Outcome {
     }
     if let Phase::Asking { ask } = &mut table.phase {
         ask.for_wedge = !ask.for_wedge;
+        ask.special &= ask.for_wedge;
     }
     Ok(Vec::new())
 }
@@ -109,12 +117,13 @@ fn cancel_question(state: &mut GameState) -> Outcome {
 }
 
 fn use_joker(state: &mut GameState, joker: Joker, fate: &Fate) -> Outcome {
-    // Pass needs to know whom to pass to, and Steal belongs to the rivals.
-    if !matches!(joker, Joker::Swap | Joker::ThreeOptions) || !state.can_use(joker) {
+    if joker.needs_target() || !state.can_use(joker) {
         return Err(GameError::JokerUnavailable);
     }
     let replacement = match joker {
-        Joker::Swap => Some(fate.question.clone().ok_or(GameError::MissingQuestion)?),
+        Joker::Swap | Joker::Easier => {
+            Some(fate.question.clone().ok_or(GameError::MissingQuestion)?)
+        }
         _ => None,
     };
     state.remember();
@@ -122,40 +131,65 @@ fn use_joker(state: &mut GameState, joker: Joker, fate: &Fate) -> Outcome {
     let Phase::Asking { ask } = &mut state.table_mut().phase else {
         return Err(GameError::WrongPhase);
     };
-    let used = Event::JokerUsed { player, joker };
-    match replacement {
-        Some(question) => {
-            ask.question = question;
-            ask.options_seed = None;
-            Ok(vec![used, Event::QuestionReplaced])
-        }
-        None => {
-            ask.options_seed = Some(fate.options_seed);
-            Ok(vec![used, Event::OptionsShown])
-        }
+    let mut events = vec![Event::JokerUsed { player, joker }];
+    if let Some(question) = replacement {
+        ask.question = question;
+        ask.options_seed = None;
+        events.push(Event::QuestionReplaced);
+    } else if joker == Joker::ThreeOptions {
+        ask.options_seed = Some(fate.options_seed);
+        events.push(Event::OptionsShown);
+    } else {
+        ask.boost = Some(joker);
     }
+    Ok(events)
 }
 
-fn pass_to(state: &mut GameState, to: PlayerId) -> Outcome {
-    if !state.can_use(Joker::Pass) {
+fn use_joker_on(state: &mut GameState, joker: Joker, target: PlayerId, fate: &Fate) -> Outcome {
+    if !joker.needs_target() || !state.can_use(joker) {
         return Err(GameError::JokerUnavailable);
     }
-    if to == state.current().id || state.player(to).is_none() {
+    if !state.targets(joker).contains(&target) {
         return Err(GameError::UnknownPlayer);
     }
     state.remember();
-    let from = spend_own_joker(state, Joker::Pass);
-    if let Phase::Asking { ask } = &mut state.table_mut().phase {
-        ask.answerer = to;
-        ask.role = Role::Passed;
+    let from = spend_own_joker(state, joker);
+    let mut events = vec![Event::JokerUsed {
+        player: from,
+        joker,
+    }];
+    let rival = player_mut(state, target);
+    if rival.has_joker(Joker::Shield) {
+        spend(rival, Joker::Shield);
+        events.push(Event::JokerBlocked {
+            player: target,
+            joker,
+        });
+        return Ok(events);
     }
-    Ok(vec![
-        Event::JokerUsed {
-            player: from,
-            joker: Joker::Pass,
-        },
-        Event::QuestionPassed { from, to },
-    ])
+    match joker {
+        Joker::SkipTurn => {
+            rival.skips_next_turn = true;
+            events.push(Event::WillSkipTurn { player: target });
+        }
+        Joker::Pickpocket => {
+            let taken = rival.jokers.remove(fate.luck as usize % rival.jokers.len());
+            player_mut(state, from).jokers.push(taken);
+            events.push(Event::JokerTaken {
+                from: target,
+                to: from,
+                joker: taken,
+            });
+        }
+        _ => {
+            if let Phase::Asking { ask } = &mut state.table_mut().phase {
+                ask.answerer = target;
+                ask.role = Role::Passed;
+            }
+            events.push(Event::QuestionPassed { from, to: target });
+        }
+    }
+    Ok(events)
 }
 
 fn choose_option(state: &mut GameState, index: u8) -> Outcome {
@@ -213,13 +247,29 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
                 category: ask.category,
             });
         }
+        if ask.special && ask.role != Role::Thief {
+            win_joker(
+                state,
+                ask.answerer,
+                fate.special_joker,
+                JokerReason::Special,
+                &mut events,
+            );
+        }
+        if ask.role == Role::Turn && ask.boost == Some(Joker::DoubleOrNothing) {
+            win_random_wedge(state, ask.answerer, fate.luck, &mut events);
+        }
         // Right or wrong, a question ends the turn. A passed one takes the turn with it.
         if ask.role == Role::Passed {
             set_turn(state, ask.answerer, &mut events);
         } else {
-            next_turn(state, &mut events);
+            end_turn(state, &ask, &mut events);
         }
         return Ok(events);
+    }
+
+    if ask.role == Role::Turn && ask.boost == Some(Joker::DoubleOrNothing) {
+        lose_random_wedge(state, ask.answerer, fate.luck, &mut events);
     }
 
     if ask.role == Role::Passed {
@@ -239,7 +289,7 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
     } else if covered {
         state.table_mut().phase = Phase::Missed { ask };
     } else {
-        next_turn(state, &mut events);
+        end_turn(state, &ask, &mut events);
     }
     Ok(events)
 }
@@ -281,11 +331,12 @@ fn close_steal(state: &mut GameState) -> Outcome {
 }
 
 fn continue_after_miss(state: &mut GameState) -> Outcome {
-    if !matches!(state.phase, Phase::Missed { .. }) {
+    let Phase::Missed { ask } = &state.phase else {
         return Err(GameError::WrongPhase);
-    }
+    };
+    let ask = ask.clone();
     let mut events = Vec::new();
-    next_turn(state, &mut events);
+    end_turn(state, &ask, &mut events);
     Ok(events)
 }
 
@@ -350,7 +401,6 @@ fn update_streaks(
     fate: &Fate,
     events: &mut Vec<Event>,
 ) {
-    let jokers_enabled = state.jokers_enabled;
     let player = player_mut(state, id);
     let streak = if correct {
         player.miss_streak = 0;
@@ -361,16 +411,79 @@ fn update_streaks(
         player.miss_streak = player.miss_streak.saturating_add(1);
         player.miss_streak
     };
-    let earned = jokers_enabled
-        && streak.is_multiple_of(STREAK_FOR_JOKER)
-        && player.jokers.len() < MAX_JOKERS;
-    if let (true, Some(joker)) = (earned, fate.joker) {
-        player.jokers.push(joker);
-        events.push(Event::JokerWon {
-            player: id,
-            joker,
-            comeback: !correct,
-        });
+    if streak.is_multiple_of(STREAK_FOR_JOKER) {
+        let reason = if correct {
+            JokerReason::Streak
+        } else {
+            JokerReason::Comeback
+        };
+        win_joker(state, id, fate.streak_joker, reason, events);
+    }
+}
+
+fn win_joker(
+    state: &mut GameState,
+    id: PlayerId,
+    joker: Option<Joker>,
+    reason: JokerReason,
+    events: &mut Vec<Event>,
+) {
+    let (true, Some(joker)) = (state.jokers_enabled, joker) else {
+        return;
+    };
+    let player = player_mut(state, id);
+    if player.jokers.len() >= MAX_JOKERS {
+        events.push(Event::JokersFull { player: id });
+        return;
+    }
+    player.jokers.push(joker);
+    events.push(Event::JokerWon {
+        player: id,
+        joker,
+        reason,
+    });
+}
+
+fn win_random_wedge(state: &mut GameState, id: PlayerId, luck: u32, events: &mut Vec<Event>) {
+    let player = player_mut(state, id);
+    let missing: Vec<_> = Category::ALL
+        .into_iter()
+        .filter(|c| !player.wedges.contains(c))
+        .collect();
+    if missing.is_empty() {
+        return;
+    }
+    let category = missing[luck as usize % missing.len()];
+    player.wedges.insert(category);
+    events.push(Event::WedgeWon {
+        player: id,
+        category,
+    });
+}
+
+fn lose_random_wedge(state: &mut GameState, id: PlayerId, luck: u32, events: &mut Vec<Event>) {
+    let player = player_mut(state, id);
+    let owned: Vec<_> = player.wedges.iter().copied().collect();
+    if owned.is_empty() {
+        return;
+    }
+    let category = owned[luck as usize % owned.len()];
+    player.wedges.remove(&category);
+    events.push(Event::WedgeLost {
+        player: id,
+        category,
+    });
+}
+
+/// The turn moves on, unless whoever had it paid to play again.
+fn end_turn(state: &mut GameState, ask: &Ask, events: &mut Vec<Event>) {
+    if ask.boost == Some(Joker::ExtraTurn) {
+        let player = state.current().id;
+        state.table_mut().joker_used_this_turn = false;
+        events.push(Event::ExtraTurn { player });
+        choose_next(state);
+    } else {
+        next_turn(state, events);
     }
 }
 

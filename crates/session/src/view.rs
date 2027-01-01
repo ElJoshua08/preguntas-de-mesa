@@ -51,6 +51,8 @@ pub struct QuestionView {
     pub category: Category,
     pub text: String,
     pub for_wedge: bool,
+    pub special: bool,
+    pub boost: Option<Joker>,
     /// Whether the player whose turn it is could still win this wedge.
     pub wedge_available: bool,
     pub answerer: PlayerId,
@@ -133,6 +135,8 @@ impl Session {
             category: ask.category,
             text: question.text,
             for_wedge: ask.for_wedge,
+            special: ask.special,
+            boost: ask.boost,
             wedge_available: ask.role == Role::Turn
                 && !ask.final_question
                 && !table.current().wedges.contains(&ask.category),

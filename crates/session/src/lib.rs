@@ -5,8 +5,8 @@ mod access;
 mod view;
 
 use game_core::{
-    Action, Event, Fate, GameError, GameState, Joker, NewPlayer, Phase, QuestionId, Table, apply,
-    needs_question,
+    Action, Event, Fate, GameError, GameState, Joker, NewPlayer, Phase, QuestionId,
+    STARTING_JOKERS, Table, apply, needs_question,
 };
 use questions::{Question, Store, StoreError};
 use rand::RngExt;
@@ -77,6 +77,23 @@ impl SessionError {
     }
 }
 
+fn random_joker(rng: &mut impl RngExt) -> Joker {
+    Joker::ALL[rng.random_range(0..Joker::ALL.len())]
+}
+
+/// All different, so nobody starts with the same one twice.
+fn starting_jokers() -> Vec<Joker> {
+    let mut rng = rand::rng();
+    let mut hand = Vec::new();
+    while hand.len() < STARTING_JOKERS {
+        let joker = random_joker(&mut rng);
+        if !hand.contains(&joker) {
+            hand.push(joker);
+        }
+    }
+    hand
+}
+
 #[derive(Clone, Debug)]
 pub struct Session {
     state: GameState,
@@ -86,7 +103,7 @@ impl Session {
     pub fn new(setup: Setup) -> Result<Self, SessionError> {
         let setup = setup.cleaned()?;
         Ok(Session {
-            state: GameState::new(setup.players, setup.jokers)?,
+            state: GameState::new(setup.players, setup.jokers, starting_jokers)?,
         })
     }
 
@@ -113,8 +130,10 @@ impl Session {
         };
         let fate = Fate {
             question: question.clone(),
-            joker: Some(Joker::ALL[rng.random_range(0..Joker::ALL.len())]),
+            streak_joker: Some(random_joker(&mut rng)),
+            special_joker: Some(random_joker(&mut rng)),
             options_seed: rng.random(),
+            luck: rng.random(),
         };
         let (state, events) = apply(&self.state, action, &fate)?;
         if let Some(id) = &question {

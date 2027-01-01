@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { createRoom, drag, guest, judge, pick, reveal, start, turnOf } from './table'
+import { createRoom, drag, guest, judge, pick, reveal, start, startHolding, turnOf } from './table'
 
 const COLORS = ['geography', 'entertainment', 'history', 'arts', 'science', 'sports']
 
@@ -76,13 +76,57 @@ test('the card can be judged and put back with gestures', async ({ page }) => {
   await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
 })
 
-test('jokers: one per turn, options can be chosen', async ({ page }) => {
+test('holding a colour plays for a special square, which also gives a joker', async ({ page }) => {
   await createRoom(page, ['Ana', 'Leo'])
   await start(page)
+  await expect(page.locator('.jokers span')).toHaveCount(2)
+  await pick(page, 'history', true)
+  await expect(page.locator('.stakes')).toContainText('gana un comodín')
+  await reveal(page)
+  await judge(page, true)
+  await expect(page.locator('.jokers span')).toHaveCount(3)
+  await expect(page.getByText(/Casilla especial: Ana gana/)).toBeVisible()
+  await expect(turnOf(page)).toHaveAttribute('aria-label', 'Leo')
+  await page.waitForTimeout(800)
+
+  await pick(page, 'history')
+  await expect(page.locator('.stakes')).toHaveCount(0)
+  await reveal(page)
+  await judge(page, true)
+  await expect(page.locator('.pips .on')).toHaveCount(1)
+  await expect(page.locator('.jokers span')).toHaveCount(2)
+})
+
+test('a joker against a rival asks who', async ({ page }) => {
+  const name = await startHolding(page, 'skip_turn')
+  await pick(page, 'arts')
+  await page.getByRole('button', { name: 'Siesta' }).click()
+  await expect(page.getByText('¿Quién pierde el turno?')).toBeVisible()
+  await expect(page.locator('.aiming .pill')).toHaveCount(4)
+  await expect(page.locator('.aiming').getByRole('button', { name })).toHaveCount(0)
+  await page.locator('.aiming .pill').first().click()
+  await expect(page.locator('.over')).toContainText(/perderá su próximo turno|El Escudo de/)
+  await expect(page.locator('.card')).toBeVisible()
+})
+
+test('playing again keeps the turn', async ({ page }) => {
+  const name = await startHolding(page, 'extra_turn')
+  await pick(page, 'arts')
+  await page.getByRole('button', { name: 'Repite', exact: true }).click()
+  await expect(page.locator('.stakes')).toContainText('Repite')
+  await reveal(page)
+  await judge(page, false)
+  await expect(page.getByText(`${name} repite turno.`)).toBeVisible()
+  await expect(turnOf(page)).toHaveAttribute('aria-label', name)
+  await pick(page, 'arts')
+})
+
+test('jokers: one per turn, options can be chosen', async ({ page }) => {
+  await startHolding(page, 'three_options')
   await pick(page, 'arts')
   await page.getByRole('button', { name: 'Tres opciones' }).click()
   await expect(page.locator('.options button')).toHaveCount(3)
-  await expect(page.getByRole('button', { name: 'Cambiazo' })).toBeDisabled()
+  await expect(page.locator('.tools .pill:enabled')).toHaveText(['Repetir'])
   await page.waitForTimeout(900)
   await page.locator('.options button').first().click()
   await expect(page.locator('.options .right')).toHaveCount(1)
@@ -90,8 +134,7 @@ test('jokers: one per turn, options can be chosen', async ({ page }) => {
 })
 
 test('swapping and discarding bring another question of the same colour', async ({ page }) => {
-  await createRoom(page, ['Ana', 'Leo'])
-  await start(page)
+  await startHolding(page, 'swap')
   await pick(page, 'sports')
   const text = page.locator('.card .text')
   const first = await text.innerText()
@@ -157,7 +200,8 @@ test('players can be reordered, and repeated names are explained', async ({ page
 })
 
 test('a guest plays from another phone without ever receiving their own answer', async ({ page, browser }) => {
-  const code = await createRoom(page, ['Ana', 'Leo'])
+  // Dealt a Robo, the host would not be told the answer either.
+  const code = await createRoom(page, ['Ana', 'Leo'], false)
   const ana = await guest(browser, code)
   const received: string[] = []
   ana.on('websocket', (socket) => socket.on('framereceived', (f) => received.push(String(f.payload))))

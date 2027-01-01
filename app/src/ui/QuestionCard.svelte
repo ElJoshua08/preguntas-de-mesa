@@ -16,7 +16,13 @@
     onnotice,
   }: { view: GameView; question: QuestionView; game: Game; onnotice: (text: string) => void } = $props()
 
-  const OWN_JOKERS: Joker[] = ['swap', 'three_options', 'pass']
+  /** These two wait for their moment; the rest are played from the card. */
+  const WAITING: Joker[] = ['steal', 'shield']
+  const TARGETED: Partial<Record<Joker, string>> = {
+    pass: '¿A quién se la pasas?',
+    skip_turn: '¿Quién pierde el turno?',
+    pickpocket: '¿A quién le quitas un comodín?',
+  }
   const STEPS = { voice: 250, silent: 55 }
   const JUDGE_DISTANCE = 100
   const FLICK = 0.6
@@ -25,7 +31,7 @@
   let middle: HTMLElement
   let lit = $state(0)
   let talking = $state(false)
-  let passing = $state(false)
+  let aiming = $state<Joker | null>(null)
   let more = $state(false)
   let moving = $state(false)
   let pulling = $state(false)
@@ -48,8 +54,16 @@
   const mayClose = $derived(ownTurn && q.role === 'turn' && (view.phase === 'asking' || view.phase === 'revealed'))
   const jokers = $derived(
     view.phase === 'asking' && q.role === 'turn' && ownTurn && view.jokersEnabled && !view.finalQuestion
-      ? OWN_JOKERS.filter((j) => current?.jokers.includes(j))
+      ? [...new Set(current?.jokers)].filter((j) => !WAITING.includes(j))
       : [],
+  )
+  const targets = $derived(
+    view.players.filter(
+      (p) =>
+        p.id !== view.turn &&
+        (aiming !== 'skip_turn' || !p.skipsNextTurn) &&
+        (aiming !== 'pickpocket' || p.jokers.length > 0),
+    ),
   )
   const secondsLeft = $derived(Math.max(0, Math.ceil((game.stealUntil - now) / 1000)))
   const heading = $derived.by(() => {
@@ -213,7 +227,8 @@
   export async function swapOut() {
     moving = true
     stopReading()
-    more = passing = false
+    more = false
+    aiming = null
     await animate(middle, [{ transform: 'none' }, { transform: 'translateX(-560px) rotate(-22deg)' }], {
       duration: 260,
       easing: 'cubic-bezier(.5,0,.9,.5)',
@@ -312,6 +327,11 @@
     untrack(settle)
   })
 
+  function aim(player: PlayerId) {
+    const joker = aiming
+    aiming = null
+    if (joker) void act({ type: 'use_joker_on', joker, player })
+  }
   function flag(action: 'discard' | 'report') {
     more = false
     if (action === 'discard') return void act({ type: 'discard_question' })
@@ -354,6 +374,12 @@
       </button>
     {/if}
   </div>
+  {#if q.special || q.boost}
+    <p class="stakes">
+      {#if q.special}<span><Icon path={ICONS.star} />Especial: si acierta, gana un comodín</span>{/if}
+      {#if q.boost}<span><Icon path={JOKERS[q.boost].icon} />{JOKERS[q.boost].name}</span>{/if}
+    </p>
+  {/if}
   {#if more}
     <div class="more" {@attach rise}>
       <button class="pill" onclick={() => flag('discard')}>Vaya mierda de pregunta</button>
@@ -405,13 +431,14 @@
     {/if}
   </div>
 
-  {#if passing && jokers.includes('pass')}
-    <div class="passing" {@attach rise}>
-      <p>¿A quién se la pasas?</p>
+  {#if aiming && view.usableJokers.includes(aiming) && jokers.includes(aiming)}
+    <div class="aiming" {@attach rise}>
+      <p>{TARGETED[aiming]}</p>
       <div class="tools">
-        {#each view.players.filter((p) => p.id !== view.turn) as player (player.id)}
-          <button class="pill" onclick={() => { passing = false; void act({ type: 'pass_to', player: player.id }) }}>{player.name}</button>
+        {#each targets as player (player.id)}
+          <button class="pill" onclick={() => aim(player.id)}>{player.name}</button>
         {/each}
+        <button class="pill" onclick={() => (aiming = null)}>Cancelar</button>
       </div>
     </div>
   {:else if view.phase === 'asking' && (jokers.length || view.host)}
@@ -423,7 +450,7 @@
         <button
           class="pill"
           disabled={!view.usableJokers.includes(joker)}
-          onclick={() => (joker === 'pass' ? (passing = true) : act({ type: 'use_joker', joker }))}
+          onclick={() => (joker in TARGETED ? (aiming = joker) : act({ type: 'use_joker', joker }))}
         >
           <Icon path={JOKERS[joker].icon} />{JOKERS[joker].name}
         </button>
@@ -508,7 +535,22 @@
     flex-wrap: wrap;
     gap: 8px;
   }
-  .passing {
+  .stakes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .stakes span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .stakes :global(svg) {
+    width: 18px;
+  }
+  .aiming {
     display: grid;
     gap: 10px;
     font-weight: 600;

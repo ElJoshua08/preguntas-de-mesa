@@ -87,14 +87,14 @@ impl Phone {
     }
 }
 
-fn create(jokers: bool) -> Value {
+fn create() -> Value {
     let player = |name| json!({ "name": name, "difficulty": "easy" });
-    json!({ "type": "create", "setup": { "players": [player("Ana"), player("Leo"), player("Marta")], "jokers": jokers } })
+    json!({ "type": "create", "setup": { "players": [player("Ana"), player("Leo"), player("Marta")], "jokers": false } })
 }
 
 async fn host(url: &str) -> (Phone, String) {
     let mut host = Phone::open(url).await;
-    host.send(create(true)).await;
+    host.send(create()).await;
     let welcome = host.next("welcome").await;
     assert_eq!(welcome["host"], true);
     host.token = welcome["token"].as_str().unwrap().to_owned();

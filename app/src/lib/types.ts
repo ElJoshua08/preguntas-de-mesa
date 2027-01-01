@@ -1,6 +1,16 @@
 export type Category = 'geography' | 'entertainment' | 'history' | 'arts' | 'science' | 'sports'
 export type Difficulty = 'easy' | 'medium' | 'hard'
-export type Joker = 'swap' | 'three_options' | 'steal' | 'pass'
+export type Joker =
+  | 'swap'
+  | 'three_options'
+  | 'steal'
+  | 'pass'
+  | 'easier'
+  | 'double_or_nothing'
+  | 'extra_turn'
+  | 'skip_turn'
+  | 'pickpocket'
+  | 'shield'
 export type Role = 'turn' | 'thief' | 'passed'
 export type Phase = 'choosing' | 'asking' | 'revealed' | 'steal_window' | 'missed' | 'finished'
 export type PlayerId = number
@@ -36,6 +46,10 @@ export interface QuestionView {
   category: Category
   text: string
   forWedge: boolean
+  /** On a special square a hit also wins a joker. */
+  special: boolean
+  /** A joker already played that takes effect when the question ends. */
+  boost: Joker | null
   wedgeAvailable: boolean
   answerer: PlayerId
   role: Role
@@ -61,9 +75,10 @@ export interface GameView {
 }
 
 export type Action =
-  | { type: 'pick_category'; category: Category; for_wedge: boolean }
+  | { type: 'pick_category'; category: Category; for_wedge: boolean; special: boolean }
   | { type: 'use_joker'; joker: Joker }
-  | { type: 'pass_to' | 'steal' | 'give_turn_to'; player: PlayerId }
+  | { type: 'use_joker_on'; joker: Joker; player: PlayerId }
+  | { type: 'steal' | 'give_turn_to'; player: PlayerId }
   | { type: 'move_player'; player: PlayerId; to: number }
   | { type: 'choose_option'; index: number }
   | { type: 'judge'; correct: boolean }
@@ -82,13 +97,14 @@ export type Action =
 export type GameEvent =
   | { type: 'question_opened'; category: Category }
   | { type: 'judged'; player: PlayerId; correct: boolean }
-  | { type: 'wedge_won'; player: PlayerId; category: Category }
-  | { type: 'joker_won'; player: PlayerId; joker: Joker; comeback: boolean }
-  | { type: 'joker_used'; player: PlayerId; joker: Joker }
+  | { type: 'wedge_won' | 'wedge_lost'; player: PlayerId; category: Category }
+  | { type: 'joker_won'; player: PlayerId; joker: Joker; reason: 'streak' | 'comeback' | 'special' }
+  | { type: 'joker_used' | 'joker_blocked'; player: PlayerId; joker: Joker }
+  | { type: 'joker_taken'; from: PlayerId; to: PlayerId; joker: Joker }
   | { type: 'question_passed'; from: PlayerId; to: PlayerId }
   | { type: 'steal_opened'; candidates: PlayerId[] }
   | { type: 'question_stolen'; by: PlayerId }
-  | { type: 'will_skip_turn' | 'turn_skipped' | 'turn_changed' | 'game_won'; player: PlayerId }
+  | { type: 'will_skip_turn' | 'extra_turn' | 'jokers_full' | 'turn_skipped' | 'turn_changed' | 'game_won'; player: PlayerId }
   | { type: 'final_question'; active: boolean }
   | {
       type:

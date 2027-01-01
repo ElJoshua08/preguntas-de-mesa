@@ -160,7 +160,7 @@
       <button class="add" onclick={() => rows.push(row())}><Icon path={ICONS.plus} />Añadir jugador</button>
     {/if}
     <button class="option" role="switch" aria-checked={jokers} onclick={() => (jokers = !jokers)}>
-      <span><b>Comodines</b><small>Cambiazo, tres opciones, robo y marrón</small></span>
+      <span><b>Comodines</b><small>Cada jugador empieza con dos al azar</small></span>
       <i></i>
     </button>
   </div>

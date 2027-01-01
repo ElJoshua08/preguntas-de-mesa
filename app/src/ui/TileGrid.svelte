@@ -1,24 +1,38 @@
 <script lang="ts">
   import { onMount } from 'svelte'
-  import { CATEGORIES } from '../lib/catalog'
+  import { CATEGORIES, ICONS } from '../lib/catalog'
   import { buzz } from '../lib/device'
   import { SPRING, animate, calm, tileOf } from '../lib/motion'
   import type { Category } from '../lib/types'
   import Icon from './Icon.svelte'
 
+  const HOLD_MS = 440
   const IDLE_MS = 7000
 
   let {
     enabled,
     resting,
+    holdable,
     onpick,
-  }: { enabled: boolean; resting: boolean; onpick: (category: Category) => void } = $props()
+  }: { enabled: boolean; resting: boolean; holdable: boolean; onpick: (category: Category, special: boolean) => void } = $props()
 
   let grid: HTMLElement
   let over = $state<Category | null>(null)
+  let held = $state(false)
   let pointer: number | null = null
+  let timer: ReturnType<typeof setTimeout> | undefined
   let idleSince = Date.now()
 
+  function enter(category: Category | null) {
+    clearTimeout(timer)
+    held = false
+    over = category
+    if (!category || !holdable) return
+    timer = setTimeout(() => {
+      held = true
+      buzz('tap')
+    }, HOLD_MS)
+  }
   function under(e: PointerEvent): Category | null {
     const tile = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-tile]')
     return (tile?.dataset.tile as Category | undefined) ?? null
@@ -42,14 +56,14 @@
     if (!category) return
     pointer = e.pointerId
     grid.setPointerCapture(pointer)
-    over = category
+    enter(category)
     lean(e)
   }
   function move(e: PointerEvent) {
     if (e.pointerId !== pointer) return
     const category = under(e)
     if (category !== over) {
-      over = category
+      enter(category)
       if (category) buzz('tick')
     }
     lean(e)
@@ -57,9 +71,9 @@
   function end(e: PointerEvent) {
     if (e.pointerId !== pointer) return
     pointer = null
-    const category = over
-    over = null
-    if (category && enabled) onpick(category)
+    const [category, special] = [over, held]
+    enter(null)
+    if (category && enabled) onpick(category, special)
   }
 
   export function deal(delay = 0) {
@@ -93,13 +107,14 @@
       })
     }, 1000)
     return () => {
+      clearTimeout(timer)
       clearInterval(wave)
     }
   })
   $effect(() => {
     if (!enabled) {
       pointer = null
-      over = null
+      enter(null)
     }
   })
 </script>
@@ -107,29 +122,30 @@
 <!-- The tiles are the buttons; the grid only follows a finger sliding across them. -->
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <div
-  class={['grid', { enabled }]}
+  class={['grid', { enabled, holdable }]}
   bind:this={grid}
   onpointerdown={start}
   onpointermove={move}
   onpointerup={end}
   onpointercancel={() => {
     pointer = null
-    over = null
+    enter(null)
   }}
   oncontextmenu={(e) => e.preventDefault()}
 >
   {#each CATEGORIES as category, i (category.id)}
     <button
-      class={[`tile icon-${i}`, { down: over === category.id }]}
+      class={[`tile icon-${i}`, { down: over === category.id, held: over === category.id && held }]}
       data-tile={category.id}
       style:--c={category.color}
       style:--f={category.ink}
       disabled={!enabled}
-      onclick={(e) => e.detail === 0 && onpick(category.id)}
+      onclick={(e) => e.detail === 0 && onpick(category.id, e.shiftKey && holdable)}
     >
       <span class="ghost"><Icon path={category.icon} /></span>
       <Icon path={category.icon} />
       <b>{category.name}</b>
+      <span class="special" aria-hidden="true"><Icon path={ICONS.star} />Especial</span>
     </button>
   {/each}
 </div>
@@ -165,6 +181,35 @@
     transform: perspective(500px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(0.95);
     transition: transform 0.16s ease-out;
   }
+  .held {
+    transform: scale(1.04);
+    transition: transform 0.45s var(--spring);
+  }
+  .special {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 11px 6px 8px;
+    border-radius: 16px;
+    background: var(--f);
+    color: var(--c);
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0;
+    transform: scale(0.4);
+    transition: opacity 0.15s, transform 0.45s var(--spring);
+  }
+  .held .special {
+    opacity: 1;
+    transform: none;
+  }
+  .tile .special :global(svg) {
+    width: 17px;
+    animation: none;
+  }
   .tile::before {
     content: '';
     position: absolute;
@@ -174,7 +219,7 @@
     transform: scaleY(0);
     transform-origin: bottom;
   }
-  .down::before {
+  .holdable .down::before {
     transform: none;
     transition: transform 0.32s 0.12s linear;
   }

@@ -23,10 +23,14 @@ fn setup(names: &[&str]) -> Setup {
 
 fn start() -> (Session, Store) {
     let store = Store::in_memory(Pool::IncludingDrafts, &bundled()).unwrap();
-    (
-        Session::new(setup(&["Ana", "Leo", "Marta"])).unwrap(),
-        store,
-    )
+    let dealt = Session::new(setup(&["Ana", "Leo", "Marta"])).unwrap();
+    // Who may know an answer depends on who could steal it, so the hands are fixed.
+    let mut table = Table::clone(dealt.state());
+    for player in &mut table.players {
+        player.jokers = vec![Joker::Swap, Joker::ThreeOptions];
+    }
+    let session = Session::restore(GameState::from_table(table), &store).unwrap();
+    (session, store)
 }
 
 fn viewer(controls: &[PlayerId], host: bool) -> Viewer {
@@ -40,6 +44,7 @@ fn pick(category: Category) -> Action {
     Action::PickCategory {
         category,
         for_wedge: true,
+        special: false,
     }
 }
 
@@ -56,6 +61,23 @@ fn with_joker(session: &Session, store: &Store, player: PlayerId, joker: Joker) 
     let mut table = Table::clone(session.state());
     table.players[player.0 as usize].jokers = vec![joker];
     Session::restore(GameState::from_table(table), store).unwrap()
+}
+
+#[test]
+fn everybody_starts_with_two_different_jokers_drawn_at_random() {
+    let mut hands = BTreeSet::new();
+    for _ in 0..40 {
+        for player in &Session::new(setup(&["Ana", "Leo"]))
+            .unwrap()
+            .state()
+            .players
+        {
+            assert_eq!(player.jokers.len(), 2);
+            assert_ne!(player.jokers[0], player.jokers[1]);
+            hands.extend(player.jokers.iter().copied());
+        }
+    }
+    assert_eq!(hands.len(), Joker::ALL.len());
 }
 
 #[test]
@@ -149,14 +171,23 @@ fn a_passed_question_hides_the_answer_from_the_new_answerer() {
     let (session, store) = start();
     let mut session = with_joker(&session, &store, A, Joker::Pass);
     session.act(&store, &pick(Category::Arts)).unwrap();
-    session.act(&store, &Action::PassTo { player: C }).unwrap();
+    session
+        .act(
+            &store,
+            &Action::UseJokerOn {
+                joker: Joker::Pass,
+                player: C,
+            },
+        )
+        .unwrap();
     assert!(answer(&session, &store, &[C]).is_none());
     assert!(answer(&session, &store, &[A]).is_some());
 }
 
 #[test]
 fn options_include_the_answer_only_marked_for_those_who_may_know() {
-    let (mut session, store) = start();
+    let (session, store) = start();
+    let mut session = with_joker(&session, &store, A, Joker::ThreeOptions);
     session.act(&store, &pick(Category::Arts)).unwrap();
     session
         .act(
