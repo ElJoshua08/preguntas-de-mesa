@@ -259,11 +259,15 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
         if ask.role == Role::Turn && ask.boost == Some(Joker::DoubleOrNothing) {
             win_random_wedge(state, ask.answerer, fate.luck, &mut events);
         }
-        // Right or wrong, a question ends the turn. A passed one takes the turn with it.
-        if ask.role == Role::Passed {
-            set_turn(state, ask.answerer, &mut events);
-        } else {
-            end_turn(state, &ask, &mut events);
+        match ask.role {
+            Role::Turn => {
+                events.push(Event::TurnKept {
+                    player: ask.answerer,
+                });
+                choose_next(state);
+            }
+            Role::Passed => set_turn(state, ask.answerer, &mut events),
+            Role::Thief => end_turn(state, &ask, &mut events),
         }
         return Ok(events);
     }
@@ -295,16 +299,21 @@ fn judge(state: &mut GameState, correct: bool, fate: &Fate) -> Outcome {
 }
 
 fn steal(state: &mut GameState, thief: PlayerId) -> Outcome {
-    let ask = match &state.phase {
-        Phase::StealWindow { ask, candidates } if candidates.contains(&thief) => ask.clone(),
-        Phase::StealWindow { .. } => return Err(GameError::JokerUnavailable),
+    // Before the answer, or after a miss that nobody has uncovered.
+    let (ask, candidates) = match &state.phase {
+        Phase::Asking { ask } => (ask.clone(), state.potential_thieves()),
+        Phase::StealWindow { ask, candidates } => (ask.clone(), candidates.clone()),
         _ => return Err(GameError::WrongPhase),
     };
+    if !candidates.contains(&thief) {
+        return Err(GameError::JokerUnavailable);
+    }
     state.remember();
+    // The wedge may be worth nothing to whoever is robbed and still be a prize for the thief.
+    let at_stake = ask.for_wedge || state.current().wedges.contains(&ask.category);
     let player = player_mut(state, thief);
     spend(player, Joker::Steal);
-    // A wedge the thief already owns is no prize.
-    let for_wedge = ask.for_wedge && !player.wedges.contains(&ask.category);
+    let for_wedge = at_stake && !player.wedges.contains(&ask.category);
     let ask = Ask {
         answerer: thief,
         role: Role::Thief,

@@ -88,6 +88,7 @@
       if (e.type === 'joker_taken') parts.push(`${nameOf(e.to)} le quita ${JOKERS[e.joker].name} a ${nameOf(e.from)}.`)
       if (e.type === 'wedge_lost') parts.push(`${nameOf(e.player)} pierde el quesito de ${look(e.category).name.toLowerCase()}.`)
       if (e.type === 'will_skip_turn' && !skipped) parts.push(`${nameOf(e.player)} perderá su próximo turno.`)
+      if (e.type === 'turn_kept') parts.push(`${nameOf(e.player)} sigue jugando.`)
       if (e.type === 'extra_turn') parts.push(`${nameOf(e.player)} repite turno.`)
       if (e.type === 'turn_skipped') parts.push(`${nameOf(e.player)} pierde el turno.`)
       if (e.type === 'turn_changed') parts.push(`Turno para ${nameOf(e.player)}.`)
@@ -98,7 +99,7 @@
   }
 
   function celebrate(events: GameEvent[], from: Category | null) {
-    if (events.some((e) => e.type === 'turn_changed' || e.type === 'extra_turn')) grid.deal(60)
+    if (events.some((e) => ['turn_changed', 'turn_kept', 'extra_turn'].includes(e.type))) grid.deal(60)
     const hit = events.some((e) => e.type === 'judged' && e.correct)
     const tile = from && tileOf(from)
     if (!hit || !tile) return

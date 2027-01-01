@@ -74,10 +74,12 @@ impl Game {
         self.act(Action::Judge { correct })
     }
 
-    /// A whole round of a game of two: A plays and B misses.
+    /// In a game of two, A plays and the turn comes back to A.
     fn round(&mut self, correct: bool) -> Vec<Event> {
         let events = self.play(correct);
-        self.play(false);
+        if !correct {
+            self.play(false);
+        }
         events
     }
 
@@ -114,13 +116,14 @@ fn choosing(state: &GameState) -> bool {
 // Turn
 
 #[test]
-fn the_turn_passes_after_a_hit_and_after_a_miss() {
+fn a_hit_keeps_the_turn_and_a_miss_passes_it() {
     let mut g = Game::new();
     let events = g.play(true);
+    assert_eq!(g.turn(), A);
+    assert!(events.contains(&Event::TurnKept { player: A }));
+    let events = g.play(false);
     assert_eq!(g.turn(), B);
     assert!(events.contains(&Event::TurnChanged { player: B }));
-    g.play(false);
-    assert_eq!(g.turn(), C);
 }
 
 #[test]
@@ -128,11 +131,11 @@ fn moving_a_player_changes_who_comes_next_but_not_the_turn() {
     let mut g = Game::new();
     g.act(Action::MovePlayer { player: D, to: 1 });
     assert_eq!(g.turn(), A);
-    g.play(true);
+    g.play(false);
     assert_eq!(g.turn(), D);
     g.act(Action::MovePlayer { player: D, to: 3 });
     assert_eq!(g.turn(), D);
-    g.play(true);
+    g.play(false);
     assert_eq!(g.turn(), A);
     g.act(Action::Undo);
     g.act(Action::Undo);
@@ -383,7 +386,7 @@ fn three_options_lets_the_answer_be_chosen() {
 }
 
 #[test]
-fn only_one_joker_per_turn() {
+fn only_one_joker_per_turn_even_when_the_turn_goes_on() {
     let mut g = Game::new();
     g.pick(Category::Arts, false);
     g.act(Action::UseJoker { joker: Joker::Swap });
@@ -392,6 +395,10 @@ fn only_one_joker_per_turn() {
     };
     assert_eq!(g.try_act(three.clone()), Err(GameError::JokerUnavailable));
     g.act(Action::Judge { correct: true });
+    g.pick(Category::Arts, false);
+    assert_eq!(g.try_act(three.clone()), Err(GameError::JokerUnavailable));
+    g.act(Action::Reveal);
+    g.act(Action::Judge { correct: false });
     g.pick(Category::Arts, false);
     g.act(three);
 }
@@ -518,7 +525,7 @@ fn with_two_thieves_the_first_one_takes_it_and_the_other_keeps_the_joker() {
     g.act(Action::Steal { player: D });
     assert_eq!(
         g.try_act(Action::Steal { player: B }),
-        Err(GameError::WrongPhase)
+        Err(GameError::JokerUnavailable)
     );
     assert!(g.player(B).has_joker(Joker::Steal));
     assert!(!g.player(D).has_joker(Joker::Steal));
@@ -542,6 +549,66 @@ fn a_thief_who_misses_leaves_the_turn_where_it_would_have_gone() {
     );
     g.act(Action::Continue);
     assert_eq!(g.turn(), B);
+}
+
+#[test]
+fn a_question_can_be_stolen_before_it_is_answered() {
+    for correct in [true, false] {
+        let mut g = steal_game();
+        g.pick(Category::Arts, true);
+        let asked = Table::clone(&g.state);
+        assert_eq!(
+            g.try_act(Action::Steal { player: C }),
+            Err(GameError::JokerUnavailable)
+        );
+        g.act(Action::Steal { player: D });
+        assert_eq!(
+            g.try_act(Action::Steal { player: B }),
+            Err(GameError::JokerUnavailable),
+            "a stolen question is not stolen again"
+        );
+        g.act(Action::Reveal);
+        g.act(Action::Judge { correct });
+        assert_eq!(g.player(D).wedges.contains(&Category::Arts), correct);
+        assert!(g.player(A).wedges.is_empty());
+        assert_eq!(g.turn(), B, "the turn goes on from whoever was robbed");
+        g.act(Action::Undo);
+        g.act(Action::Undo);
+        assert_eq!(Table::clone(&g.state), asked);
+    }
+}
+
+#[test]
+fn a_thief_wins_the_wedge_even_if_the_robbed_player_already_had_it() {
+    let mut g = Game::with(2, true, |t| {
+        give(t, B, &[Joker::Steal]);
+        t.players[0].wedges.insert(Category::Arts);
+    });
+    g.pick(Category::Arts, true);
+    g.act(Action::Steal { player: B });
+    g.act(Action::Judge { correct: true });
+    assert!(g.player(B).wedges.contains(&Category::Arts));
+}
+
+#[test]
+fn an_answer_already_uncovered_or_a_final_question_cannot_be_stolen() {
+    let mut g = steal_game();
+    g.pick(Category::Arts, true);
+    g.act(Action::Reveal);
+    assert_eq!(
+        g.try_act(Action::Steal { player: B }),
+        Err(GameError::WrongPhase)
+    );
+    let mut g = Game::with(2, true, |t| {
+        fill_wedges(t, A);
+        give(t, B, &[Joker::Steal]);
+    });
+    g.act(Action::EnterCenter);
+    g.pick(Category::Arts, true);
+    assert_eq!(
+        g.try_act(Action::Steal { player: B }),
+        Err(GameError::JokerUnavailable)
+    );
 }
 
 #[test]
@@ -876,22 +943,21 @@ fn double_or_nothing_wins_two_wedges_or_loses_one() {
 }
 
 #[test]
-fn an_extra_turn_is_played_right_or_wrong_even_after_a_steal() {
+fn an_extra_turn_survives_a_miss_and_a_steal() {
     let extra = Action::UseJoker {
         joker: Joker::ExtraTurn,
     };
-    for correct in [true, false] {
-        let mut g = holding(Joker::ExtraTurn);
-        g.pick(Category::Arts, true);
-        g.act(extra.clone());
-        g.act(Action::Reveal);
-        let events = g.act(Action::Judge { correct });
-        assert!(events.contains(&Event::ExtraTurn { player: A }));
-        assert!(choosing(&g.state));
-        assert_eq!(g.turn(), A);
-        g.play(correct);
-        assert_eq!(g.turn(), B, "only once");
-    }
+    let mut g = holding(Joker::ExtraTurn);
+    g.pick(Category::Arts, true);
+    g.act(extra.clone());
+    g.act(Action::Reveal);
+    let events = g.act(Action::Judge { correct: false });
+    assert!(events.contains(&Event::ExtraTurn { player: A }));
+    assert!(choosing(&g.state));
+    assert_eq!(g.turn(), A);
+    g.play(false);
+    assert_eq!(g.turn(), B, "only once");
+
     let mut g = Game::with(3, true, |t| {
         give(t, A, &[Joker::ExtraTurn]);
         give(t, B, &[Joker::Steal]);
@@ -911,7 +977,7 @@ fn skip_turn_costs_a_rival_their_next_turn() {
     g.act(on(Joker::SkipTurn, B));
     assert!(matches!(g.state.phase, Phase::Asking { .. }));
     g.act(Action::Reveal);
-    g.act(Action::Judge { correct: true });
+    g.act(Action::Judge { correct: false });
     assert_eq!(g.turn(), C);
 }
 
@@ -966,7 +1032,6 @@ fn a_question_saved_before_special_squares_existed_still_loads() {
 fn giving_the_turn_away_resets_the_streak() {
     let mut g = Game::new();
     g.play(true);
-    g.act(Action::GiveTurnTo { player: A });
     assert_eq!(g.player(A).hit_streak, 1);
     g.act(Action::GiveTurnTo { player: C });
     assert_eq!(g.turn(), C);

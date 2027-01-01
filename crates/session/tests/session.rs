@@ -88,7 +88,6 @@ fn a_whole_game_can_be_played_to_the_end() {
             pick(category),
             Action::Reveal,
             Action::Judge { correct: true },
-            Action::GiveTurnTo { player: A },
         ] {
             session.act(&store, &action).unwrap();
         }

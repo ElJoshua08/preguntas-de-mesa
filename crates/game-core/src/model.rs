@@ -270,7 +270,7 @@ impl Table {
             .collect()
     }
 
-    /// Who could steal the open question if it were missed without uncovering the answer.
+    /// Who could steal the open question, now or once it is missed without uncovering the answer.
     pub fn potential_thieves(&self) -> Vec<PlayerId> {
         let Phase::Asking { ask } = &self.phase else {
             return Vec::new();
@@ -468,6 +468,11 @@ pub enum Event {
         player: PlayerId,
         category: Category,
     },
+    /// A hit: the same player goes on.
+    TurnKept {
+        player: PlayerId,
+    },
+    /// A miss, but they had paid to play again.
     ExtraTurn {
         player: PlayerId,
     },

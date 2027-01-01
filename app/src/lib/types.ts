@@ -104,7 +104,7 @@ export type GameEvent =
   | { type: 'question_passed'; from: PlayerId; to: PlayerId }
   | { type: 'steal_opened'; candidates: PlayerId[] }
   | { type: 'question_stolen'; by: PlayerId }
-  | { type: 'will_skip_turn' | 'extra_turn' | 'jokers_full' | 'turn_skipped' | 'turn_changed' | 'game_won'; player: PlayerId }
+  | { type: 'will_skip_turn' | 'turn_kept' | 'extra_turn' | 'jokers_full' | 'turn_skipped' | 'turn_changed' | 'game_won'; player: PlayerId }
   | { type: 'final_question'; active: boolean }
   | {
       type:

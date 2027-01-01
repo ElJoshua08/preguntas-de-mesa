@@ -65,6 +65,8 @@
         (aiming !== 'pickpocket' || p.jokers.length > 0),
     ),
   )
+  /** Only the phones of whoever holds a Robo offer to play it. */
+  const robbers = $derived(view.phase === 'asking' ? q.thieves.filter((id) => view.controls.includes(id)) : [])
   const secondsLeft = $derived(Math.max(0, Math.ceil((game.stealUntil - now) / 1000)))
   const heading = $derived.by(() => {
     if (view.phase === 'steal_window') return '¿Quién la roba?'
@@ -441,7 +443,7 @@
         <button class="pill" onclick={() => (aiming = null)}>Cancelar</button>
       </div>
     </div>
-  {:else if view.phase === 'asking' && (jokers.length || view.host)}
+  {:else if view.phase === 'asking' && (jokers.length || robbers.length || view.host)}
     <div class="tools">
       {#if view.host}
         <button class={['pill', { talking }]} onclick={read}><Icon path={ICONS.sound} />Repetir</button>
@@ -453,6 +455,11 @@
           onclick={() => (joker in TARGETED ? (aiming = joker) : act({ type: 'use_joker', joker }))}
         >
           <Icon path={JOKERS[joker].icon} />{JOKERS[joker].name}
+        </button>
+      {/each}
+      {#each robbers as thief (thief)}
+        <button class="pill rob" onclick={() => act({ type: 'steal', player: thief })}>
+          <Icon path={JOKERS.steal.icon} />{name(thief)} roba
         </button>
       {/each}
     </div>
@@ -525,6 +532,10 @@
   .still {
     background: var(--f);
     color: var(--on-solid);
+  }
+  .rob {
+    background: #ff9bdc;
+    color: #1e1438;
   }
   .pill:disabled {
     opacity: 0.45;
